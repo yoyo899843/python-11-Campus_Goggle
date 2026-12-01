@@ -116,3 +116,6 @@ toxic_output.log
 
 # 本機資料（設定檔、SQLite）
 data/
+
+# 測試
+tests/
