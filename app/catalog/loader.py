@@ -1,0 +1,33 @@
+"""服務目錄載入與驗證：catalog_data/services/*.yaml → ServiceEntry。"""
+from pathlib import Path
+
+import yaml
+from pydantic import ValidationError
+
+from app.config import CATALOG_DIR
+from app.models import ServiceEntry, UserProfile
+
+
+class CatalogError(Exception):
+    pass
+
+
+def load_catalog(directory: Path | None = None) -> list[ServiceEntry]:
+    directory = directory or CATALOG_DIR / "services"
+    entries: list[ServiceEntry] = []
+    seen: dict[str, Path] = {}
+    for path in sorted(directory.glob("*.y*ml")):
+        try:
+            data = yaml.safe_load(path.read_text(encoding="utf-8"))
+            entry = ServiceEntry.model_validate(data)
+        except (yaml.YAMLError, ValidationError) as e:
+            raise CatalogError(f"{path.name}: {e}") from e
+        if entry.id in seen:
+            raise CatalogError(f"事項代碼重複 {entry.id}：{seen[entry.id].name} 與 {path.name}")
+        seen[entry.id] = path
+        entries.append(entry)
+    return entries
+
+
+def filter_for_profile(entries: list[ServiceEntry], profile: UserProfile) -> list[ServiceEntry]:
+    return [e for e in entries if e.audience.matches(profile)]

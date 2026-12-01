@@ -1,0 +1,17 @@
+id: activity_application
+name: 社團活動申請
+name_en: Club Activity Application
+synonyms: [舉辦活動, 活動申請, 社長申請活動, 社團辦活動, apply to host an event, club event application]
+system: iNCU 活動管理
+entry_url: https://cis.ncu.edu.tw/NcuSys/messageNotice/activitySetting/activityManagement
+audience: {}          # 空白 = 全體適用
+prerequisites: []     # TODO 待人工補充
+steps:
+  - 開啟官方入口連結
+notes:
+  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+  - 供社長等活動負責人使用。
+sources:
+  - url: https://cis.ncu.edu.tw/NcuSys/messageNotice/activitySetting/activityManagement           # TODO 補上 updated: YYYY-MM-DD
+contact: null         # TODO 待補負責單位
+verified: false

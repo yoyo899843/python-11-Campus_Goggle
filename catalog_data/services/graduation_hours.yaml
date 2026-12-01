@@ -1,0 +1,16 @@
+id: graduation_hours
+name: 畢業時數個人申請
+name_en: Graduation Hours Personal Application
+synonyms: [畢業時數, 服務學習時數, 時數申請, 個人時數, graduation hours, service learning hours]
+system: iNCU 學生事務
+entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/serl/serlPersonalHourApply
+audience: {}          # 空白 = 全體適用
+prerequisites: []     # TODO 待人工補充
+steps:
+  - 開啟官方入口連結
+notes:
+  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+sources:
+  - url: https://cis.ncu.edu.tw/iNCU/stdAffair/serl/serlPersonalHourApply           # TODO 補上 updated: YYYY-MM-DD
+contact: null         # TODO 待補負責單位
+verified: false

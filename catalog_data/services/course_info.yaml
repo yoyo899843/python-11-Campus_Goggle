@@ -1,0 +1,17 @@
+id: course_info
+name: 課程內容與師助教信箱
+name_en: Course Info and Instructor/TA Email
+synonyms: [課程內容, 老師信箱, 助教信箱, 課程公告, 聯絡老師, course content, instructor email, TA email]
+system: NCU eeclass 數位學習平台
+entry_url: https://ncueeclass.ncu.edu.tw/course/bulletin/35535
+audience: {}          # 空白 = 全體適用
+prerequisites: []     # TODO 待人工補充
+steps:
+  - 開啟官方入口連結
+notes:
+  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+  - 此連結指向特定課程（編號 35535）的公告頁；其他課程需至 eeclass 找對應課程。
+sources:
+  - url: https://ncueeclass.ncu.edu.tw/course/bulletin/35535           # TODO 補上 updated: YYYY-MM-DD
+contact: null         # TODO 待補負責單位
+verified: false

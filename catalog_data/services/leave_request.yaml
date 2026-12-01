@@ -1,0 +1,16 @@
+id: leave_request
+name: 請假
+name_en: Leave Request
+synonyms: [請假, 我要請假, 病假, 事假, 公假, leave of absence, sick leave, request leave]
+system: iNCU 學生事務
+entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/leaveRequest
+audience: {}          # 空白 = 全體適用
+prerequisites: []     # TODO 待人工補充
+steps:
+  - 開啟官方入口連結
+notes:
+  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+sources:
+  - url: https://cis.ncu.edu.tw/iNCU/stdAffair/leaveRequest           # TODO 補上 updated: YYYY-MM-DD
+contact: null         # TODO 待補負責單位
+verified: false

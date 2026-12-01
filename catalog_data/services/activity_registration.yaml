@@ -1,0 +1,16 @@
+id: activity_registration
+name: 活動報名
+name_en: Activity Registration
+synonyms: [活動報名, 報名活動, 校內活動, 活動系統, sign up for an event, event registration]
+system: iNCU 活動管理
+entry_url: https://cis.ncu.edu.tw/iNCU/messageNotice/activityManagement/activity
+audience: {}          # 空白 = 全體適用
+prerequisites: []     # TODO 待人工補充
+steps:
+  - 開啟官方入口連結
+notes:
+  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+sources:
+  - url: https://cis.ncu.edu.tw/iNCU/messageNotice/activityManagement/activity           # TODO 補上 updated: YYYY-MM-DD
+contact: null         # TODO 待補負責單位
+verified: false

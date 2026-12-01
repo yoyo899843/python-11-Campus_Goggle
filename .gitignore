@@ -113,3 +113,6 @@ toxic_output.log
 *.md
 .env
 .gitignore_global
+
+# 本機資料（設定檔、SQLite）
+data/
