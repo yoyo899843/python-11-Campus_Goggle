@@ -5,7 +5,7 @@ import yaml
 from pydantic import ValidationError
 
 from app.config import CATALOG_DIR
-from app.models import ServiceEntry, UserProfile
+from app.models import OTHER_DEPARTMENT, ServiceEntry, UserProfile
 
 
 class CatalogError(Exception):
@@ -39,4 +39,9 @@ def load_departments(path: Path | None = None) -> list[str]:
     depts = data.get("departments") if isinstance(data, dict) else None
     if not depts or not all(isinstance(d, str) and d.strip() for d in depts):
         raise CatalogError(f"{path.name}: departments 必須是非空字串清單")
+    if len(set(depts)) != len(depts):
+        dup = sorted({d for d in depts if depts.count(d) > 1})
+        raise CatalogError(f"{path.name}: 系所名稱重複：{dup}")
+    if depts[-1] != OTHER_DEPARTMENT:
+        raise CatalogError(f"{path.name}: 最後一項必須是「{OTHER_DEPARTMENT}」")
     return depts

@@ -16,7 +16,7 @@ POLL_MS = 100
 
 
 class MainWindow:
-    def __init__(self, root: tk.Tk, ai: AIService | None = None):
+    def __init__(self, root: tk.Tk, ai: AIService | None = None, profile: UserProfile | None = None):
         self.root = root
         root.title("校園服務 AI 總機")
         root.geometry("820x600")
@@ -24,7 +24,8 @@ class MainWindow:
         self.ai = ai or default_service()
         self.entries = load_catalog()
         self.departments = load_departments()
-        self.profile: UserProfile | None = profile_store.load_profile()
+        # 傳入 profile（示範模式）時不讀本機設定，也就不會彈出首次設定視窗
+        self.profile: UserProfile | None = profile or profile_store.load_profile()
         self.current_entry: ServiceEntry | None = None
         # 背景執行緒 → 主執行緒的結果佇列（tkinter 元件只能在主執行緒操作）
         self.results: queue.Queue = queue.Queue()
