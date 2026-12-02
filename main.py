@@ -1,8 +1,13 @@
-"""進入點：python main.py（介面在後續步驟實作）。"""
+"""進入點：python main.py"""
+import tkinter as tk
+
+from app.ui.main_window import MainWindow
 
 
 def main() -> None:
-    print("Campus Assistant skeleton OK")
+    root = tk.Tk()
+    MainWindow(root)
+    root.mainloop()
 
 
 if __name__ == "__main__":

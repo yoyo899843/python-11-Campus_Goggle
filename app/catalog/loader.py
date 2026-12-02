@@ -31,3 +31,12 @@ def load_catalog(directory: Path | None = None) -> list[ServiceEntry]:
 
 def filter_for_profile(entries: list[ServiceEntry], profile: UserProfile) -> list[ServiceEntry]:
     return [e for e in entries if e.audience.matches(profile)]
+
+
+def load_departments(path: Path | None = None) -> list[str]:
+    path = path or CATALOG_DIR / "departments.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    depts = data.get("departments") if isinstance(data, dict) else None
+    if not depts or not all(isinstance(d, str) and d.strip() for d in depts):
+        raise CatalogError(f"{path.name}: departments 必須是非空字串清單")
+    return depts
