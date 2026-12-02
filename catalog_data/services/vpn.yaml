@@ -1,0 +1,26 @@
+id: vpn
+name: 學校 VPN
+name_en: NCU VPN
+synonyms:
+- VPN
+- 校外連線
+- 在家連學校網路
+- GlobalProtect
+- off-campus access
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-129.php
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方頁面，下載 GlobalProtect 使用手冊
+- 依手冊安裝與連線
+notes:
+- 目前使用 GlobalProtect；舊的 SSLVPN 已於 2026-09-01 停止服務。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-129.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false

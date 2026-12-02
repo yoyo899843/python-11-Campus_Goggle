@@ -1,0 +1,32 @@
+id: campus_wifi
+name: 校園無線網路
+name_en: Campus Wi-Fi
+synonyms:
+- 無線網路
+- 校園 wifi
+- 連 wifi
+- NCUWL
+- eduroam
+- campus wifi
+- connect to wifi
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-125.php
+audience: {}
+prerequisites: []
+steps:
+- 網路設定為自動取得 IP
+- 搜尋並連上 NCUWL 或學術漫遊網路
+- 開啟瀏覽器，在登入畫面輸入電算中心 Email 帳號與密碼
+notes:
+- 帳號需輸入完整信箱（例如含 @cc.ncu.edu.tw）。
+- 外校師生用原學校的無線網路帳號登入。
+- 臨時帳號請帶證件到志希館大廳服務櫃台辦理。
+- 官方頁面將漫遊網路名稱寫作「TANetRomaing」，請以裝置實際搜尋到的名稱為準。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-125.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false

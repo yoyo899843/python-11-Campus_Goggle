@@ -1,0 +1,30 @@
+id: computer_room
+name: 電腦教室借用
+name_en: Computer Classroom Booking
+synonyms:
+- 電腦教室借用
+- 借電腦教室
+- 借教室
+- 遠距會議室
+- book a computer classroom
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-106.php
+audience: {}
+prerequisites: []
+steps:
+- 到教室線上借用系統（classroom.cc.ncu.edu.tw）填寫申請表並印出
+- 由單位負責人簽名（社團由指導老師簽名）
+- 送到志希館 1 樓電算中心 Service Desk
+- 上課前到 Service Desk 請求開門，使用後關閉電源並鎖門
+notes:
+- 可借用 I002（70 台）、I202（60 台）電腦教室與 I210 遠距視訊會議室。
+- 收費與校外借用程序請見官方頁面。
+- 申請由本人填寫送出，本助理不代為送出。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-106.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false

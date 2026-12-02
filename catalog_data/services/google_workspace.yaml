@@ -7,15 +7,20 @@ synonyms:
 - 申請學校 Gmail
 - school gmail
 system: 電子計算機中心
-entry_url: https://www.cc.ncu.edu.tw/
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-119.php
 audience: {}
 prerequisites: []
 steps:
-- 開啟官方入口連結
-- 透過 Portal 申請學校的 Gmail 帳號
+- 開啟官方頁面，進入「Google Workspace 帳號管理系統」
+- 依頁面的申請教學申請帳號
 notes:
-- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+- 須遵守學校的 Google Workspace 服務暨收費管理辦法。
+- 加購空間或畢業後續用需付費，費用以官方頁面為準。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
 sources:
-- url: https://www.cc.ncu.edu.tw/
-contact: null
+- url: https://www.cc.ncu.edu.tw/p/412-1033-119.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
 verified: false

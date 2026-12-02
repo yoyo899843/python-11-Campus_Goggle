@@ -1,24 +1,34 @@
 id: account_activation
-name: 學校帳號啟用
-name_en: School Account Activation
+name: 新生帳號啟用
+name_en: New Student Account Activation
 synonyms:
+- 新生帳號
+- 新生開通帳號
+- 開通帳號
 - 帳號啟用
 - 啟用學校帳號
 - cc 帳號
 - 學校信箱啟用
 - activate school account
 - email activation
+- new student account
 system: 電子計算機中心
-entry_url: https://www.cc.ncu.edu.tw/
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-117.php
 audience: {}
 prerequisites: []
 steps:
-- 先取得學號
-- 開啟官方入口連結
-- 啟用學校帳號（@cc 信箱）
+- 開啟官方頁面，進入「新生帳號啟動介面」（https://tarot.cc.ncu.edu.tw/UnixAccount/enableaccount.php）
+- 登錄基本資料開通帳號
+- 帳號約 10 分鐘後生效，信箱為 學號@cc.ncu.edu.tw
 notes:
-- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+- 適用新生（含轉學生及復學生）。
+- 同一帳號用於 Email、Portal、無線網路、終端機室電腦與宿舍網路申請。
+- 帳號不可借給他人使用。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
 sources:
-- url: https://www.cc.ncu.edu.tw/
-contact: null
+- url: https://www.cc.ncu.edu.tw/p/412-1033-117.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
 verified: false

@@ -10,15 +10,18 @@ synonyms:
 - licensed software
 - free software
 system: 電子計算機中心
-entry_url: https://www.cc.ncu.edu.tw/
+entry_url: https://software.ncu.edu.tw
 audience: {}
 prerequisites: []
 steps:
-- 開啟官方入口連結
-- 進入「校園授權軟體」查看並下載學校授權的軟體
+- 開啟校園授權軟體網站
+- 查看並下載學校授權的軟體
 notes:
-- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
 sources:
-- url: https://www.cc.ncu.edu.tw/
-contact: null
+- url: https://software.ncu.edu.tw
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
 verified: false

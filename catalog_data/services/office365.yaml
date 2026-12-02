@@ -9,15 +9,22 @@ synonyms:
 - Word Excel 帳號
 - microsoft 365 account
 system: 電子計算機中心
-entry_url: https://www.cc.ncu.edu.tw/
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-120.php
 audience: {}
 prerequisites: []
 steps:
-- 開啟官方入口連結
-- 申請 Office365 帳號
+- 開啟官方頁面，前往「中央大學 Office365 帳戶服務系統」申請（頁面右側可下載申請教學）
+- 等待帳號同步到微軟伺服器，最遲 4 小時生效
+- 到微軟 Office365 登入頁面登入使用
 notes:
-- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+- 使用 Microsoft Office365 教育版（Office365 for Education）。
+- 超過 4 小時登入後仍看不到功能圖塊，請聯絡電子計算機中心。
+- 申請與使用須遵守申請頁面規範及 Microsoft for Education 使用規範。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
 sources:
-- url: https://www.cc.ncu.edu.tw/
-contact: null
+- url: https://www.cc.ncu.edu.tw/p/412-1033-120.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
 verified: false

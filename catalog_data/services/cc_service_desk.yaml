@@ -1,0 +1,29 @@
+id: cc_service_desk
+name: 電算中心服務櫃台與線上客服
+name_en: Computer Center Help Desk
+synonyms:
+- 電算中心客服
+- 計中服務台
+- 網路壞了
+- 網路報修
+- 帳號登入問題
+- IT help desk
+- report network problem
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-146.php
+audience: {}
+prerequisites: []
+steps:
+- 臨櫃：志希館 1 樓 Service Desk（週一至週五 08:00–17:00）
+- 電話：03-422-7151 分機 57555 或 57566
+- 線上：LINE 搜尋 ID @ncucc（週一至週五 08:00–17:00，中午 12:00–13:00 休息）
+notes:
+- 國定假日與校定職員共同休假日不開放。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-146.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false

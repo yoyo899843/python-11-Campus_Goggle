@@ -1,0 +1,26 @@
+id: ncu_mail
+name: NCU Mail 收信
+name_en: NCU Mail
+synonyms:
+- NCU Mail
+- 收學校信
+- 學校信箱
+- webmail
+- check school email
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-116.php
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方頁面，點「NCU Webmail」
+- 以電算中心帳號登入收信
+notes:
+- 服務對象為教職員、學生及畢業五年內的校友。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-116.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false

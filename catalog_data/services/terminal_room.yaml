@@ -1,0 +1,29 @@
+id: terminal_room
+name: 計中終端機室
+name_en: Computer Center Terminal Room
+synonyms:
+- 終端機室
+- 計中電腦
+- 校內公用電腦
+- 掃描器
+- public computers
+- computer lab
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-103.php
+audience: {}
+prerequisites: []
+steps:
+- 前往志希館 1 樓終端機室
+- 以電算中心 Email 或 Portal 帳號登入電腦
+notes:
+- 學期中週一至週五 08:00–22:00；寒暑假 08:00–17:00。
+- 週末、國定假日不開放。
+- 禁止攜帶飲料與食物入內食用。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-103.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false

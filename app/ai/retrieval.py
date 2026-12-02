@@ -27,11 +27,12 @@ def _term_score(term: str, query: str) -> float:
 
 
 def search(query: str, entries: list[ServiceEntry], limit: int = 3) -> list[Hit]:
-    hits = []
+    scored = []
     for e in entries:
         terms = [e.name, e.name_en, *e.synonyms]
-        score = max(_term_score(t, query) for t in terms)
+        # 同分時，比對到的詞越長代表越具體（「微積分 python 作業」勝過「微積分」）
+        score, length = max((_term_score(t, query), len(t)) for t in terms)
         if score >= MIN_SCORE:
-            hits.append(Hit(e, score))
-    hits.sort(key=lambda h: (-h.score, h.entry.id))
-    return hits[:limit]
+            scored.append((score, length, e))
+    scored.sort(key=lambda x: (-x[0], -x[1], x[2].id))
+    return [Hit(e, score) for score, _, e in scored[:limit]]

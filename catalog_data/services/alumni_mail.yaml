@@ -1,0 +1,30 @@
+id: alumni_mail
+name: 畢業生帳號與校友信箱
+name_en: Graduate Account and Alumni Email
+synonyms:
+- 畢業生帳號
+- 校友信箱
+- 畢業後信箱
+- alumni email
+- email after graduation
+- 畢業帳號
+- 畢業生信箱
+- graduate account
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/p/412-1033-118.php
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方頁面查看畢業生 Email 服務說明
+- 需要校友信箱（@alumni.ncu.edu.tw）時，依「校友電子信箱申辦流程說明」申請（https://in.ncu.edu.tw/alumni/web/service.php）
+notes:
+- 原信箱使用期限至畢業後五年內。
+- 六個月內沒有收信會暫時關閉並清除信件；恢復需寄信給電算中心。
+- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+sources:
+- url: https://www.cc.ncu.edu.tw/p/412-1033-118.php
+contact:
+  unit: 電子計算機中心
+  email: ncucc@cc.ncu.edu.tw
+  phone: 03-422-7151 分機 57555、57566
+verified: false
