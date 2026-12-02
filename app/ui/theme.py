@@ -74,6 +74,9 @@ def apply_theme(root: tk.Misc, name: str) -> dict[str, str]:
     style.map("Treeview", background=[("selected", p["select"])], foreground=[("selected", p["fg"])])
     style.configure("Treeview.Heading", background=p["button"], foreground=p["fg"])
     style.configure("TPanedwindow", background=p["bg"])
+    style.configure("Vertical.TScrollbar", background=p["button"], troughcolor=p["surface"],
+                    bordercolor=p["border"], arrowcolor=p["fg"])
+    style.map("Vertical.TScrollbar", background=[("active", p["select"]), ("disabled", p["button"])])
     # 下拉清單（Combobox 的 popdown listbox 是 tk 原生元件）
     root.option_add("*TCombobox*Listbox.background", p["surface"])
     root.option_add("*TCombobox*Listbox.foreground", p["fg"])

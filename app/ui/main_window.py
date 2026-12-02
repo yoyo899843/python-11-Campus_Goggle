@@ -3,7 +3,7 @@ import queue
 import threading
 import tkinter as tk
 import webbrowser
-from tkinter import scrolledtext, ttk
+from tkinter import ttk
 
 from app import profile_store
 from app.ai import AIService, Understanding, default_service
@@ -50,8 +50,14 @@ class MainWindow:
         body = ttk.PanedWindow(self.root, orient="vertical")
         body.pack(fill="both", expand=True, padx=8, pady=8)
 
-        self.chat = scrolledtext.ScrolledText(body, wrap="word", state="disabled", height=14)
-        body.add(self.chat, weight=3)
+        # 不用 ScrolledText：它內建的 tk 捲軸不吃主題色，深色模式會是一條亮白
+        chat_box = ttk.Frame(body)
+        self.chat = tk.Text(chat_box, wrap="word", state="disabled", height=14)
+        scroll = ttk.Scrollbar(chat_box, orient="vertical", command=self.chat.yview)
+        self.chat.configure(yscrollcommand=scroll.set)
+        scroll.pack(side="right", fill="y")
+        self.chat.pack(side="left", fill="both", expand=True)
+        body.add(chat_box, weight=3)
 
         steps = ttk.Frame(body)
         self.tree = ttk.Treeview(steps, columns=("step",), show="headings", height=6)
