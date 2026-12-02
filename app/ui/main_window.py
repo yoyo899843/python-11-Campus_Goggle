@@ -9,6 +9,7 @@ from app import profile_store
 from app.ai.retrieval import search
 from app.catalog import filter_for_profile, load_catalog, load_departments
 from app.models import OTHER_DEPARTMENT, ServiceEntry, UserProfile
+from app.ui import theme
 from app.ui.setup_dialog import SetupDialog
 
 POLL_MS = 100
@@ -27,9 +28,12 @@ class MainWindow:
         # 背景執行緒 → 主執行緒的結果佇列（tkinter 元件只能在主執行緒操作）
         self.results: queue.Queue = queue.Queue()
 
+        self.theme_name = theme.initial_theme()
         self._build()
+        self._apply_theme()
         self.root.after(POLL_MS, self._poll)
-        self.root.after(0, self._first_run)
+        # 等主視窗實際顯示完成再彈出設定視窗，否則焦點與前景順序會錯亂
+        self.root.after(200, self._first_run)
 
     # ---- 版面 ----
     def _build(self) -> None:
@@ -38,14 +42,13 @@ class MainWindow:
         self.profile_label = ttk.Label(top)
         self.profile_label.pack(side="left")
         ttk.Button(top, text="設定", command=self._open_setup).pack(side="right")
+        self.theme_btn = ttk.Button(top, command=self._toggle_theme)
+        self.theme_btn.pack(side="right", padx=(0, 8))
 
         body = ttk.PanedWindow(self.root, orient="vertical")
         body.pack(fill="both", expand=True, padx=8, pady=8)
 
         self.chat = scrolledtext.ScrolledText(body, wrap="word", state="disabled", height=14)
-        self.chat.tag_configure("user", foreground="#1a5fb4")
-        self.chat.tag_configure("bot", foreground="#000000")
-        self.chat.tag_configure("hint", foreground="#777777")
         body.add(self.chat, weight=3)
 
         steps = ttk.Frame(body)
@@ -66,12 +69,39 @@ class MainWindow:
 
         self._refresh_profile_label()
 
+    # ---- 主題 ----
+    def _apply_theme(self) -> None:
+        p = theme.apply_theme(self.root, self.theme_name)
+        self.palette = p
+        self.chat.config(bg=p["surface"], fg=p["fg"], insertbackground=p["fg"],
+                         selectbackground=p["select"], selectforeground=p["fg"],
+                         highlightbackground=p["border"], highlightcolor=p["border"])
+        self.chat.tag_configure("user", foreground=p["accent"])
+        self.chat.tag_configure("bot", foreground=p["fg"])
+        self.chat.tag_configure("hint", foreground=p["muted"])
+        self.theme_btn.config(text="淺色模式" if self.theme_name == "dark" else "深色模式")
+
+    def _toggle_theme(self) -> None:
+        self.theme_name = "light" if self.theme_name == "dark" else "dark"
+        theme.save_theme(self.theme_name)
+        self._apply_theme()
+
     # ---- 使用者背景 ----
+    def _focus_input(self) -> None:
+        """把視窗帶到最前並讓輸入框取得鍵盤焦點（macOS 上 focus_set 不夠）。"""
+        self.root.deiconify()
+        self.root.lift()
+        self.root.attributes("-topmost", True)  # 暫時置頂以搶回前景，隨即取消
+        self.root.after(100, lambda: self.root.attributes("-topmost", False))
+        self.root.focus_force()
+        self.input.focus_force()
+
     def _first_run(self) -> None:
+        self._focus_input()
         if self.profile is None:
             self._open_setup()
         self._say("您好，請描述您想辦的事，例如「我要請假」。", "bot")
-        self.input.focus_set()
+        self._focus_input()
 
     def _open_setup(self) -> None:
         dlg = SetupDialog(self.root, self.departments, self.profile)
@@ -82,6 +112,7 @@ class MainWindow:
             self._refresh_profile_label()
         elif self.profile is None:
             self._say("尚未設定系所與年級，將以通用規定回答；可隨時按「設定」補充。", "hint")
+        self._focus_input()  # 對話框關閉後把焦點還給輸入框
 
     def _refresh_profile_label(self) -> None:
         p = self.profile

@@ -13,6 +13,7 @@ class SetupDialog(tk.Toplevel):
         self.title("使用者背景設定")
         self.resizable(False, False)
         self.result: UserProfile | None = None
+        self.configure(bg=ttk.Style(parent).lookup("TFrame", "background"))
 
         current = current or UserProfile()
         frm = ttk.Frame(self, padding=16)
