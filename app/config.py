@@ -46,19 +46,27 @@ class OllamaSettings:
     embedding_model: str
 
 
+def _normalize_ollama_url(url: str) -> str:
+    """openai 套件需要 OpenAI 相容端點；使用者常只填到 host:port，這裡補上 /v1。"""
+    url = url.strip().rstrip("/")
+    return url if url.endswith("/v1") else url + "/v1"
+
+
 def load_ollama_settings() -> OllamaSettings:
-    chat = os.getenv("OLLAMA_CHAT_MODEL", "qwen2.5:7b")
+    # 用 `or` 而不是 getenv 預設值：.env 裡留空的變數是 ""，也要套用預設
+    chat = os.getenv("OLLAMA_CHAT_MODEL") or "qwen2.5:7b"
     return OllamaSettings(
-        base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434/v1"),
+        base_url=_normalize_ollama_url(os.getenv("OLLAMA_BASE_URL") or "http://localhost:11434"),
         chat_model=chat,
-        intent_model=os.getenv("OLLAMA_INTENT_MODEL", "") or chat,
-        embedding_model=os.getenv("OLLAMA_EMBEDDING_MODEL", "bge-m3"),
+        intent_model=os.getenv("OLLAMA_INTENT_MODEL") or chat,
+        embedding_model=os.getenv("OLLAMA_EMBEDDING_MODEL") or "bge-m3",
     )
 
 
-def load_provider_name() -> str:
-    """LLM_PROVIDER：azure（預設）或 ollama。"""
-    name = os.getenv("LLM_PROVIDER", "azure").strip().lower()
-    if name not in ("azure", "ollama"):
-        raise ConfigError(f"LLM_PROVIDER 只能是 azure 或 ollama，收到：{name!r}")
-    return name
+def load_provider_order() -> list[str]:
+    """LLM_PROVIDERS：依優先順序排列，預設 azure,ollama。純字詞比對永遠是最後備援，不需列出。"""
+    names = [n.strip().lower() for n in os.getenv("LLM_PROVIDERS", "azure,ollama").split(",") if n.strip()]
+    bad = [n for n in names if n not in ("azure", "ollama")]
+    if bad:
+        raise ConfigError(f"LLM_PROVIDERS 含未知的供應商：{bad}（可用：azure、ollama）")
+    return list(dict.fromkeys(names))  # 去重並保留順序

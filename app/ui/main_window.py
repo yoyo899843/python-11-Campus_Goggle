@@ -6,8 +6,8 @@ import webbrowser
 from tkinter import scrolledtext, ttk
 
 from app import profile_store
-from app.ai.retrieval import search
-from app.catalog import filter_for_profile, load_catalog, load_departments
+from app.ai import AIService, Understanding, default_service
+from app.catalog import load_catalog, load_departments
 from app.models import OTHER_DEPARTMENT, ServiceEntry, UserProfile
 from app.ui import theme
 from app.ui.setup_dialog import SetupDialog
@@ -16,11 +16,12 @@ POLL_MS = 100
 
 
 class MainWindow:
-    def __init__(self, root: tk.Tk):
+    def __init__(self, root: tk.Tk, ai: AIService | None = None):
         self.root = root
         root.title("校園服務 AI 總機")
         root.geometry("820x600")
 
+        self.ai = ai or default_service()
         self.entries = load_catalog()
         self.departments = load_departments()
         self.profile: UserProfile | None = profile_store.load_profile()
@@ -139,8 +140,8 @@ class MainWindow:
         threading.Thread(target=self._work, args=(text, profile), daemon=True).start()
 
     def _work(self, text: str, profile: UserProfile) -> None:
-        candidates = filter_for_profile(self.entries, profile)
-        self.results.put(search(text, candidates))
+        # AI 呼叫（含備援）可能耗時數秒，必須在背景執行緒；結果丟回佇列給主執行緒
+        self.results.put(self.ai.understand(text, profile, self.entries))
 
     def _poll(self) -> None:
         try:
@@ -150,18 +151,25 @@ class MainWindow:
             pass
         self.root.after(POLL_MS, self._poll)
 
-    def _show(self, hits) -> None:
-        if not hits:
+    SOURCE_LABEL = {"azure": "Azure OpenAI", "ollama": "Ollama", "keyword": "關鍵字比對"}
+
+    def _show(self, u: Understanding) -> None:
+        note = f"（判斷來源：{self.SOURCE_LABEL.get(u.source, u.source)}）"
+        if u.degraded:
+            note = "（AI 目前無法使用，已改用關鍵字比對）"
+        if u.entry is None:
             self._set_entry(None)
-            self._say("未找到明確對應的服務。可以換個說法描述，或再多說明一點需求。", "bot")
+            msg = u.clarifying_question or "未找到明確對應的服務。可以換個說法描述，或再多說明一點需求。"
+            self._say(f"{msg}\n{note}", "bot")
             return
-        best = hits[0].entry
+        best = u.entry
         self._set_entry(best)
         lines = [f"建議使用：{best.name}（{best.system}）"]
         if not best.verified:
             lines.append("※ 此條目尚未經人工驗證，請以官方頁面為準。")
-        if len(hits) > 1:
-            lines.append("你也可能想問：" + "、".join(h.entry.name for h in hits[1:]))
+        if u.alternatives:
+            lines.append("你也可能想問：" + "、".join(e.name for e in u.alternatives))
+        lines.append(note)
         self._say("\n".join(lines), "bot")
 
     # ---- 步驟與連結 ----

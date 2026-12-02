@@ -14,14 +14,14 @@ from app.config import (
     ConfigError,
     load_azure_settings,
     load_ollama_settings,
-    load_provider_name,
 )
 
 Role = Literal["chat", "intent"]  # intent = 較小較快的模型（規格 6.4 成本與效能）
 Messages = list[dict[str, str]]
 T = TypeVar("T", bound=BaseModel)
 
-MAX_RETRIES = 2  # 網路層重試（由 openai SDK 處理）
+MAX_RETRIES = 1  # 網路層重試；有備援鏈時要快速失敗，交給下一個供應商
+TIMEOUT_S = {"azure": 10.0, "ollama": 30.0}  # 本機模型冷啟動較慢
 STRUCTURED_ATTEMPTS = 2  # 結構化輸出驗證失敗時的重試次數
 
 
@@ -37,24 +37,26 @@ class ModelNames:
 
 
 class LLMClient:
-    def __init__(self, client: OpenAI, models: ModelNames, provider: str):
+    def __init__(self, client: OpenAI, models: ModelNames, provider: str, extra_body: dict | None = None):
         self._client = client
         self._models = models
         self.provider = provider
+        # 供應商專屬參數（例如 Ollama 關閉思考模式），原樣附在每次請求上
+        self._extra = {"extra_body": extra_body} if extra_body else {}
 
     def _model(self, role: Role) -> str:
         return self._models.intent if role == "intent" else self._models.chat
 
     def chat(self, messages: Messages, *, role: Role = "chat", temperature: float = 0.2) -> str:
         resp = self._client.chat.completions.create(
-            model=self._model(role), messages=messages, temperature=temperature
+            model=self._model(role), messages=messages, temperature=temperature, **self._extra
         )
         return resp.choices[0].message.content or ""
 
     def stream(self, messages: Messages, *, role: Role = "chat", temperature: float = 0.2) -> Iterator[str]:
         """逐段回傳文字，供介面串流顯示。"""
         resp = self._client.chat.completions.create(
-            model=self._model(role), messages=messages, temperature=temperature, stream=True
+            model=self._model(role), messages=messages, temperature=temperature, stream=True, **self._extra
         )
         for chunk in resp:
             if chunk.choices and chunk.choices[0].delta.content:
@@ -70,7 +72,8 @@ class LLMClient:
         last_err: Exception | None = None
         for _ in range(STRUCTURED_ATTEMPTS):
             resp = self._client.chat.completions.create(
-                model=self._model(role), messages=msgs, temperature=0, response_format=response_format
+                model=self._model(role), messages=msgs, temperature=0, response_format=response_format,
+                **self._extra,
             )
             raw = resp.choices[0].message.content or ""
             try:
@@ -88,9 +91,8 @@ class LLMClient:
         return [d.embedding for d in resp.data]
 
 
-def create_llm_client(provider: str | None = None) -> LLMClient:
-    """依 LLM_PROVIDER（或指定的 provider）建立客戶端；設定缺漏時丟 ConfigError。"""
-    provider = provider or load_provider_name()
+def create_llm_client(provider: str) -> LLMClient:
+    """建立指定供應商的客戶端；設定缺漏時丟 ConfigError。"""
     if provider == "azure":
         s = load_azure_settings()
         missing = [
@@ -104,7 +106,7 @@ def create_llm_client(provider: str | None = None) -> LLMClient:
             raise ConfigError("Azure OpenAI 設定缺漏：" + "、".join(missing))
         client = AzureOpenAI(
             azure_endpoint=s.endpoint, api_key=s.api_key,
-            api_version=s.api_version, max_retries=MAX_RETRIES,
+            api_version=s.api_version, max_retries=MAX_RETRIES, timeout=TIMEOUT_S["azure"],
         )
         models = ModelNames(
             chat=s.chat_deployment,
@@ -115,7 +117,8 @@ def create_llm_client(provider: str | None = None) -> LLMClient:
     if provider == "ollama":
         o = load_ollama_settings()
         # Ollama 不驗證金鑰，但 SDK 要求非空字串
-        client = OpenAI(base_url=o.base_url, api_key="ollama", max_retries=MAX_RETRIES)
+        client = OpenAI(base_url=o.base_url, api_key="ollama", max_retries=MAX_RETRIES, timeout=TIMEOUT_S["ollama"])
         models = ModelNames(chat=o.chat_model, intent=o.intent_model, embedding=o.embedding_model)
-        return LLMClient(client, models, "ollama")
+        # qwen3 等模型預設會先「思考」：慢，且結構化輸出時常讓內容變空。關掉思考。
+        return LLMClient(client, models, "ollama", extra_body={"reasoning_effort": "none"})
     raise ConfigError(f"未知的 provider：{provider!r}")
