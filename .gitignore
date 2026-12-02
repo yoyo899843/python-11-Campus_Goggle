@@ -110,7 +110,6 @@ toxic_output.log
 # Miscellaneous
 # ========================================
 *.sh
-*.md
 .env
 .gitignore_global
 
@@ -119,3 +118,6 @@ data/
 
 # 測試
 tests/
+
+# AI 提示詞是程式的一部分，必須納入版本控制（覆蓋上面的 *.md）
+!app/ai/prompts/*.md

@@ -1,0 +1,23 @@
+id: calculus_site
+name: 微積分聯合教學網
+name_en: United Calculus Site
+synonyms:
+- 微積分
+- 微積分考古題
+- 歷屆試題
+- 百傑榜
+- calculus
+- past calculus exams
+system: 微積分聯合教學網
+entry_url: https://united-cal.math.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 查看歷屆試題與百傑榜
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://united-cal.math.ncu.edu.tw/
+contact: null
+verified: false

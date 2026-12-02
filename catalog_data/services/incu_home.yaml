@@ -1,0 +1,22 @@
+id: incu_home
+name: 服務櫃台
+name_en: iNCU Service Desk
+synonyms:
+- 服務櫃台
+- iNCU
+- 教務專區
+- 學務專區
+- service desk
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/home
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 常用的是「教務專區」與「學務專區」兩欄
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/home
+contact: null
+verified: false

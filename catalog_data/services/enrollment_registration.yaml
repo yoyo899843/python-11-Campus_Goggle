@@ -1,0 +1,24 @@
+id: enrollment_registration
+name: 學籍登錄
+name_en: Enrollment Registration
+synonyms:
+- 學籍登錄
+- 登錄學籍
+- 領學生證
+- 學生證
+- enrollment registration
+- student ID card
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/home
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 在服務櫃台完成學籍登錄
+notes:
+- 完成學籍登錄後，開學才能領學生證。
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/home
+contact: null
+verified: false

@@ -1,0 +1,24 @@
+id: study_room
+name: K書中心預約
+name_en: Study Room Reservation
+synonyms:
+- K書中心
+- 自習室
+- 預約自習
+- 讀書空間
+- study room
+- reserve a study seat
+system: 中央大學圖書館
+entry_url: https://www.lib.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 進入 K 書中心預約系統完成預約
+notes:
+- K 書中心是校內自習空間，需預約才能進入。
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.lib.ncu.edu.tw/
+contact: null
+verified: false

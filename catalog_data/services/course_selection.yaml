@@ -1,0 +1,28 @@
+id: course_selection
+name: 選課
+name_en: Course Selection
+synonyms:
+- 選課
+- 加選
+- 退選
+- 加退選
+- 選課系統
+- 查詢開課
+- course selection
+- enroll in a course
+- drop a course
+system: 中央大學選課系統
+entry_url: https://cis.ncu.edu.tw/Course/main/news/announce
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 帳號輸入學號即可（不需 @ 之後的部分）
+- 查詢選課資訊與課程內容，並由本人進行選課
+notes:
+- 加選、退選由本人在系統操作，本助理不代為執行。
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://cis.ncu.edu.tw/Course/main/news/announce
+contact: null
+verified: false

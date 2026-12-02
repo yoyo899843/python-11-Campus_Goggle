@@ -1,0 +1,23 @@
+id: service_learning
+name: 服務學習發展中心
+name_en: Service-Learning Center
+synonyms:
+- 服務學習
+- 服務學習中心
+- 服務學習發展中心
+- 活動表單下載
+- service learning center
+system: 服務學習發展中心
+entry_url: https://service-learning.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 查詢活動並報名，或下載活動相關申請表單
+notes:
+- 參加活動取得的時數計入畢業門檻。
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://service-learning.ncu.edu.tw/
+contact: null
+verified: false

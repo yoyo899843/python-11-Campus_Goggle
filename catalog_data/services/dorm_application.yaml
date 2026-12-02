@@ -1,0 +1,26 @@
+id: dorm_application
+name: 宿舍申請
+name_en: Dormitory Application
+synonyms:
+- 宿舍申請
+- 申請宿舍
+- 住宿
+- 住宿登記
+- 宿舍抽籤
+- dorm application
+- apply for dormitory
+- housing
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/home
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 在服務櫃台登記住宿意願
+notes:
+- 指引貼文所列登記時間為 8/10 至 8/21 中午十二點前（未標年份），請以當年公告為準。
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/home
+contact: null
+verified: false

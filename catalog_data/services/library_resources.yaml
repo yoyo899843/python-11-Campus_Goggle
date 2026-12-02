@@ -1,0 +1,25 @@
+id: library_resources
+name: 圖書館電子資源
+name_en: Library E-Resources
+synonyms:
+- 圖書館
+- 借書
+- 電子書
+- 電子期刊
+- library
+- e-books
+- journals
+system: 中央大學圖書館
+entry_url: https://www.lib.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 依註冊通知簽署協議
+- 開啟官方入口連結
+- 借閱電子書與期刊
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.lib.ncu.edu.tw/
+contact: null
+verified: false

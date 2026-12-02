@@ -1,0 +1,24 @@
+id: account_activation
+name: 學校帳號啟用
+name_en: School Account Activation
+synonyms:
+- 帳號啟用
+- 啟用學校帳號
+- cc 帳號
+- 學校信箱啟用
+- activate school account
+- email activation
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 先取得學號
+- 開啟官方入口連結
+- 啟用學校帳號（@cc 信箱）
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.cc.ncu.edu.tw/
+contact: null
+verified: false

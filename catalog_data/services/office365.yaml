@@ -1,0 +1,23 @@
+id: office365
+name: Office365 帳號申請
+name_en: Office 365 Account
+synonyms:
+- Office365
+- Office 365
+- 申請 office
+- 微軟帳號
+- Word Excel 帳號
+- microsoft 365 account
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 申請 Office365 帳號
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.cc.ncu.edu.tw/
+contact: null
+verified: false

@@ -1,0 +1,22 @@
+id: python_site
+name: Python 教學網
+name_en: Python Teaching Site
+synonyms:
+- python 教學網
+- python 作業
+- 微積分 python 作業
+- python homework
+- python tutorial
+system: Python 教學網
+entry_url: https://www.python.math.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 查看教材；微積分的 python 作業通常在此完成
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.python.math.ncu.edu.tw/
+contact: null
+verified: false

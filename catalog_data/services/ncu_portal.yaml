@@ -1,0 +1,24 @@
+id: ncu_portal
+name: NCU Portal 入口網站
+name_en: NCU Portal
+synonyms:
+- NCU portal
+- 中央大學入口網站
+- 入口網站
+- 找不到網站
+- 校園系統總覽
+- school portal
+system: NCU Portal
+entry_url: https://portal.ncu.edu.tw/login
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 登入後從入口網站前往各校內系統
+notes:
+- 幾乎全校網頁的連結都能從這裡進入。
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://portal.ncu.edu.tw/login
+contact: null
+verified: false

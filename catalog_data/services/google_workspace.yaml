@@ -1,0 +1,21 @@
+id: google_workspace
+name: 學校 Gmail（Google Workspace）
+name_en: School Google Workspace
+synonyms:
+- Google Workspace
+- 學校 gmail
+- 申請學校 Gmail
+- school gmail
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 透過 Portal 申請學校的 Gmail 帳號
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.cc.ncu.edu.tw/
+contact: null
+verified: false

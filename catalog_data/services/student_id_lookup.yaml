@@ -1,0 +1,22 @@
+id: student_id_lookup
+name: 學號查詢
+name_en: Student ID Lookup
+synonyms:
+- 學號查詢
+- 查學號
+- 我的學號
+- student ID
+- look up my student number
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/home
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 在服務櫃台找「學號查詢」
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/home
+contact: null
+verified: false

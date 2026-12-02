@@ -1,0 +1,24 @@
+id: campus_software
+name: 校園授權軟體
+name_en: Licensed Campus Software
+synonyms:
+- 校園授權軟體
+- 授權軟體
+- 免費軟體
+- 下載軟體
+- campus software
+- licensed software
+- free software
+system: 電子計算機中心
+entry_url: https://www.cc.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方入口連結
+- 進入「校園授權軟體」查看並下載學校授權的軟體
+notes:
+- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+sources:
+- url: https://www.cc.ncu.edu.tw/
+contact: null
+verified: false
