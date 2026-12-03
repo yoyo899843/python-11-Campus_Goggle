@@ -1,0 +1,22 @@
+id: bulletin_board
+name: 電子佈告欄
+name_en: Bulletin Board
+synonyms:
+- 電子佈告欄
+- 佈告欄
+- 學校公告
+- 最新公告
+- bulletin board
+- school announcements
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/publicService/announcementQuery
+audience: {}
+prerequisites: []
+steps:
+- 從選單「公開服務 > 電子佈告欄」進入
+notes:
+- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/publicService/announcementQuery
+contact: null
+verified: false

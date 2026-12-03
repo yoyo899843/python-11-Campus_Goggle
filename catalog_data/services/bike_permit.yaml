@@ -1,0 +1,24 @@
+id: bike_permit
+name: 自行車證申請
+name_en: Bicycle Permit
+synonyms:
+- 自行車證
+- 腳踏車證
+- 申請自行車證
+- bike permit
+- bicycle license
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/oga/affairs/bikeLicenseApply
+audience: {}
+prerequisites:
+- 需登入 iNCU
+steps:
+- 登入 iNCU 服務櫃台
+- 從選單「總務專區 > 事務 > 自行車證申請」進入
+notes:
+- 申請內容由本人填寫並送出，本助理不代為送出。
+- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/oga/affairs/bikeLicenseApply
+contact: null
+verified: false

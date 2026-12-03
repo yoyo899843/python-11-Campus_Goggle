@@ -11,16 +11,16 @@ synonyms:
 - apply for dormitory
 - housing
 system: iNCU 服務櫃台
-entry_url: https://cis.ncu.edu.tw/iNCU/home
+entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/dormRequest
 audience: {}
 prerequisites: []
 steps:
-- 開啟官方入口連結
-- 在服務櫃台登記住宿意願
+- 登入 iNCU 服務櫃台
+- 從選單「學務專區 > 宿舍申請/查詢」進入
 notes:
 - 指引貼文所列登記時間為 8/10 至 8/21 中午十二點前（未標年份），請以當年公告為準。
 - 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
 sources:
-- url: https://cis.ncu.edu.tw/iNCU/home
+- url: https://cis.ncu.edu.tw/iNCU/stdAffair/dormRequest
 contact: null
 verified: false

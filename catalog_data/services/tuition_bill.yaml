@@ -1,0 +1,25 @@
+id: tuition_bill
+name: 學費繳費單
+name_en: Tuition Bill
+synonyms:
+- 學費繳費單
+- 繳費單
+- 繳學費
+- 註冊費
+- tuition bill
+- pay tuition
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/oga/cashier/tuition
+audience: {}
+prerequisites:
+- 需登入 iNCU
+steps:
+- 登入 iNCU 服務櫃台
+- 從選單「總務專區 > 出納 > 學費繳費單」進入
+notes:
+- 繳費由本人完成，本助理不代為繳費。
+- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/oga/cashier/tuition
+contact: null
+verified: false

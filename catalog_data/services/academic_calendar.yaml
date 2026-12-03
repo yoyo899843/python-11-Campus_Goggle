@@ -1,0 +1,22 @@
+id: academic_calendar
+name: 行事曆
+name_en: University Calendar
+synonyms:
+- 行事曆
+- 學校行事曆
+- 期中考是哪一週
+- 什麼時候放假
+- academic calendar
+- school calendar
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/publicService/calenderQuery
+audience: {}
+prerequisites: []
+steps:
+- 從選單「公開服務 > 行事曆總覽」進入
+notes:
+- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/publicService/calenderQuery
+contact: null
+verified: false

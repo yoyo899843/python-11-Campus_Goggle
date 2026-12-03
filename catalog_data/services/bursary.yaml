@@ -1,0 +1,25 @@
+id: bursary
+name: 不利處境學生助學申請
+name_en: Student Bursary Application
+synonyms:
+- 助學申請
+- 助學金
+- 不利處境學生助學
+- 弱勢助學
+- bursary
+- financial aid
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/subsidy/bountyApply
+audience: {}
+prerequisites:
+- 需登入 iNCU
+steps:
+- 登入 iNCU 服務櫃台
+- 從選單「學務專區 > 就學補助 > 不利處境學生助學申請」進入
+notes:
+- 申請內容由本人填寫並送出，本助理不代為送出。
+- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/stdAffair/subsidy/bountyApply
+contact: null
+verified: false

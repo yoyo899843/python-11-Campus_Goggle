@@ -7,7 +7,7 @@ from collections.abc import Iterator
 from dataclasses import dataclass
 from typing import Literal, TypeVar
 
-from openai import AzureOpenAI, OpenAI
+from openai import AzureOpenAI, OpenAI, Timeout
 from pydantic import BaseModel, ValidationError
 
 from app.config import (
@@ -21,7 +21,12 @@ Messages = list[dict[str, str]]
 T = TypeVar("T", bound=BaseModel)
 
 MAX_RETRIES = 1  # 網路層重試；有備援鏈時要快速失敗，交給下一個供應商
-TIMEOUT_S = {"azure": 10.0, "ollama": 30.0}  # 本機模型冷啟動較慢
+# 回應可以等久一點（本機模型冷啟動較慢），但「連不上」要很快放棄，才能儘早退到下一個備援
+CONNECT_TIMEOUT_S = 3.0
+TIMEOUT_S = {
+    "azure": Timeout(10.0, connect=CONNECT_TIMEOUT_S),
+    "ollama": Timeout(30.0, connect=CONNECT_TIMEOUT_S),
+}
 STRUCTURED_ATTEMPTS = 2  # 結構化輸出驗證失敗時的重試次數
 
 

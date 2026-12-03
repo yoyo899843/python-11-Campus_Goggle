@@ -9,16 +9,16 @@ synonyms:
 - enrollment registration
 - student ID card
 system: iNCU 服務櫃台
-entry_url: https://cis.ncu.edu.tw/iNCU/home
+entry_url: https://cis.ncu.edu.tw/iNCU/academic/register/registerFlow
 audience: {}
 prerequisites: []
 steps:
-- 開啟官方入口連結
-- 在服務櫃台完成學籍登錄
+- 登入 iNCU 服務櫃台
+- 從選單「教務專區 > 學籍/註冊 > 學籍登錄」進入
 notes:
 - 完成學籍登錄後，開學才能領學生證。
 - 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
 sources:
-- url: https://cis.ncu.edu.tw/iNCU/home
+- url: https://cis.ncu.edu.tw/iNCU/academic/register/registerFlow
 contact: null
 verified: false

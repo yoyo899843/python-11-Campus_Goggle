@@ -1,0 +1,25 @@
+id: mail_pickup
+name: 代領郵件查詢
+name_en: Mail Pickup Query
+synonyms:
+- 郵件代領
+- 領包裹
+- 查包裹
+- 掛號信
+- 代領郵件查詢
+- package pickup
+- check my mail
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/oga/documents/personalPostalQuery
+audience: {}
+prerequisites:
+- 需登入 iNCU
+steps:
+- 登入 iNCU 服務櫃台
+- 從選單「總務專區 > 文書 > 個人/單位代領郵件查詢」進入
+notes:
+- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+sources:
+- url: https://cis.ncu.edu.tw/iNCU/oga/documents/personalPostalQuery
+contact: null
+verified: false
