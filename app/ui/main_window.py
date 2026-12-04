@@ -1,4 +1,4 @@
-"""主視窗：對話區、步驟清單、輸入框。初版不含 AI，使用關鍵字檢索。"""
+"""主視窗：左側對話、右側事項詳情、下方輸入列。"""
 import queue
 import threading
 import tkinter as tk
@@ -11,15 +11,23 @@ from app.catalog import load_catalog, load_departments
 from app.models import OTHER_DEPARTMENT, ServiceEntry, UserProfile
 from app.ui import theme
 from app.ui.setup_dialog import SetupDialog
+from app.ui.widgets import DetailPanel, ReadonlyText
 
 POLL_MS = 100
+BUSY_MS = 400
+EXAMPLES = ["我要請假", "我想加入社團", "宿舍網路被鎖了"]
 
 
 class MainWindow:
+    SOURCE_LABEL = {"azure": "Azure OpenAI", "ollama": "Ollama", "keyword": "關鍵字比對"}
+
     def __init__(self, root: tk.Tk, ai: AIService | None = None, profile: UserProfile | None = None):
         self.root = root
         root.title("校園服務 AI 總機")
-        root.geometry("820x600")
+        width = min(theme.px(root, 960), root.winfo_screenwidth() - 40)
+        height = min(theme.px(root, 640), root.winfo_screenheight() - 80)
+        root.geometry(f"{width}x{height}")
+        root.minsize(min(theme.px(root, 760), width), min(theme.px(root, 480), height))
 
         self.ai = ai or default_service()
         self.entries = load_catalog()
@@ -27,53 +35,68 @@ class MainWindow:
         # 傳入 profile（示範模式）時不讀本機設定，也就不會彈出首次設定視窗
         self.profile: UserProfile | None = profile or profile_store.load_profile()
         self.current_entry: ServiceEntry | None = None
+        self.busy = False  # 一次只處理一個提問，避免結果交錯
+        self._busy_ticks = 0
+        self._links = 0
         # 背景執行緒 → 主執行緒的結果佇列（tkinter 元件只能在主執行緒操作）
         self.results: queue.Queue = queue.Queue()
 
         self.theme_name = theme.initial_theme()
+        theme.setup_fonts(root)
         self._build()
         self._apply_theme()
+        self._set_entry(None)
         self.root.after(POLL_MS, self._poll)
         # 等主視窗實際顯示完成再彈出設定視窗，否則焦點與前景順序會錯亂
         self.root.after(200, self._first_run)
 
     # ---- 版面 ----
     def _build(self) -> None:
-        top = ttk.Frame(self.root, padding=(8, 8, 8, 0))
+        def px(n: int) -> int:
+            return theme.px(self.root, n)
+
+        top = ttk.Frame(self.root, padding=(px(16), px(12), px(16), 0))
         top.pack(fill="x")
-        self.profile_label = ttk.Label(top)
-        self.profile_label.pack(side="left")
+        titles = ttk.Frame(top)
+        titles.pack(side="left")
+        ttk.Label(titles, text="校園服務 AI 總機", style="Title.TLabel").pack(anchor="w")
+        self.profile_label = ttk.Label(titles, style="Muted.TLabel")
+        self.profile_label.pack(anchor="w")
         ttk.Button(top, text="設定", command=self._open_setup).pack(side="right")
         self.theme_btn = ttk.Button(top, command=self._toggle_theme)
-        self.theme_btn.pack(side="right", padx=(0, 8))
+        self.theme_btn.pack(side="right", padx=(0, px(8)))
 
-        body = ttk.PanedWindow(self.root, orient="vertical")
-        body.pack(fill="both", expand=True, padx=8, pady=8)
-
-        # 不用 ScrolledText：它內建的 tk 捲軸不吃主題色，深色模式會是一條亮白
-        chat_box = ttk.Frame(body)
-        self.chat = tk.Text(chat_box, wrap="word", state="disabled", height=14)
-        scroll = ttk.Scrollbar(chat_box, orient="vertical", command=self.chat.yview)
-        self.chat.configure(yscrollcommand=scroll.set)
-        scroll.pack(side="right", fill="y")
-        self.chat.pack(side="left", fill="both", expand=True)
-        body.add(chat_box, weight=3)
-
-        steps = ttk.Frame(body)
-        self.tree = ttk.Treeview(steps, columns=("step",), show="headings", height=6)
-        self.tree.heading("step", text="步驟")
-        self.tree.column("step", anchor="w")
-        self.tree.pack(side="top", fill="both", expand=True)
-        self.open_btn = ttk.Button(steps, text="開啟官方連結", command=self._open_link, state="disabled")
-        self.open_btn.pack(side="bottom", anchor="e", pady=(4, 0))
-        body.add(steps, weight=1)
-
-        bottom = ttk.Frame(self.root, padding=(8, 0, 8, 8))
-        bottom.pack(fill="x")
-        self.input = ttk.Entry(bottom)
+        # 輸入列要先 pack（side=bottom），視窗縮小時才不會被擠出畫面
+        bottom = ttk.Frame(self.root, padding=(px(16), 0, px(16), px(14)))
+        bottom.pack(side="bottom", fill="x")
+        self.input = ttk.Entry(bottom, font="TkTextFont")
         self.input.pack(side="left", fill="x", expand=True)
         self.input.bind("<Return>", lambda _e: self._send())
-        ttk.Button(bottom, text="送出", command=self._send).pack(side="left", padx=(8, 0))
+        self.send_btn = ttk.Button(bottom, text="送出", style="Accent.TButton", command=self._send)
+        self.send_btn.pack(side="left", fill="y", padx=(px(8), 0))
+
+        assist = ttk.Frame(self.root, padding=(px(16), 0, px(16), px(8)))
+        assist.pack(side="bottom", fill="x")
+        self.examples = ttk.Frame(assist)
+        self.examples.pack(side="left")
+        ttk.Label(self.examples, text="試試看：", style="Muted.TLabel").pack(side="left")
+        for text in EXAMPLES:
+            ttk.Button(self.examples, text=text, style="Chip.TButton",
+                       command=lambda t=text: self._ask(t)).pack(side="left", padx=(0, px(6)))
+        self.status = ttk.Label(assist, style="Muted.TLabel")
+        self.status.pack(side="right")
+
+        body = ttk.Frame(self.root, padding=(px(16), px(12), px(16), px(8)))
+        body.pack(fill="both", expand=True)
+        body.rowconfigure(0, weight=1)
+        body.columnconfigure(0, weight=3, uniform="col")
+        body.columnconfigure(1, weight=2, uniform="col")
+        self.chat_box = ReadonlyText(body)
+        self.chat = self.chat_box.text
+        self.chat_box.grid(row=0, column=0, sticky="nsew", padx=(0, px(12)))
+        self.detail = DetailPanel(body, on_open=self._open_link)
+        self.detail.grid(row=0, column=1, sticky="nsew")
+        self.open_btn = self.detail.open_btn
 
         self._refresh_profile_label()
 
@@ -81,12 +104,24 @@ class MainWindow:
     def _apply_theme(self) -> None:
         p = theme.apply_theme(self.root, self.theme_name)
         self.palette = p
-        self.chat.config(bg=p["surface"], fg=p["fg"], insertbackground=p["fg"],
-                         selectbackground=p["select"], selectforeground=p["fg"],
-                         highlightbackground=p["border"], highlightcolor=p["border"])
-        self.chat.tag_configure("user", foreground=p["accent"])
-        self.chat.tag_configure("bot", foreground=p["fg"])
-        self.chat.tag_configure("hint", foreground=p["muted"])
+        family, size = theme.setup_fonts(self.root)
+        self.chat_box.apply_palette(p)
+        self.detail.apply_palette(p, family, size)
+
+        def px(n: int) -> int:
+            return theme.px(self.root, n)
+
+        chat = self.chat
+        chat.configure(font=(family, size + 1), spacing2=px(4))
+        chat.tag_configure("user", justify="right", background=p["bubble"], foreground=p["fg"],
+                           lmargin1=px(80), lmargin2=px(80), lmargincolor=p["surface"],
+                           spacing1=px(6), spacing3=px(6))
+        chat.tag_configure("user_end", justify="right", spacing3=px(12))
+        chat.tag_configure("bot", foreground=p["fg"], rmargin=px(40))
+        chat.tag_configure("hint", foreground=p["muted"])
+        chat.tag_configure("meta", foreground=p["muted"], font=(family, size - 1))
+        chat.tag_configure("link", foreground=p["accent"], underline=True)
+        chat.tag_configure("gap", font=(family, size - 3))
         self.theme_btn.config(text="淺色模式" if self.theme_name == "dark" else "深色模式")
 
     def _toggle_theme(self) -> None:
@@ -112,7 +147,7 @@ class MainWindow:
         self._focus_input()
 
     def _open_setup(self) -> None:
-        dlg = SetupDialog(self.root, self.departments, self.profile)
+        dlg = SetupDialog(self.root, self.departments, self.profile, self.theme_name)
         self.root.wait_window(dlg)
         if dlg.result is not None:
             self.profile = dlg.result
@@ -130,63 +165,112 @@ class MainWindow:
             self.profile_label.config(text=f"背景：{p.department}　{p.grade.value}")
 
     # ---- 對話 ----
-    def _say(self, text: str, tag: str) -> None:
+    def _write(self, *chunks: tuple[str, str | tuple[str, ...]]) -> None:
+        """把多段 (文字, 標籤) 接在對話末尾。"""
         self.chat.config(state="normal")
-        self.chat.insert("end", text + "\n\n", tag)
+        for text, tags in chunks:
+            self.chat.insert("end", text, tags)
         self.chat.config(state="disabled")
         self.chat.see("end")
 
-    def _send(self) -> None:
-        text = self.input.get().strip()
-        if not text:
+    def _say(self, text: str, tag: str) -> None:
+        self._write((text, tag), ("\n", tag), ("\n", "gap"))
+
+    def _say_user(self, text: str) -> None:
+        # 換行不加底色標籤，否則底色會一路延伸到右邊界
+        self._write((f"  {text}  ", "user"), ("\n", "user_end"))
+
+    def _ask(self, text: str) -> None:
+        if self.busy:
             return
         self.input.delete(0, "end")
-        self._say(f"你：{text}", "user")
+        self.input.insert(0, text)
+        self._send()
+
+    def _send(self) -> None:
+        text = self.input.get().strip()
+        if not text or self.busy:
+            return
+        self.input.delete(0, "end")
+        self.examples.pack_forget()
+        self._say_user(text)
+        self._set_busy(True)
         profile = self.profile or UserProfile()
         # 之後接 Azure OpenAI 時沿用同一模式：工作放背景執行緒，結果丟回佇列
         threading.Thread(target=self._work, args=(text, profile), daemon=True).start()
 
+    def _set_busy(self, busy: bool) -> None:
+        self.busy = busy
+        self.send_btn.config(state="disabled" if busy else "normal")
+        self._busy_ticks = 0
+        if busy:
+            self._animate_busy()
+        else:
+            self.status.config(text="")
+
+    def _animate_busy(self) -> None:
+        if not self.busy:
+            return
+        self.status.config(text="查詢中" + "．" * (self._busy_ticks % 3 + 1))
+        tick = self._busy_ticks = self._busy_ticks + 1
+        # 只有目前這一輪的計時器會續排；上一輪殘留的回呼在此結束
+        self.root.after(BUSY_MS, lambda: tick == self._busy_ticks and self._animate_busy())
+
     def _work(self, text: str, profile: UserProfile) -> None:
         # AI 呼叫（含備援）可能耗時數秒，必須在背景執行緒；結果丟回佇列給主執行緒
-        self.results.put(self.ai.understand(text, profile, self.entries))
+        try:
+            self.results.put(self.ai.understand(text, profile, self.entries))
+        except Exception as e:  # noqa: BLE001 — 沒接住的話介面會永遠停在「查詢中」
+            self.results.put(e)
 
     def _poll(self) -> None:
         try:
             while True:
-                self._show(self.results.get_nowait())
+                result = self.results.get_nowait()
+                self._set_busy(False)
+                if isinstance(result, Exception):
+                    self._say(f"查詢時發生錯誤（{result.__class__.__name__}），請再試一次。", "hint")
+                else:
+                    self._show(result)
         except queue.Empty:
             pass
         self.root.after(POLL_MS, self._poll)
 
-    SOURCE_LABEL = {"azure": "Azure OpenAI", "ollama": "Ollama", "keyword": "關鍵字比對"}
-
     def _show(self, u: Understanding) -> None:
-        note = f"（判斷來源：{self.SOURCE_LABEL.get(u.source, u.source)}）"
+        note = f"判斷來源：{self.SOURCE_LABEL.get(u.source, u.source)}"
         if u.degraded:
-            note = "（AI 目前無法使用，已改用關鍵字比對）"
+            note = "AI 目前無法使用，已改用關鍵字比對"
+        self._set_entry(u.entry)
         if u.entry is None:
-            self._set_entry(None)
             msg = u.clarifying_question or "未找到明確對應的服務。可以換個說法描述，或再多說明一點需求。"
-            self._say(f"{msg}\n{note}", "bot")
+            self._write((f"{msg}\n", "bot"), (f"{note}\n", "meta"), ("\n", "gap"))
             return
         best = u.entry
-        self._set_entry(best)
-        lines = [f"建議使用：{best.name}（{best.system}）"]
+        self._write((f"建議使用：{best.name}（{best.system}）\n", "bot"))
         if not best.verified:
-            lines.append("※ 此條目尚未經人工驗證，請以官方頁面為準。")
+            self._write(("※ 此條目尚未經人工驗證，請以官方頁面為準。\n", "hint"))
         if u.alternatives:
-            lines.append("你也可能想問：" + "、".join(e.name for e in u.alternatives))
-        lines.append(note)
-        self._say("\n".join(lines), "bot")
+            self._write(("你也可能想問：", "bot"))
+            for i, entry in enumerate(u.alternatives):
+                if i:
+                    self._write(("、", "bot"))
+                self._write((entry.name, ("link", self._link_tag(entry))))
+            self._write(("\n", "bot"))
+        self._write((f"{note}\n", "meta"), ("\n", "gap"))
 
-    # ---- 步驟與連結 ----
+    def _link_tag(self, entry: ServiceEntry) -> str:
+        """建立一個點了會在右側顯示該事項的標籤。"""
+        self._links += 1
+        tag = f"link{self._links}"
+        self.chat.tag_bind(tag, "<Button-1>", lambda _e: self._set_entry(entry))
+        self.chat.tag_bind(tag, "<Enter>", lambda _e: self.chat.config(cursor="hand2"))
+        self.chat.tag_bind(tag, "<Leave>", lambda _e: self.chat.config(cursor="arrow"))
+        return tag
+
+    # ---- 事項詳情與連結 ----
     def _set_entry(self, entry: ServiceEntry | None) -> None:
         self.current_entry = entry
-        self.tree.delete(*self.tree.get_children())
-        if entry:
-            for i, s in enumerate(entry.steps, 1):
-                self.tree.insert("", "end", values=(f"{i}. {s}",))
-        self.open_btn.config(state="normal" if entry else "disabled")
+        self.detail.show(entry)
 
     def _open_link(self) -> None:
         if self.current_entry:

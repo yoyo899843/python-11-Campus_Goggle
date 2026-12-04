@@ -4,6 +4,7 @@ import argparse
 import tkinter as tk
 
 from app.ui.main_window import MainWindow
+from app.ui.theme import enable_high_dpi
 
 
 def main() -> None:
@@ -11,6 +12,7 @@ def main() -> None:
     parser.add_argument("--demo", action="store_true", help="示範模式：自動輸入示範句")
     args = parser.parse_args()
 
+    enable_high_dpi()  # 必須在建立 Tk 之前
     root = tk.Tk()
     if args.demo:
         from app.ui.demo import DEMO_PROFILE, run_demo

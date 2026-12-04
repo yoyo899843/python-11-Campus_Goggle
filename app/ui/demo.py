@@ -25,6 +25,13 @@ def run_demo(win, sentences=DEMO_SENTENCES, start_ms=1500, type_ms=120, pause_ms
 
     def submit(i: int) -> None:
         win._send()
-        after(pause_ms, next_sentence, i + 1)
+        wait_reply(i)
+
+    def wait_reply(i: int) -> None:
+        # 回覆出來後才開始計停留時間，否則慢的模型會讓下一句被忽略
+        if win.busy:
+            after(200, wait_reply, i)
+        else:
+            after(pause_ms, next_sentence, i + 1)
 
     after(start_ms, next_sentence, 0)
