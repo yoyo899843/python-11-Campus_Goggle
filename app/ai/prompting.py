@@ -3,6 +3,7 @@ import unicodedata
 
 from app.config import PROMPTS_DIR
 from app.models import ServiceEntry, UserProfile
+from app.security.redact import redact
 
 MAX_USER_CHARS = 500
 
@@ -29,8 +30,8 @@ def build_understand_messages(text: str, profile: UserProfile, candidates: list[
         .replace("{grade}", profile.grade.value)
         .replace("{catalog}", _catalog_lines(candidates))
     )
-    # 使用者輸入只放在 user 訊息，不拼進 system
+    # 使用者輸入只放在 user 訊息，不拼進 system；先遮蔽再截斷，避免截一半的號碼漏過規則
     return [
         {"role": "system", "content": system},
-        {"role": "user", "content": sanitize(text, MAX_USER_CHARS)},
+        {"role": "user", "content": sanitize(redact(text), MAX_USER_CHARS)},
     ]

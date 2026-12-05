@@ -64,6 +64,7 @@ app/
     prompts/         system prompt
   catalog/           服務目錄載入與驗證
   models/            資料模型（pydantic）
+  security/          個資遮蔽
   ui/                tkinter 介面
   config.py          讀取環境變數與 .env
   profile_store.py   系所與年級的本機儲存
@@ -72,7 +73,7 @@ catalog_data/
   departments.yaml   系所清單
 ```
 
-`app/browser/`、`app/prefill/`、`app/security/` 目前是預留的空目錄。
+`app/browser/`、`app/prefill/` 目前是預留的空目錄。
 
 ## 新增或修改服務事項
 
@@ -113,4 +114,5 @@ verified: false              # 人工核對過官方頁面後才改成 true
 - 繳費、退選、正式送出等不可逆操作，一律由使用者本人操作。
 - 不提供法律、醫療等專業意見。
 - 系所、年級與介面設定只存在本機的 `data/`。
-- 使用 Azure OpenAI 時，輸入的句子與系所、年級會送到雲端服務。**目前尚未做個資遮蔽**，請勿在輸入中填寫學號、電話等個人資料。
+- 使用 Azure OpenAI 時，輸入的句子與系所、年級會送到雲端服務。
+- 句子送進模型前會遮蔽 Email、身分證與居留證號、卡號、電話、學號等格式固定的資料，以及接在「密碼」「password」後面的字串。**姓名、地址等沒有固定格式的內容不會被遮蔽**，請勿填寫；本工具任何時候都不需要你的密碼。
