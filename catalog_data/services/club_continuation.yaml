@@ -1,0 +1,35 @@
+id: club_continuation
+name: 社團延續與社長交接
+name_en: Club Renewal and Leader Handover
+synonyms:
+- 社團延續
+- 延續組織
+- 社長交接
+- 社團長交接
+- 換社長
+- 重啟社團
+- club handover
+- renew a club
+system: iNCU 學生事務
+entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApply
+audience: {}
+prerequisites: []
+steps:
+- 由原任社團長登入服務櫃台，點「學務專區 > 學生組織 > 學生組織申請單 > 學生組織申請」
+- 申請單類型選「組織延續」，選擇社團並確認資料
+- 不換社長：召集人欄勾「同申請人」；換社長：不要勾，填新任社長（新任若原是成員，要先從成員欄移除）
+- 清查成員後儲存；換社長時，新任社長須到「個人組織參與歷程管理」點同意加入
+- 由本人送審
+notes:
+- 只有召集人可以辦理，期限為學期結束日前 75 天內（上學期結束日 1/31、下學期 7/31）。
+- 更換指導老師要先交指導老師資料表與學生事務申請表給課外組。
+- 已停止運作的社團要走「重啟組織」。
+- 交接清單與成果報告表在課外組下載專區。
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
+sources:
+- url: https://club.adm.ncu.edu.tw/download
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
+verified: false

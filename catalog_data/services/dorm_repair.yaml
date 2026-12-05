@@ -1,0 +1,30 @@
+id: dorm_repair
+name: 宿舍與校園修繕
+name_en: Repair Request
+synonyms:
+- 宿舍修繕
+- 報修
+- 東西壞了
+- 燈壞了
+- 冷氣壞了
+- 漏水
+- repair request
+- something is broken
+system: 修繕系統
+entry_url: https://repair.ncu.edu.tw/RepairSystem/
+audience: {}
+prerequisites: []
+steps:
+- 開啟修繕系統並登入
+- 填寫地點與故障情形，由本人送出
+- 宿舍內的問題也可洽所屬宿舍傳達室
+notes:
+- 宿舍網路問題請改用宿網系統的報修。
+- 僅依新生知訊網常用連結收錄，操作步驟未查證。
+sources:
+- url: https://ncufresh.ncu.edu.tw/link
+contact:
+  unit: 住宿服務組
+  phone: 03-422-7151 分機 57282、57290
+  email: ncu57290@cc.ncu.edu.tw
+verified: false

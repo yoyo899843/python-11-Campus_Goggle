@@ -1,0 +1,31 @@
+id: freshman_english
+name: 大一英文
+name_en: Freshman English
+synonyms:
+- 大一英文
+- 英文分級
+- 分級測驗
+- 英文免修
+- 英文畢業門檻
+- freshman english
+- english placement test
+system: 語言中心
+entry_url: https://www.lc.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 有學測英文成績者由語言中心依成績分班並預選，不需自行初選
+- 沒有學測英文成績的非英文系學生，參加分級測驗
+- 登入選課系統查詢課表
+- 免修、抵免與畢業門檻請看語言中心公告
+notes:
+- 上、下學期各 3 學分；下學期不需修課者於加退選期間到語言中心辦理退選。
+- 非英文系學生另需通過英外文畢業門檻。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-07-29
+contact:
+  unit: 語言中心
+  phone: 03-422-7151 分機 33800、33816
+verified: false

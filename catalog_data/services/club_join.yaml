@@ -1,16 +1,30 @@
 id: club_join
 name: 加入社團
 name_en: Join a Club
-synonyms: [加入社團, 參加社團, 社團申請, 入社, join a club, club membership]
+synonyms:
+- 加入社團
+- 參加社團
+- 社團申請
+- 入社
+- join a club
+- club membership
 system: iNCU 學生事務
 entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApplyList
-audience: {}          # 空白 = 全體適用
-prerequisites: []     # TODO 待人工補充
+audience: {}
+prerequisites: []
 steps:
-  - 開啟官方入口連結
+- 登入服務櫃台（iNCU），點「學務專區 > 學生組織 > 學生組織總覽」
+- 找到想加入的組織（可用關鍵字查詢），點「我要加入」
+- 填寫加入理由（該組織有要求時可上傳附件），由本人送出
+- 等社團負責人在學務系統審核通過後即正式加入
 notes:
-  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+- 不通過時，服務櫃台會顯示不同意加入的訊息。
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
 sources:
-  - url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApplyList           # TODO 補上 updated: YYYY-MM-DD
-contact: null         # TODO 待補負責單位
+- url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApplyList
+- url: https://club.adm.ncu.edu.tw/download
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
 verified: false

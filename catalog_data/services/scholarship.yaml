@@ -1,0 +1,28 @@
+id: scholarship
+name: 獎學金查詢與申請
+name_en: Scholarships
+synonyms:
+- 獎學金
+- 獎助學金
+- 工讀金
+- scholarship
+- apply for scholarship
+system: 獎學金系統
+entry_url: https://cis.ncu.edu.tw/Scholarship
+audience: {}
+prerequisites: []
+steps:
+- 開啟獎學金系統查詢可申請的項目
+- 確認資格、期限與應備文件
+- 由本人依各項目說明提出申請
+notes:
+- 不利處境學生另有助學措施與學雜費減免。
+- 新生知訊網的「學習資訊」有獎學金彙整 PDF。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/link
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-07-29
+contact:
+  unit: 學務處生活輔導組
+verified: false

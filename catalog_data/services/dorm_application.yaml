@@ -15,12 +15,20 @@ entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/dormRequest
 audience: {}
 prerequisites: []
 steps:
-- 登入 iNCU 服務櫃台
-- 從選單「學務專區 > 宿舍申請/查詢」進入
+- 登入服務櫃台（iNCU），先完成個人信箱確認
+- 到「學務專區 > 宿舍申請／查詢」由本人登記住宿意願
+- 在同一處查詢分發結果與寢室
 notes:
-- 指引貼文所列登記時間為 8/10 至 8/21 中午十二點前（未標年份），請以當年公告為準。
-- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+- 不住宿也要登記，並上傳取消住宿申請單。
+- 轉學生另填住宿服務組公告的登記表單。
+- 休學、退學、畢業者離校前須先完成退宿檢查。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
 sources:
 - url: https://cis.ncu.edu.tw/iNCU/stdAffair/dormRequest
-contact: null
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/dormitory
+  updated: 2026-08-06
+contact:
+  unit: 住宿服務組
+  phone: 03-422-7151 分機 57282、57290
+  email: ncu57290@cc.ncu.edu.tw
 verified: false

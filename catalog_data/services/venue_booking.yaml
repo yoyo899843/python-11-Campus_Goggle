@@ -1,0 +1,35 @@
+id: venue_booking
+name: 社團場地預約
+name_en: Club Venue Booking
+synonyms:
+- 借場地
+- 場地預約
+- 社團場地
+- 借活動室
+- 借小禮堂
+- 舞蹈教室借用
+- book a venue
+- reserve a room for club
+system: 課外活動組網站
+entry_url: https://club.adm.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 由社團成員登入課外活動組網站
+- 點「場地 > 場地預約」，閱讀注意事項後同意
+- 選擇場地與日期，填寫時段、活動名稱與驗證碼後送出預約
+- 再到「企劃書 > 申請企劃書」連結已預約的場地
+notes:
+- 一般社團只能預約 7 日後的場地，最早可預約到 30 天後（以系統顯示為準）。
+- 舞蹈教室週間晚上不可借；校園 KTV 僅週間晚上可借。
+- 使用日 14 天前要完成企劃書與表單簽核。
+- 尚未完成交接的社團無法借場地。
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
+sources:
+- url: https://club.adm.ncu.edu.tw/download
+- url: https://club.adm.ncu.edu.tw/docs
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
+verified: false

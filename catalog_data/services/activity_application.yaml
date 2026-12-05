@@ -1,17 +1,33 @@
 id: activity_application
 name: 社團活動申請
 name_en: Club Activity Application
-synonyms: [舉辦活動, 活動申請, 社長申請活動, 社團辦活動, apply to host an event, club event application]
+synonyms:
+- 舉辦活動
+- 活動申請
+- 社長申請活動
+- 社團辦活動
+- apply to host an event
+- club event application
 system: iNCU 活動管理
 entry_url: https://cis.ncu.edu.tw/NcuSys/messageNotice/activitySetting/activityManagement
-audience: {}          # 空白 = 全體適用
-prerequisites: []     # TODO 待人工補充
+audience: {}
+prerequisites:
+- 具有開設活動權限（沒看到「活動管理」時，請社團長到學務系統開啟）
 steps:
-  - 開啟官方入口連結
+- 由 Portal 進入「校務行政 > 其他資源服務 > 全校綜合服務管理系統」
+- 點「訊息與活動 > 活動報名 > 活動管理」，新增活動並填寫活動資訊與參與對象後儲存
+- 在該活動點「管理場次」新增場次，填寫時間、地點與人數
+- 確認內容後由本人送審；審核完成後才能設定上架
 notes:
-  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
-  - 供社長等活動負責人使用。
+- 要申請服務學習時數的場次，請至少在 14 個工作天前完成申請。
+- 活動至少要有一個場次才能送審；時數標籤在審核通過後不能再改。
+- 活動單在此系統線上簽核，不需跑紙本。
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
 sources:
-  - url: https://cis.ncu.edu.tw/NcuSys/messageNotice/activitySetting/activityManagement           # TODO 補上 updated: YYYY-MM-DD
-contact: null         # TODO 待補負責單位
+- url: https://cis.ncu.edu.tw/NcuSys/messageNotice/activitySetting/activityManagement
+- url: https://club.adm.ncu.edu.tw/download
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
 verified: false

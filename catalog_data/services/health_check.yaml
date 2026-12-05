@@ -1,0 +1,30 @@
+id: health_check
+name: 新生健康檢查
+name_en: Freshman Health Check
+synonyms:
+- 新生健檢
+- 健康檢查
+- 體檢
+- 健檢時間
+- health check
+- physical examination
+system: 學務處衛生保健組
+entry_url: https://health.ncu.edu.tw/zh/page/freshman_health_check
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方頁面查詢本學年的健檢日期與系所時段
+- 填妥學生健康資料卡並貼上照片
+- 檢查前空腹 6～8 小時，依時段到場受檢並繳回資料卡
+notes:
+- 自費 780 元，現場只收現金；持低收入戶證明免費。
+- 無法到校者可自行至醫療院所檢查，表格於開學日前交衛保組。
+- 新生健檢是註冊應辦事項。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/freshman_week
+  updated: 2026-08-05
+contact:
+  unit: 學務處衛生保健組
+  phone: 03-422-7151 分機 57270
+verified: false

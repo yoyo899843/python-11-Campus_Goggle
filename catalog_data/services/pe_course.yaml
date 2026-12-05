@@ -1,0 +1,30 @@
+id: pe_course
+name: 體育課程
+name_en: Physical Education
+synonyms:
+- 體育課
+- 體育選課
+- 興趣選項
+- 適應體育
+- 體育必修
+- PE class
+- physical education
+system: 體育室
+entry_url: https://pe.ncu.edu.tw/category/23.html
+audience: {}
+prerequisites: []
+steps:
+- 開啟體育室課程頁面查看規定與開課項目
+- 大一原班上課；大二以上在選課系統自選興趣項目
+- 需要適應體育者，持三個月內公立醫院診斷證明到體育室加選
+notes:
+- 必修五學期、不計學分；興趣選項不得修相同名稱課程（代表隊、適應體育除外）。
+- 每學期限修一門；重修者至多兩門。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-07-29
+contact:
+  unit: 體育室
+  phone: 03-422-7151 分機 57251～57254
+verified: false

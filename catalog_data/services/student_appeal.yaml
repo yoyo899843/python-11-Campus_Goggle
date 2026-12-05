@@ -1,0 +1,30 @@
+id: student_appeal
+name: 學生申訴
+name_en: Student Appeal
+synonyms:
+- 學生申訴
+- 不服處分
+- 申訴懲處
+- 申評會
+- student appeal
+- appeal a decision
+system: 學生申訴評議委員會
+entry_url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/student_rights
+audience: {}
+prerequisites: []
+steps:
+- 到學務處網頁下載學生申訴書
+- 填寫事實、理由、證據與訴求，由本人親筆簽名
+- 送到學務處（中正圖書館）2 樓處本部的申訴收件窗口
+notes:
+- 須在收到處分次日起 20 日內提出，同一案件以一次為限。
+- 一般建議或陳情請改用學生意見反映中心。
+- 本助理不提供法律意見。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/student_rights
+  updated: 2026-08-06
+contact:
+  unit: 學務處
+  phone: 03-422-7151 分機 57201
+verified: false

@@ -1,0 +1,30 @@
+id: club_forms
+name: 社團表單與法規下載
+name_en: Club Forms and Regulations
+synonyms:
+- 社團表單
+- 社團章程範本
+- 社團報帳
+- 社團郵局帳戶
+- 幹部證明
+- 社團法規
+- club forms
+- club constitution template
+system: 課外活動組網站
+entry_url: https://club.adm.ncu.edu.tw/download
+audience: {}
+prerequisites: []
+steps:
+- 開啟下載專區
+- 依類別下載：交接、成立新社團、郵局帳戶、開會紀錄、報帳及財產、幹部證明等表單
+notes:
+- 社團輔導、評鑑、場地管理等辦法在 https://club.adm.ncu.edu.tw/regulations
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
+sources:
+- url: https://club.adm.ncu.edu.tw/download
+- url: https://club.adm.ncu.edu.tw/regulations
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
+verified: false

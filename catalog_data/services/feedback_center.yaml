@@ -1,0 +1,29 @@
+id: feedback_center
+name: 學生意見反映
+name_en: Student Feedback Center
+synonyms:
+- 意見反映
+- 反映問題
+- 投訴學校
+- 陳情
+- 建議學校
+- feedback
+- complaint
+system: 學生意見反映中心
+entry_url: https://careyou.ncu.edu.tw/ncuCareYou/login.php
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方頁面，用 Portal 帳號登入
+- 由本人填寫並送出意見
+- 等承辦單位回覆
+notes:
+- 僅供校內教職員工生使用，請理性發言。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/student_rights
+  updated: 2026-07-29
+contact:
+  unit: 學務處
+  phone: 03-422-7151 分機 57201
+verified: false

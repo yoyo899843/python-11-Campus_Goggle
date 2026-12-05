@@ -15,11 +15,19 @@ audience: {}
 prerequisites:
 - 需登入 iNCU
 steps:
-- 登入 iNCU 服務櫃台
-- 從選單「總務專區 > 文書 > 個人/單位代領郵件查詢」進入
+- 登入服務櫃台（iNCU），點「總務專區 > 文書 >「個人／單位」代領郵件查詢」
+- 本人帶學生證到行政大樓 1 樓文書組領取；代領需帶收件人與代領人雙方學生證
 notes:
-- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+- 領件時間：上班日 08:30～12:20、13:00～16:50；當日上午送達的郵件 13:30 後可領。
+- 掛號郵件公告後 15 日（含假日）未領會退件；訴訟文書與雙掛號為 2 個工作日。
+- 掛號郵件建檔後系統會寄通知到學校信箱。
+- 貨運公司的包裹由貨運直接聯絡收件人。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
 sources:
 - url: https://cis.ncu.edu.tw/iNCU/oga/documents/personalPostalQuery
-contact: null
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/dormitory
+  updated: 2026-08-13
+contact:
+  unit: 總務處文書組
+  phone: 03-422-7151 分機 57354、57353
 verified: false

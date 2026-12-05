@@ -1,0 +1,30 @@
+id: campus_dining
+name: 校園餐廳與商店
+name_en: Campus Dining and Shops
+synonyms:
+- 學校餐廳
+- 哪裡吃飯
+- 松果餐廳
+- 超商
+- 書局
+- 理髮
+- campus food
+- where to eat on campus
+system: 新生知訊網
+entry_url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/dormitory
+audience: {}
+prerequisites: []
+steps:
+- 松果餐廳（近男 7 舍）：超商、早午餐、麵食、韓式料理等
+- 14 舍 B1 商場：無人超商、影印、生活百貨
+- 11 舍 B1：敦煌書局、眼鏡行、美髮；14 舍旁有郵局
+- 小木屋鬆餅（志希館與綜教館間）、路易莎（人社大樓 1 樓）
+notes:
+- 松苑餐廳與第九餐廳公告時為整修中，現況未確認。
+- 本助理不提供訂餐或訂位。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/dormitory
+  updated: 2026-08-06
+contact: null
+verified: false

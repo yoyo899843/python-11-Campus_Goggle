@@ -1,16 +1,37 @@
 id: club_create
 name: 創辦社團
 name_en: Create a Club
-synonyms: [創辦社團, 成立社團, 新社團申請, 創社, start a club, create a club, found a club]
+synonyms:
+- 創辦社團
+- 成立社團
+- 新社團申請
+- 創社
+- start a club
+- create a club
+- found a club
 system: iNCU 學生事務
 entry_url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApply
-audience: {}          # 空白 = 全體適用
-prerequisites: []     # TODO 待人工補充
+audience: {}
+prerequisites:
+- 組織章程 PDF（課外組下載專區有 2-3 範本，上限 4MB）
+- 至少一張社團照片或 LOGO（jpg／png，上限 4MB）
+- 指導老師資料與簡歷
+- 達到系統顯示人數下限的成員
 steps:
-  - 開啟官方入口連結
+- 登入服務櫃台（iNCU），點「學務專區 > 學生組織 > 學生組織申請單」
+- 點「學生組織申請」，閱讀並勾選個資聲明
+- 申請單類型選「創立組織」，填寫組織資訊、成立宗旨、經費來源、指導老師、召集人與成員後儲存
+- 請受邀成員到「學務專區 > 學生組織 > 個人組織參與歷程管理」點同意加入
+- 同意人數達下限後，由本人送審；可用「簽核歷程」追蹤進度
 notes:
-  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+- 簽核完成後組織才正式成立；送審中要修改可點「抽單」。
+- 建議由社長本人當申請人，流程較簡單。
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
 sources:
-  - url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApply           # TODO 補上 updated: YYYY-MM-DD
-contact: null         # TODO 待補負責單位
+- url: https://cis.ncu.edu.tw/iNCU/stdAffair/stdOrg/stdOrgApply
+- url: https://club.adm.ncu.edu.tw/download
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
 verified: false

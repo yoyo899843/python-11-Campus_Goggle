@@ -1,0 +1,31 @@
+id: gender_equity
+name: 性別事件申訴與諮詢
+name_en: Gender Equity Reporting
+synonyms:
+- 性騷擾
+- 性侵害
+- 性霸凌
+- 性平會
+- 性別事件
+- 跟蹤騷擾
+- sexual harassment
+- gender equity
+system: 性別平等教育委員會
+entry_url: https://gender.ncu.edu.tw/index.php
+audience: {}
+prerequisites: []
+steps:
+- 有立即危險時先撥打 110，或聯絡校安中心 03-280-5666（24 小時）
+- 申訴電話：上班時間 03-422-9250，非上班時間 03-280-5666
+- 想先了解程序可撥諮詢電話或寄信
+notes:
+- 是否提出申訴由本人決定；本助理不提供法律意見。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/student_rights
+  updated: 2026-08-06
+contact:
+  unit: 性別平等教育委員會
+  phone: 03-422-7151 分機 57268
+  email: ncu57268@ncu.edu.tw
+verified: false

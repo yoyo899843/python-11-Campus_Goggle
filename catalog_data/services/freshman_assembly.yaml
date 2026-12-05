@@ -1,0 +1,28 @@
+id: freshman_assembly
+name: 大一週會
+name_en: Freshman Assembly
+synonyms:
+- 大一週會
+- 週會
+- 院週會
+- 週會時數
+- freshman assembly
+system: iNCU 活動管理
+entry_url: https://cis.ncu.edu.tw/iNCU/messageNotice/activityManagement/activity
+audience: {}
+prerequisites: []
+steps:
+- 登入服務櫃台的活動報名
+- 找到大一週會場次，由本人報名
+- 出席並完成簽到退
+notes:
+- 畢業前要參加 4 場大一週會與 2 場院週會，是服務學習護照必選時數。
+- 週會說明：https://service-learning.ncu.edu.tw/QA/life
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-07-29
+contact:
+  unit: 學務處
+  phone: 03-422-7151 分機 57201
+verified: false

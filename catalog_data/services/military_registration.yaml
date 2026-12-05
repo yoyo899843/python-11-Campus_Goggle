@@ -1,0 +1,31 @@
+id: military_registration
+name: 兵役資料登錄
+name_en: Military Service Registration
+synonyms:
+- 兵役
+- 兵役資料
+- 緩徵
+- 儘後召集
+- 役男
+- military service
+- draft deferment
+system: iNCU 服務櫃台
+entry_url: https://cis.ncu.edu.tw/iNCU/academic/register/registerFlow
+audience: {}
+prerequisites: []
+steps:
+- 登入服務櫃台，點「教務專區 > 學籍/註冊 > 學籍登錄」
+- 學籍主頁填完後繼續到最後一頁，由本人登錄兵役資料
+- 依兵役狀態上傳證明文件（已役上傳退伍令；免役、免辦依規定上傳）
+notes:
+- 未登錄會影響緩徵或儘召權益。
+- 僑生、境外生或年滿 50 歲以上者無須登錄。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/entrance
+  updated: 2026-08-05
+contact:
+  unit: 學務處生活輔導組
+  phone: 03-422-7151 分機 57212
+  url: http://military.ncu.edu.tw/military_service.php
+verified: false

@@ -1,0 +1,29 @@
+id: micro_program
+name: 微學程與自主學習微課程
+name_en: Micro Programs
+synonyms:
+- 微學程
+- 微課程
+- 自主學習
+- 跨領域學程
+- micro program
+- micro course
+system: iNCU 服務櫃台
+entry_url: https://course.ncu.edu.tw/index.php
+audience: {}
+prerequisites: []
+steps:
+- 先在微學程網站查看各學程與課程
+- 微學程：登入服務櫃台，點「教務專區 > 畢業審核 > 修讀跨域申請」由本人送出
+- 經課務組審核後完成，再依一般方式選課
+notes:
+- 微學程於每學期開學一個月內申請，修畢 8～12 學分可獲證書。
+- 微課程須在修業年限最後一年第一學期期中考前提出，依課務組當期公告辦理。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-07-29
+contact:
+  unit: 教務處課務組
+  phone: 03-422-7151 分機 57169、57173
+verified: false

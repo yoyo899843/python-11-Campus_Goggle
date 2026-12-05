@@ -1,0 +1,29 @@
+id: club_directory
+name: 社團總覽
+name_en: Club Directory
+synonyms:
+- 社團總覽
+- 有哪些社團
+- 社團介紹
+- 社團清單
+- 系學會列表
+- list of clubs
+- find a club
+system: 課外活動組網站
+entry_url: https://club.adm.ncu.edu.tw/clubs
+audience: {}
+prerequisites: []
+steps:
+- 開啟社團總覽頁面
+- 依類別查看：聯誼性、學術性、康樂性、系學會、體育性、服務性、學生自治組織
+- 點社團名稱看介紹
+notes:
+- 要正式加入社團，請在服務櫃台的「學生組織總覽」提出申請。
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
+sources:
+- url: https://club.adm.ncu.edu.tw/clubs
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
+verified: false

@@ -1,0 +1,27 @@
+id: freshman_chinese
+name: 大一國文
+name_en: Freshman Chinese
+synonyms:
+- 大一國文
+- 國文選課
+- 國文時段
+- 中文寫作課
+- freshman chinese
+system: 中央大學選課系統
+entry_url: https://cis.ncu.edu.tw/Course/main/news/announce
+audience: {}
+prerequisites: []
+steps:
+- 先查自己系所屬於哪個國文時段
+- 登入選課系統，到「課程加退選 > 選課」依授課對象選自己系的一年級
+- 把所屬時段的課全部排入志願，由本人送出並每日查看是否中選
+notes:
+- 國文（A）3 學分加國文（B）寫作 2 學分，畢業前修畢。
+- 大一只能選指定時段；國文（B）一律不可跨時段。
+- 僑生依分級結果修課，部分需到中文系辦領密碼卡。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-08-06
+contact: null
+verified: false

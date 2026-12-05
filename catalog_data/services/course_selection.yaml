@@ -18,11 +18,18 @@ prerequisites: []
 steps:
 - 開啟官方入口連結
 - 帳號輸入學號即可（不需 @ 之後的部分）
-- 查詢選課資訊與課程內容，並由本人進行選課
+- 到「課程加退選 > 選課」查詢課程，由本人排志願序並選課
+- 選課期間每日上線查看是否中選
 notes:
+- 人工加退選需任課教師簽章，另繳 100 元。
+- 加退選期間每日 7:00～9:00 系統備份或分發，請避開。
 - 加選、退選由本人在系統操作，本助理不代為執行。
-- 內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
 sources:
 - url: https://cis.ncu.edu.tw/Course/main/news/announce
-contact: null
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/entrance
+  updated: 2026-08-06
+contact:
+  unit: 教務處課務組
+  phone: 03-422-7151 分機 57166～57171
 verified: false

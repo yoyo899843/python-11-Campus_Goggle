@@ -1,0 +1,31 @@
+id: career_center
+name: 職涯諮詢與實習
+name_en: Career Center and Internships
+synonyms:
+- 職涯
+- 實習
+- 找實習
+- 就業
+- 徵才
+- 職涯諮詢
+- career counseling
+- internship
+system: 學務處職涯發展中心
+entry_url: https://careercenter.ncu.edu.tw/
+audience: {}
+prerequisites: []
+steps:
+- 開啟職涯發展中心網站
+- 依需求查看諮詢、講座、實習媒合或校園徵才公告
+- 依各活動說明由本人報名或預約
+notes:
+- 提供一對一業師諮詢、CPAS／UCAN 測驗與實習媒合。
+- 地點：學務處（中正圖書館）2 樓。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-08-06
+contact:
+  unit: 學務處職涯發展中心
+  phone: 03-426-7126
+verified: false

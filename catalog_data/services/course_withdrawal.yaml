@@ -1,0 +1,27 @@
+id: course_withdrawal
+name: 課程停修
+name_en: Course Withdrawal
+synonyms:
+- 停修
+- 課程停修
+- 停掉這堂課
+- 期中退課
+- withdraw from a course
+system: 中央大學選課系統
+entry_url: https://cis.ncu.edu.tw/Course/main/news/announce
+audience: {}
+prerequisites: []
+steps:
+- 登入選課系統，點「課程加退選 > 停修課程申請表印製」
+- 列印申請表，取得任課老師及系所主管簽章
+- 由本人交到課務組
+notes:
+- 一學期限停修一科，且不得低於應修最低學分；不退學分費，成績單記為「停修／W」。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/entrance
+  updated: 2026-08-06
+contact:
+  unit: 教務處課務組
+  phone: 03-422-7151 分機 57166～57171
+verified: false

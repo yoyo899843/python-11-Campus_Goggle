@@ -14,12 +14,18 @@ audience: {}
 prerequisites:
 - 需登入 iNCU
 steps:
-- 登入 iNCU 服務櫃台
-- 從選單「總務專區 > 出納 > 學費繳費單」進入
+- 登入 Portal，點「服務櫃台 > 總務專區 > 出納 > 學費繳費單」查詢及下載繳費單
+- 也可到第一銀行第e學雜費入口網下載：https://eschool.firstbank.com.tw
+- 由本人完成繳費；繳費證明在同一頁的「學雜費繳款證明」下載
 notes:
-- 繳費由本人完成，本助理不代為繳費。
-- 名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。
+- 繳費由本人操作，本助理不代為執行。
+- 繳費期限請看出納組公告。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
 sources:
 - url: https://cis.ncu.edu.tw/iNCU/oga/cashier/tuition
-contact: null
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/entrance
+  updated: 2026-07-29
+contact:
+  unit: 總務處出納組
+  phone: 03-422-7151 分機 57346
 verified: false

@@ -1,0 +1,28 @@
+id: student_insurance
+name: 學生團體保險
+name_en: Student Group Insurance
+synonyms:
+- 學生團保
+- 團體保險
+- 學生保險
+- 保險理賠
+- 退保
+- student insurance
+- insurance claim
+system: 學務處衛生保健組
+entry_url: https://health.ncu.edu.tw/zh/page/student_group_insurance
+audience: {}
+prerequisites: []
+steps:
+- 開啟官方頁面查看保險內容與理賠辦理方式
+- 要放棄投保者，下載切結書填寫後於期限內交衛生保健組
+- 休學生要加保，先到衛保組申請證明單，再到出納組繳費
+notes:
+- 是否投保由本人決定；理賠條件以保單與衛保組說明為準。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/entrance
+contact:
+  unit: 學務處衛生保健組
+  phone: 03-422-7151 分機 57270
+verified: false

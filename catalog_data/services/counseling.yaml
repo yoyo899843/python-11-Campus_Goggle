@@ -1,0 +1,32 @@
+id: counseling
+name: 心理諮商預約
+name_en: Counseling Appointment
+synonyms:
+- 心理諮商
+- 諮商中心
+- 想找人聊聊
+- 壓力很大
+- 情緒困擾
+- 心理師
+- counseling
+- mental health support
+system: 學務處諮商中心
+entry_url: https://love.adm.ncu.edu.tw/NCU_counsel/
+audience: {}
+prerequisites: []
+steps:
+- 由 Portal 進入「學生服務 > 學生輔導服務 > 個別諮商」，由本人提出申請
+- 等諮商中心聯絡進行初談
+- 初談後再排定正式諮商時間
+notes:
+- 諮商中心位於中正圖書館（舊圖）一樓。
+- 有立即危險時請直接撥打 110／119，或聯絡校安中心 03-280-5666（24 小時）。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
+sources:
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/learning_info
+  updated: 2026-07-29
+contact:
+  unit: 學務處諮商中心
+  phone: 03-422-7151 分機 57262～57264
+  email: ncu7263@cc.ncu.edu.tw
+verified: false

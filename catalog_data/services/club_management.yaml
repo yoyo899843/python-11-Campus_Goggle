@@ -1,16 +1,31 @@
 id: club_management
 name: 社團管理
 name_en: Club Management
-synonyms: [社團管理, 社團資訊, 社團系統, club management, club system]
+synonyms:
+- 社團管理
+- 社團資訊
+- 社團系統
+- club management
+- club system
 system: 社團管理系統
 entry_url: https://club.adm.ncu.edu.tw
-audience: {}          # 空白 = 全體適用
-prerequisites: []     # TODO 待人工補充
+audience: {}
+prerequisites: []
 steps:
-  - 開啟官方入口連結
+- 社團簡介、財產、場地與企劃書：登入課外活動組網站處理
+- 成員資料與審核入社：由 Portal 進入「校務行政 > 學務服務 > 學務系統」
+- 在學務系統點「課外活動專區 > 學生組織管理專區 > 學生組織管理」
 notes:
-  - 詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。
+- 學務系統的組織管理只有召集人（社團負責人）看得到。
+- 要讓幹部能開設活動，到「成員管理」啟用「辦理活動權限」。
+- 學務系統網址：https://cis.ncu.edu.tw/StdAffairSys/
+- 整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。
 sources:
-  - url: https://club.adm.ncu.edu.tw           # TODO 補上 updated: YYYY-MM-DD
-contact: null         # TODO 待補負責單位
+- url: https://club.adm.ncu.edu.tw
+- url: https://club.adm.ncu.edu.tw/docs
+- url: https://club.adm.ncu.edu.tw/download
+contact:
+  unit: 學生事務處課外活動組
+  phone: 03-422-7151 分機 57231～57234
+  url: https://club.adm.ncu.edu.tw/about
 verified: false

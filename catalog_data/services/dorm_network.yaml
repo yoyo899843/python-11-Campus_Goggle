@@ -13,15 +13,19 @@ entry_url: https://www.cc.ncu.edu.tw/p/412-1033-126.php
 audience: {}
 prerequisites: []
 steps:
-- 開啟官方頁面，進入「中央大學學生宿網介面」
-- 依介面說明申請或查詢
+- 登入宿網系統（https://latias.cc.ncu.edu.tw/dormnet/index.php），填寫宿舍寢室等資料
+- 要購買啟動碼時，點左側選單「繳費」，由本人線上繳費
+- 款項確認後系統自動發放啟動碼；收退費、限流規則與報修也在宿網首頁
 notes:
 - 最近 24 小時的校外上傳量超過 3GB 會停權，低於 3GB 後解除；下載不限。
 - 急用時可在宿網系統使用者專區做「急用申請」，每人每月 12 小時。
 - 每日 6:00 至 7:30 的上傳量不列入計算。
-- 整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。
+- 啟動碼每學期 800 元；期中評量隔週起半價 400 元。
+- 整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。
 sources:
 - url: https://www.cc.ncu.edu.tw/p/412-1033-126.php
+- url: https://ncufresh.ncu.edu.tw/mustread/undergraduate/dormitory
+  updated: 2026-08-05
 contact:
   unit: 電子計算機中心
   email: ncucc@cc.ncu.edu.tw
