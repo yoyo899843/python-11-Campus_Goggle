@@ -262,20 +262,26 @@ class MainWindow:
         self._set_entry(u.entry)
         if u.entry is None:
             msg = u.clarifying_question or "未找到明確對應的服務。可以換個說法描述，或再多說明一點需求。"
-            self._write((f"{msg}\n", "bot"), (f"{note}\n", "meta"), ("\n", "gap"))
-            return
-        best = u.entry
-        self._write((f"建議使用：{best.name}（{best.system}）\n", "bot"))
-        if not best.verified:
-            self._write(("※ 此條目尚未經人工驗證，請以官方頁面為準。\n", "hint"))
-        if u.alternatives:
-            self._write(("你也可能想問：", "bot"))
-            for i, entry in enumerate(u.alternatives):
-                if i:
-                    self._write(("、", "bot"))
-                self._write((entry.name, ("link", self._link_tag(entry))))
-            self._write(("\n", "bot"))
+            self._write((f"{msg}\n", "bot"))
+            self._write_links("你是不是要找：", u.alternatives)
+        else:
+            best = u.entry
+            self._write((f"建議使用：{best.name}（{best.system}）\n", "bot"))
+            if not best.verified:
+                self._write(("※ 此條目尚未經人工驗證，請以官方頁面為準。\n", "hint"))
+            self._write_links("你也可能想問：", u.alternatives)
         self._write((f"{note}\n", "meta"), ("\n", "gap"))
+
+    def _write_links(self, label: str, entries: list[ServiceEntry]) -> None:
+        """一行可點的事項名稱；沒有候選時不輸出。"""
+        if not entries:
+            return
+        self._write((label, "bot"))
+        for i, entry in enumerate(entries):
+            if i:
+                self._write(("、", "bot"))
+            self._write((entry.name, ("link", self._link_tag(entry))))
+        self._write(("\n", "bot"))
 
     def _link_tag(self, entry: ServiceEntry) -> str:
         """建立一個點了會在右側顯示該事項的標籤。"""

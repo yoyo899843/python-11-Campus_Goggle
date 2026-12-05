@@ -38,6 +38,7 @@ class Understanding:
     entry: ServiceEntry | None  # None = 無法判斷，應追問或轉介
     confidence: float
     source: str  # "azure" | "ollama" | "keyword"
+    # entry 有值時是「你也可能想問」；entry 為 None 時是字詞相近、讓使用者自己挑的候選
     alternatives: list[ServiceEntry] = field(default_factory=list)
     clarifying_question: str | None = None
     missing_fields: list[str] = field(default_factory=list)
@@ -78,15 +79,19 @@ class AIService:
                 slot.down_until = self.clock() + self.cooldown
                 attempts.append(f"{slot.name}: {e.__class__.__name__}")
                 continue
-            return self._from_model(result, by_id, slot.name, attempts)
+            return self._from_model(result, text, candidates, slot.name, attempts)
 
         return self._keyword_fallback(text, candidates, attempts)
 
     @staticmethod
-    def _from_model(r: IntentResult, by_id: dict[str, ServiceEntry], source: str, attempts: list[str]) -> Understanding:
+    def _from_model(r: IntentResult, text: str, candidates: list[ServiceEntry], source: str,
+                    attempts: list[str]) -> Understanding:
+        by_id = {e.id: e for e in candidates}
         if r.intent == "none" or r.confidence < MIN_CONFIDENCE:
+            # 模型沒把握時不替使用者決定，只列出字詞相近的事項讓人自己點
             return Understanding(
                 None, r.confidence, source,
+                alternatives=[h.entry for h in search(text, candidates)],
                 clarifying_question=r.clarifying_question,
                 missing_fields=r.missing_fields, attempts=attempts,
             )
