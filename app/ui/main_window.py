@@ -38,6 +38,7 @@ class MainWindow:
         self.busy = False  # 一次只處理一個提問，避免結果交錯
         self._busy_ticks = 0
         self._links = 0
+        self._bubbles: list[ttk.Label] = []
         # 背景執行緒 → 主執行緒的結果佇列（tkinter 元件只能在主執行緒操作）
         self.results: queue.Queue = queue.Queue()
 
@@ -94,6 +95,7 @@ class MainWindow:
         self.chat_box = ReadonlyText(body)
         self.chat = self.chat_box.text
         self.chat_box.grid(row=0, column=0, sticky="nsew", padx=(0, px(12)))
+        self.chat.bind("<Configure>", self._rewrap_bubbles)
         self.detail = DetailPanel(body, on_open=self._open_link)
         self.detail.grid(row=0, column=1, sticky="nsew")
         self.open_btn = self.detail.open_btn
@@ -113,10 +115,8 @@ class MainWindow:
 
         chat = self.chat
         chat.configure(font=(family, size + 1), spacing2=px(4))
-        chat.tag_configure("user", justify="right", background=p["bubble"], foreground=p["fg"],
-                           lmargin1=px(80), lmargin2=px(80), lmargincolor=p["surface"],
-                           spacing1=px(6), spacing3=px(6))
-        chat.tag_configure("user_end", justify="right", spacing3=px(12))
+        chat.tag_configure("user", justify="right", spacing3=px(12))
+        ttk.Style(self.root).configure("Bubble.TLabel", font=(family, size + 1))
         chat.tag_configure("bot", foreground=p["fg"], rmargin=px(40))
         chat.tag_configure("hint", foreground=p["muted"])
         chat.tag_configure("meta", foreground=p["muted"], font=(family, size - 1))
@@ -177,8 +177,27 @@ class MainWindow:
         self._write((text, tag), ("\n", tag), ("\n", "gap"))
 
     def _say_user(self, text: str) -> None:
-        # 換行不加底色標籤，否則底色會一路延伸到右邊界
-        self._write((f"  {text}  ", "user"), ("\n", "user_end"))
+        # Text 的標籤底色只能是方的，圓角泡泡要用嵌入的 Label
+        bubble = ttk.Label(self.chat, text=text, style="Bubble.TLabel", wraplength=self._wrap_width())
+        # 滑鼠停在泡泡上時，滾輪事件仍交給對話區
+        bubble.bind("<MouseWheel>", lambda e: self.chat.event_generate("<MouseWheel>", delta=e.delta))
+        self._bubbles.append(bubble)
+        self.chat.config(state="normal")
+        start = self.chat.index("end-1c")
+        self.chat.window_create("end", window=bubble)
+        self.chat.insert("end", "\n")
+        self.chat.tag_add("user", start, "end-1c")
+        self.chat.config(state="disabled")
+        self.chat.update_idletasks()  # 泡泡量好尺寸後捲動位置才正確
+        self.chat.see("end")
+
+    def _wrap_width(self) -> int:
+        return max(int(self.chat.winfo_width() * 0.7), theme.px(self.root, 200))
+
+    def _rewrap_bubbles(self, _event=None) -> None:
+        width = self._wrap_width()
+        for bubble in self._bubbles:
+            bubble.configure(wraplength=width)
 
     def _ask(self, text: str) -> None:
         if self.busy:

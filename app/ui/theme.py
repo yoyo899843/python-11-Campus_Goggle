@@ -7,6 +7,7 @@ from tkinter import font as tkfont
 from tkinter import ttk
 
 from app.config import DATA_DIR
+from app.ui import rounded
 
 SETTINGS_PATH = DATA_DIR / "ui_settings.json"
 
@@ -155,6 +156,7 @@ def apply_theme(root: tk.Misc, name: str) -> dict[str, str]:
     root.option_add("*TCombobox*Listbox.foreground", p["fg"])
     root.option_add("*TCombobox*Listbox.selectBackground", p["select"])
     root.option_add("*TCombobox*Listbox.selectForeground", p["fg"])
+    rounded.apply(root, p, lambda n: px(root, n))
     if isinstance(root, (tk.Tk, tk.Toplevel)):
         root.configure(bg=p["bg"])
         set_title_bar(root, name)

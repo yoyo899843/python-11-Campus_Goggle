@@ -6,15 +6,16 @@ from app.models import ServiceEntry
 from app.ui import theme
 
 
-class ReadonlyText(tk.Frame):
-    """唯讀 Text 加捲軸，外圍一圈細框。
+class ReadonlyText(ttk.Frame):
+    """唯讀 Text 加捲軸，放在圓角卡片裡。
 
     不用 ScrolledText：它內建的 tk 捲軸不吃主題色，深色模式會是一條亮白。
     """
 
     def __init__(self, parent: tk.Misc, **text_options):
-        super().__init__(parent, highlightthickness=1, borderwidth=0)
-        pad = theme.px(parent, 12)
+        # padding 讓方形的 Text 不蓋到卡片圓角
+        super().__init__(parent, style="Card.TFrame", padding=theme.px(parent, 6))
+        pad = theme.px(parent, 8)
         # width/height=1：實際大小交給版面分配，避免 Text 預設的 80x24 撐開視窗
         self.text = tk.Text(self, wrap="char", state="disabled", width=1, height=1, borderwidth=0,
                             highlightthickness=0, padx=pad, pady=pad, cursor="arrow", **text_options)
@@ -24,7 +25,6 @@ class ReadonlyText(tk.Frame):
         self.text.pack(side="left", fill="both", expand=True)
 
     def apply_palette(self, p: dict[str, str]) -> None:
-        self.configure(bg=p["surface"], highlightbackground=p["border"], highlightcolor=p["border"])
         self.text.configure(bg=p["surface"], fg=p["fg"], insertbackground=p["fg"],
                             selectbackground=p["select"], selectforeground=p["fg"])
 
