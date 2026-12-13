@@ -1,0 +1,67 @@
+# 越南文、印尼文的常見說法，AI 無法使用時的字詞比對用。鍵是事項代碼。
+# 譯文由 AI 產生，尚未經母語者複核。
+academic_calendar: {vi: [lịch học, lịch thi, khi nào thi giữa kỳ], id: [jadwal akademik, kapan UTS, jadwal ujian]}
+account_activation: {vi: [kích hoạt tài khoản, mở tài khoản mới], id: [aktivasi akun, buat akun baru]}
+activity_application: {vi: [tổ chức hoạt động, xin tổ chức sự kiện], id: [mengadakan kegiatan, ajukan acara]}
+activity_registration: {vi: [đăng ký hoạt động, tham gia sự kiện], id: [daftar kegiatan, ikut acara]}
+alumni_mail: {vi: [email cựu sinh viên, tài khoản sau tốt nghiệp], id: [email alumni, akun setelah lulus]}
+bike_permit: {vi: [xe đạp, thẻ xe đạp], id: [sepeda, stiker sepeda]}
+bulletin_board: {vi: [thông báo của trường, bảng tin], id: [pengumuman kampus, papan pengumuman]}
+bursary: {vi: [trợ cấp khó khăn, hỗ trợ tài chính], id: [bantuan keuangan, mahasiswa kurang mampu]}
+calculus_site: {vi: [giải tích, đề thi giải tích], id: [kalkulus, soal kalkulus]}
+campus_dining: {vi: [ăn ở đâu, căng tin, nhà ăn], id: [makan di mana, kantin, tempat makan]}
+campus_software: {vi: [phần mềm bản quyền, tải phần mềm], id: [perangkat lunak, unduh software]}
+campus_wifi: {vi: [wifi, mạng không dây], id: [wifi, internet kampus]}
+career_center: {vi: [việc làm, thực tập, tư vấn nghề nghiệp], id: [lowongan, magang, konseling karier]}
+cc_service_desk: {vi: [hỗ trợ máy tính, liên hệ trung tâm máy tính], id: [bantuan komputer, hubungi pusat komputer]}
+club_continuation: {vi: [bàn giao câu lạc bộ, đổi chủ nhiệm], id: [serah terima klub, ganti ketua]}
+club_create: {vi: [thành lập câu lạc bộ, lập câu lạc bộ mới], id: [mendirikan klub, buat klub baru]}
+club_directory: {vi: [có những câu lạc bộ nào, danh sách câu lạc bộ], id: [daftar klub, ada klub apa saja]}
+club_forms: {vi: [biểu mẫu câu lạc bộ], id: [formulir klub]}
+club_join: {vi: [tham gia câu lạc bộ, gia nhập câu lạc bộ], id: [bergabung klub, ikut klub]}
+club_management: {vi: [quản lý câu lạc bộ], id: [kelola klub, manajemen klub]}
+computer_room: {vi: [mượn phòng máy tính], id: [pinjam ruang komputer]}
+counseling: {vi: [tư vấn tâm lý, căng thẳng, buồn chán], id: [konseling, psikolog, stres]}
+course_info: {vi: [bài tập, tài liệu môn học, email giảng viên, eeclass], id: [materi kuliah, tugas, email dosen, eeclass]}
+course_selection: {vi: [đăng ký môn học, chọn môn], id: [pilih mata kuliah, ambil kelas]}
+course_transfer: {vi: [miễn môn, chuyển tín chỉ], id: [transfer kredit, pembebasan mata kuliah]}
+course_withdrawal: {vi: [rút môn, hủy môn học], id: [batal mata kuliah, drop kelas]}
+cross_discipline: {vi: [học liên ngành], id: [lintas disiplin]}
+dorm_application: {vi: [đăng ký ký túc xá, xin ở ký túc xá], id: [daftar asrama, pengajuan asrama]}
+dorm_network: {vi: [mạng ký túc xá, mạng bị khóa], id: [internet asrama, internet diblokir]}
+dorm_repair: {vi: [sửa chữa, máy lạnh hỏng, báo hỏng], id: [perbaikan, AC rusak, lapor kerusakan]}
+enrollment_registration: {vi: [khai báo học bạ, đăng ký nhập học], id: [registrasi mahasiswa, isi data mahasiswa]}
+feedback_center: {vi: [góp ý, phản ánh], id: [masukan, keluhan, saran]}
+freshman_assembly: {vi: [sinh hoạt tân sinh viên], id: [apel mahasiswa baru]}
+freshman_chinese: {vi: [quốc văn, môn tiếng Trung], id: [mata kuliah Mandarin, bahasa Tionghoa]}
+freshman_english: {vi: [môn tiếng Anh, thi phân loại tiếng Anh], id: [mata kuliah Inggris, tes penempatan]}
+gender_equity: {vi: [quấy rối, khiếu nại giới tính], id: [pelecehan, kekerasan seksual]}
+google_workspace: {vi: [gmail của trường], id: [gmail kampus]}
+graduation_audit: {vi: [xét tốt nghiệp, điều kiện tốt nghiệp], id: [syarat lulus, audit kelulusan]}
+graduation_hours: {vi: [giờ phục vụ, giờ học phục vụ], id: [jam service learning, jam pengabdian]}
+health_check: {vi: [khám sức khỏe], id: [pemeriksaan kesehatan, cek kesehatan]}
+incu_home: {vi: [quầy dịch vụ], id: [loket layanan]}
+leave_request: {vi: [xin nghỉ, nghỉ học, bị ốm], id: [izin tidak kuliah, izin sakit, cuti kuliah]}
+library_resources: {vi: [thư viện, sách điện tử], id: [perpustakaan, buku elektronik]}
+mail_pickup: {vi: [nhận bưu phẩm, thư bảo đảm], id: [ambil paket, surat tercatat]}
+micro_program: {vi: [chương trình vi mô], id: [program mikro]}
+military_registration: {vi: [nghĩa vụ quân sự], id: [wajib militer]}
+ncu_mail: {vi: [email trường, hộp thư], id: [email kampus, webmail]}
+ncu_portal: {vi: [cổng thông tin, đăng nhập portal], id: [portal kampus, login portal]}
+office365: {vi: [tài khoản office, word excel], id: [akun office, word excel]}
+password_change: {vi: [quên mật khẩu, đổi mật khẩu], id: [lupa kata sandi, ganti kata sandi]}
+pe_course: {vi: [thể dục, môn thể thao], id: [olahraga, penjas]}
+profile_change: {vi: [đổi thông tin cá nhân], id: [ubah data diri]}
+python_site: {vi: [học python], id: [belajar python]}
+scholarship: {vi: [học bổng], id: [beasiswa]}
+score_query: {vi: [xem điểm, tra điểm], id: [cek nilai, lihat nilai]}
+service_learning: {vi: [học phục vụ, tình nguyện], id: [service learning, relawan]}
+student_appeal: {vi: [khiếu nại quyết định kỷ luật], id: [banding sanksi]}
+student_id_lookup: {vi: [mã sinh viên], id: [nomor induk mahasiswa, cek NIM]}
+student_insurance: {vi: [bảo hiểm sinh viên], id: [asuransi mahasiswa]}
+study_room: {vi: [phòng tự học, đặt chỗ học], id: [ruang belajar, tempat belajar]}
+terminal_room: {vi: [phòng máy tính công cộng, dùng máy tính], id: [ruang komputer, pakai komputer]}
+tuition_bill: {vi: [học phí, nộp học phí], id: [uang kuliah, bayar kuliah]}
+tuition_reduction: {vi: [giảm học phí, miễn học phí], id: [keringanan uang kuliah, potongan biaya]}
+venue_booking: {vi: [mượn địa điểm, đặt phòng câu lạc bộ], id: [pinjam tempat, pesan ruangan klub]}
+vpn: {vi: [vpn, kết nối ngoài trường], id: [vpn, akses dari luar kampus]}

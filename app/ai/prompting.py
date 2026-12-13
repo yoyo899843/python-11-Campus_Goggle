@@ -2,6 +2,7 @@
 import unicodedata
 
 from app.config import PROMPTS_DIR
+from app.i18n import LANGUAGES
 from app.models import ServiceEntry, UserProfile
 from app.security.redact import redact
 
@@ -28,6 +29,7 @@ def build_understand_messages(text: str, profile: UserProfile, candidates: list[
     system = (
         template.replace("{department}", sanitize(profile.department, 40))
         .replace("{grade}", profile.grade.value)
+        .replace("{language}", LANGUAGES.get(profile.language, LANGUAGES["zh"]))
         .replace("{catalog}", _catalog_lines(candidates))
     )
     # 使用者輸入只放在 user 訊息，不拼進 system；先遮蔽再截斷，避免截一半的號碼漏過規則

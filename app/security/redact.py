@@ -1,10 +1,11 @@
 """個資與密碼遮蔽：文字送進模型或寫入紀錄前先經過這裡。
 
 只處理格式固定的資料（Email、身分證／居留證號、卡號、電話、學號等長數字），
-以及接在「密碼」「password」後面的字串。
+以及接在「密碼」「password」「mật khẩu」「kata sandi」後面的字串。
 姓名、地址這類沒有固定格式的內容無法用規則辨認，不在遮蔽範圍內。
 """
 import re
+import unicodedata
 
 # 全形英數與常見符號轉半形，否則「０９１２…」會漏掉
 _HALF = {c: c - 0xFEE0 for c in range(0xFF01, 0xFF5F) if chr(c - 0xFEE0).isalnum() or chr(c - 0xFEE0) in "@._-+#"}
@@ -14,12 +15,13 @@ _START = r"(?<![A-Za-z0-9])"
 _END = r"(?![A-Za-z0-9])"
 
 # 保留「密碼是」等前綴，只換掉後面的值。「密碼忘了」「密碼是什麼」不受影響
-_KEY = r"(?:密碼|密码|password|passwd|pwd)"
+_KEY = (r"(?:密碼|密码|password|passwd|pwd|mật khẩu|mat khau|kata sandi|sandi)"
+        r"(?:\s+(?:của (?:tôi|em|mình)|saya))?")
 _PASSWORDS = [
     # 有「是／：／=」時，後面的英數符號一律視為密碼
-    re.compile(rf"({_KEY}\s*(?:是|為|[:=：])\s*)[!-~]+", re.IGNORECASE),
+    re.compile(rf"({_KEY}\s*(?:是|為|[:=：]|là(?![^\W\d_])|adalah(?![A-Za-z]))\s*)[!-~]+", re.IGNORECASE),
     # 沒有連接詞或只有 is 時，要含數字才算，避免誤遮 "password is wrong"
-    re.compile(rf"({_KEY}\s*(?:is\s+)?)(?=[!-~]*\d)[!-~]{{4,}}", re.IGNORECASE),
+    re.compile(rf"({_KEY}\s*(?:(?:is|là|adalah)\s+)?)(?=[!-~]*\d)[!-~]{{4,}}", re.IGNORECASE),
 ]
 
 # 順序有意義：先處理較具體的格式，避免被後面的長數字規則吃掉一部分
@@ -41,7 +43,7 @@ _RULES: list[tuple[str, re.Pattern[str]]] = [
 
 
 def redact(text: str) -> str:
-    text = text.translate(_HALF)
+    text = unicodedata.normalize("NFC", text).translate(_HALF)  # 越南文可能是分解形式
     for pattern in _PASSWORDS:  # 密碼先處理，內含的數字才不會被其他規則拆開
         text = pattern.sub(r"\1[密碼]", text)
     for label, pattern in _RULES:

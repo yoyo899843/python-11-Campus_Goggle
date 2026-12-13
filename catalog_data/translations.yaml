@@ -1,0 +1,1690 @@
+# 服務目錄、系所、年級的翻譯。鍵是中文原文：原文改了就查不到，介面退回顯示中文，
+# 不會顯示過時的翻譯。譯文由 AI 產生，尚未經母語者複核。
+數學系:
+  en: Department of Mathematics
+  vi: Khoa Toán
+  id: Jurusan Matematika
+物理學系:
+  en: Department of Physics
+  vi: Khoa Vật lý
+  id: Jurusan Fisika
+化學系:
+  en: Department of Chemistry
+  vi: Khoa Hóa học
+  id: Jurusan Kimia
+光電科學與工程學系:
+  en: Department of Optics and Photonics
+  vi: Khoa Quang học và Quang tử
+  id: Jurusan Optik dan Fotonik
+理學院學士班:
+  en: College of Science Bachelor Program
+  vi: Chương trình cử nhân Viện Khoa học
+  id: Program Sarjana Fakultas Sains
+統計研究所:
+  en: Graduate Institute of Statistics
+  vi: Viện Sau đại học Thống kê
+  id: Program Pascasarjana Statistika
+天文研究所:
+  en: Graduate Institute of Astronomy
+  vi: Viện Sau đại học Thiên văn
+  id: Program Pascasarjana Astronomi
+地球科學學系:
+  en: Department of Earth Sciences
+  vi: Khoa Khoa học Trái đất
+  id: Jurusan Ilmu Kebumian
+大氣科學學系:
+  en: Department of Atmospheric Sciences
+  vi: Khoa Khoa học Khí quyển
+  id: Jurusan Ilmu Atmosfer
+地球科學院學士班:
+  en: College of Earth Sciences Bachelor Program
+  vi: Chương trình cử nhân Viện Khoa học Trái đất
+  id: Program Sarjana Fakultas Ilmu Kebumian
+應用地質研究所:
+  en: Graduate Institute of Applied Geology
+  vi: Viện Sau đại học Địa chất Ứng dụng
+  id: Program Pascasarjana Geologi Terapan
+太空科學研究所:
+  en: Graduate Institute of Space Science
+  vi: Viện Sau đại học Khoa học Không gian
+  id: Program Pascasarjana Sains Antariksa
+水文與海洋科學研究所:
+  en: Graduate Institute of Hydrological and Oceanic Sciences
+  vi: Viện Sau đại học Thủy văn và Hải dương
+  id: Program Pascasarjana Hidrologi dan Kelautan
+太空科學與工程學系:
+  en: Department of Space Science and Engineering
+  vi: Khoa Khoa học và Kỹ thuật Không gian
+  id: Jurusan Sains dan Teknik Antariksa
+生命科學系:
+  en: Department of Life Sciences
+  vi: Khoa Khoa học Sự sống
+  id: Jurusan Ilmu Hayati
+生醫科學與工程學系:
+  en: Department of Biomedical Sciences and Engineering
+  vi: Khoa Khoa học và Kỹ thuật Y sinh
+  id: Jurusan Sains dan Teknik Biomedis
+認知神經科學研究所:
+  en: Graduate Institute of Cognitive Neuroscience
+  vi: Viện Sau đại học Khoa học Thần kinh Nhận thức
+  id: Program Pascasarjana Neurosains Kognitif
+電機工程學系:
+  en: Department of Electrical Engineering
+  vi: Khoa Kỹ thuật Điện
+  id: Jurusan Teknik Elektro
+資訊工程學系:
+  en: Department of Computer Science and Information Engineering
+  vi: Khoa Khoa học Máy tính và Kỹ thuật Thông tin
+  id: Jurusan Ilmu Komputer dan Teknik Informatika
+通訊工程學系:
+  en: Department of Communication Engineering
+  vi: Khoa Kỹ thuật Truyền thông
+  id: Jurusan Teknik Komunikasi
+網路學習科技研究所:
+  en: Graduate Institute of Network Learning Technology
+  vi: Viện Sau đại học Công nghệ Học tập Mạng
+  id: Program Pascasarjana Teknologi Pembelajaran Jaringan
+資訊電機學院學士班:
+  en: College of EECS Bachelor Program
+  vi: Chương trình cử nhân Viện Điện và Tin học
+  id: Program Sarjana Fakultas Teknik Elektro dan Informatika
+客家語文暨社會科學學系:
+  en: Department of Hakka Language and Social Sciences
+  vi: Khoa Ngôn ngữ Khách Gia và Khoa học Xã hội
+  id: Jurusan Bahasa Hakka dan Ilmu Sosial
+法律與政府研究所:
+  en: Graduate Institute of Law and Government
+  vi: Viện Sau đại học Luật và Chính quyền
+  id: Program Pascasarjana Hukum dan Pemerintahan
+經濟學系:
+  en: Department of Economics
+  vi: Khoa Kinh tế
+  id: Jurusan Ekonomi
+資訊管理學系:
+  en: Department of Information Management
+  vi: Khoa Quản trị Thông tin
+  id: Jurusan Manajemen Informasi
+財務金融學系:
+  en: Department of Finance
+  vi: Khoa Tài chính
+  id: Jurusan Keuangan
+企業管理學系:
+  en: Department of Business Administration
+  vi: Khoa Quản trị Kinh doanh
+  id: Jurusan Administrasi Bisnis
+產業經濟研究所:
+  en: Graduate Institute of Industrial Economics
+  vi: Viện Sau đại học Kinh tế Công nghiệp
+  id: Program Pascasarjana Ekonomi Industri
+人力資源管理研究所:
+  en: Graduate Institute of Human Resource Management
+  vi: Viện Sau đại học Quản trị Nhân lực
+  id: Program Pascasarjana Manajemen SDM
+工業管理研究所:
+  en: Graduate Institute of Industrial Management
+  vi: Viện Sau đại học Quản lý Công nghiệp
+  id: Program Pascasarjana Manajemen Industri
+會計研究所:
+  en: Graduate Institute of Accounting
+  vi: Viện Sau đại học Kế toán
+  id: Program Pascasarjana Akuntansi
+土木工程學系:
+  en: Department of Civil Engineering
+  vi: Khoa Kỹ thuật Xây dựng
+  id: Jurusan Teknik Sipil
+機械工程學系:
+  en: Department of Mechanical Engineering
+  vi: Khoa Cơ khí
+  id: Jurusan Teknik Mesin
+化學工程與材料工程學系:
+  en: Department of Chemical and Materials Engineering
+  vi: Khoa Kỹ thuật Hóa học và Vật liệu
+  id: Jurusan Teknik Kimia dan Material
+環境工程研究所:
+  en: Graduate Institute of Environmental Engineering
+  vi: Viện Sau đại học Kỹ thuật Môi trường
+  id: Program Pascasarjana Teknik Lingkungan
+營建管理研究所:
+  en: Graduate Institute of Construction Engineering and Management
+  vi: Viện Sau đại học Quản lý Xây dựng
+  id: Program Pascasarjana Manajemen Konstruksi
+能源工程研究所:
+  en: Graduate Institute of Energy Engineering
+  vi: Viện Sau đại học Kỹ thuật Năng lượng
+  id: Program Pascasarjana Teknik Energi
+材料科學與工程研究所:
+  en: Graduate Institute of Materials Science and Engineering
+  vi: Viện Sau đại học Khoa học và Kỹ thuật Vật liệu
+  id: Program Pascasarjana Sains dan Teknik Material
+中國文學系:
+  en: Department of Chinese Literature
+  vi: Khoa Văn học Trung Quốc
+  id: Jurusan Sastra Tionghoa
+英美語文學系:
+  en: Department of English
+  vi: Khoa Ngôn ngữ và Văn học Anh Mỹ
+  id: Jurusan Bahasa dan Sastra Inggris
+法國語文學系:
+  en: Department of French
+  vi: Khoa Ngôn ngữ và Văn học Pháp
+  id: Jurusan Bahasa dan Sastra Prancis
+歷史研究所:
+  en: Graduate Institute of History
+  vi: Viện Sau đại học Lịch sử
+  id: Program Pascasarjana Sejarah
+哲學研究所:
+  en: Graduate Institute of Philosophy
+  vi: Viện Sau đại học Triết học
+  id: Program Pascasarjana Filsafat
+藝術學研究所:
+  en: Graduate Institute of Art Studies
+  vi: Viện Sau đại học Nghệ thuật
+  id: Program Pascasarjana Kajian Seni
+學習與教學研究所:
+  en: Graduate Institute of Learning and Instruction
+  vi: Viện Sau đại học Học tập và Giảng dạy
+  id: Program Pascasarjana Pembelajaran dan Pengajaran
+文學院學士班:
+  en: College of Liberal Arts Bachelor Program
+  vi: Chương trình cử nhân Viện Văn học
+  id: Program Sarjana Fakultas Sastra
+遙測科技碩士學位學程:
+  en: Master Program in Remote Sensing Science and Technology
+  vi: Chương trình thạc sĩ Công nghệ Viễn thám
+  id: Program Magister Teknologi Penginderaan Jauh
+其他／不確定:
+  en: Other / Not sure
+  vi: Khác / Không chắc
+  id: Lainnya / Tidak yakin
+大一:
+  en: Undergraduate Year 1
+  vi: Đại học năm 1
+  id: Sarjana tahun 1
+大二:
+  en: Undergraduate Year 2
+  vi: Đại học năm 2
+  id: Sarjana tahun 2
+大三:
+  en: Undergraduate Year 3
+  vi: Đại học năm 3
+  id: Sarjana tahun 3
+大四:
+  en: Undergraduate Year 4
+  vi: Đại học năm 4
+  id: Sarjana tahun 4
+碩一:
+  en: Master's Year 1
+  vi: Thạc sĩ năm 1
+  id: Magister tahun 1
+碩二:
+  en: Master's Year 2
+  vi: Thạc sĩ năm 2
+  id: Magister tahun 2
+博士班:
+  en: PhD program
+  vi: Tiến sĩ
+  id: Program doktor
+行事曆:
+  en: University Calendar
+  vi: Lịch năm học
+  id: Kalender akademik
+iNCU 服務櫃台:
+  en: iNCU Service Counter
+  vi: Quầy dịch vụ iNCU
+  id: Loket layanan iNCU
+從選單「公開服務 > 行事曆總覽」進入:
+  en: From the menu, open "公開服務 > 行事曆總覽" (Public services > Calendar overview)
+  vi: Trong menu, vào "公開服務 > 行事曆總覽" (Dịch vụ công khai > Tổng quan lịch)
+  id: Dari menu, buka "公開服務 > 行事曆總覽" (Layanan publik > Ikhtisar kalender)
+名稱與網址取自 iNCU 服務櫃台選單（2026-12-02 擷取），頁面內容與申請規定尚未查看。:
+  en: Name and link taken from the iNCU Service Counter menu (retrieved 2026-12-02); the page content and rules have not been checked.
+  vi: Tên và liên kết lấy từ menu quầy dịch vụ iNCU (truy xuất 2026-12-02); chưa kiểm tra nội dung trang và quy định.
+  id: Nama dan tautan diambil dari menu loket layanan iNCU (diakses 2026-12-02); isi halaman dan ketentuannya belum diperiksa.
+新生帳號啟用:
+  en: New student account activation
+  vi: Kích hoạt tài khoản tân sinh viên
+  id: Aktivasi akun mahasiswa baru
+電子計算機中心:
+  en: Computer Center
+  vi: Trung tâm Máy tính
+  id: Pusat Komputer
+開啟官方頁面，進入「新生帳號啟動介面」（https://tarot.cc.ncu.edu.tw/UnixAccount/enableaccount.php）:
+  en: Open the official page and go to "新生帳號啟動介面" (New student account activation, https://tarot.cc.ncu.edu.tw/UnixAccount/enableaccount.php)
+  vi: Mở trang chính thức, vào "新生帳號啟動介面" (Kích hoạt tài khoản tân sinh viên, https://tarot.cc.ncu.edu.tw/UnixAccount/enableaccount.php)
+  id: Buka halaman resmi, masuk ke "新生帳號啟動介面" (Aktivasi akun mahasiswa baru, https://tarot.cc.ncu.edu.tw/UnixAccount/enableaccount.php)
+登錄基本資料開通帳號:
+  en: Enter your basic information to activate the account
+  vi: Nhập thông tin cơ bản để kích hoạt tài khoản
+  id: Isi data dasar untuk mengaktifkan akun
+帳號約 10 分鐘後生效，信箱為 學號@cc.ncu.edu.tw:
+  en: The account works after about 10 minutes; your email address is studentID@cc.ncu.edu.tw
+  vi: Tài khoản có hiệu lực sau khoảng 10 phút; email là MãSinhViên@cc.ncu.edu.tw
+  id: Akun aktif setelah sekitar 10 menit; alamat email Anda NIM@cc.ncu.edu.tw
+適用新生（含轉學生及復學生）。:
+  en: For new students (including transfer and re-enrolled students).
+  vi: Dành cho tân sinh viên (gồm sinh viên chuyển trường và nhập học lại).
+  id: Untuk mahasiswa baru (termasuk mahasiswa pindahan dan yang aktif kembali).
+同一帳號用於 Email、Portal、無線網路、終端機室電腦與宿舍網路申請。:
+  en: The same account is used for email, Portal, Wi-Fi, terminal room computers and dorm network application.
+  vi: Cùng một tài khoản dùng cho email, Portal, Wi-Fi, máy tính phòng terminal và đăng ký mạng ký túc xá.
+  id: Akun yang sama dipakai untuk email, Portal, Wi-Fi, komputer ruang terminal, dan pendaftaran internet asrama.
+帳號不可借給他人使用。:
+  en: Do not lend your account to anyone.
+  vi: Không được cho người khác mượn tài khoản.
+  id: Akun tidak boleh dipinjamkan kepada orang lain.
+整理自電子計算機中心官方頁面（2026-12-02 擷取），尚未經人工複核。:
+  en: Compiled from the official Computer Center page (retrieved 2026-12-02); not yet reviewed by a person.
+  vi: Tổng hợp từ trang chính thức của Trung tâm Máy tính (truy xuất 2026-12-02); chưa được người kiểm tra lại.
+  id: Dirangkum dari halaman resmi Pusat Komputer (diakses 2026-12-02); belum diperiksa ulang oleh manusia.
+社團活動申請:
+  en: Club activity application
+  vi: Đăng ký tổ chức hoạt động câu lạc bộ
+  id: Pengajuan kegiatan klub
+iNCU 活動管理:
+  en: iNCU Activity Management
+  vi: Quản lý hoạt động iNCU
+  id: Manajemen Kegiatan iNCU
+具有開設活動權限（沒看到「活動管理」時，請社團長到學務系統開啟）:
+  en: You need permission to create activities (if you do not see "活動管理" (Activity management), ask the club president to enable it in the academic affairs system)
+  vi: Cần có quyền tạo hoạt động (nếu không thấy "活動管理" (Quản lý hoạt động), hãy nhờ chủ nhiệm câu lạc bộ bật trong hệ thống học vụ)
+  id: Perlu izin membuat kegiatan (jika "活動管理" (Manajemen kegiatan) tidak muncul, minta ketua klub mengaktifkannya di sistem akademik)
+由 Portal 進入「校務行政 > 其他資源服務 > 全校綜合服務管理系統」:
+  en: From Portal, go to "校務行政 > 其他資源服務 > 全校綜合服務管理系統" (Administration > Other services > Campus service management system)
+  vi: Từ Portal, vào "校務行政 > 其他資源服務 > 全校綜合服務管理系統" (Hành chính > Dịch vụ khác > Hệ thống quản lý dịch vụ toàn trường)
+  id: Dari Portal, buka "校務行政 > 其他資源服務 > 全校綜合服務管理系統" (Administrasi > Layanan lain > Sistem manajemen layanan kampus)
+點「訊息與活動 > 活動報名 > 活動管理」，新增活動並填寫活動資訊與參與對象後儲存:
+  en: Click "訊息與活動 > 活動報名 > 活動管理" (News & activities > Registration > Activity management), add an activity, fill in its details and participants, then save
+  vi: Bấm "訊息與活動 > 活動報名 > 活動管理" (Tin & hoạt động > Đăng ký > Quản lý hoạt động), thêm hoạt động, điền thông tin và đối tượng tham gia rồi lưu
+  id: Klik "訊息與活動 > 活動報名 > 活動管理" (Info & kegiatan > Pendaftaran > Manajemen kegiatan), tambah kegiatan, isi rincian dan peserta, lalu simpan
+在該活動點「管理場次」新增場次，填寫時間、地點與人數:
+  en: In that activity, click "管理場次" (Manage sessions) to add a session with time, place and capacity
+  vi: Trong hoạt động đó, bấm "管理場次" (Quản lý suất) để thêm suất với thời gian, địa điểm và số người
+  id: Pada kegiatan itu, klik "管理場次" (Kelola sesi) untuk menambah sesi beserta waktu, tempat, dan kuota
+確認內容後由本人送審；審核完成後才能設定上架:
+  en: Check the content and submit it for review yourself; you can publish it only after approval
+  vi: Kiểm tra nội dung rồi tự gửi duyệt; chỉ được đăng công khai sau khi được duyệt
+  id: Periksa isinya lalu ajukan sendiri untuk ditinjau; baru bisa dipublikasikan setelah disetujui
+要申請服務學習時數的場次，請至少在 14 個工作天前完成申請。:
+  en: For sessions that grant service-learning hours, apply at least 14 working days in advance.
+  vi: Với suất có tính giờ học phục vụ, hãy đăng ký trước ít nhất 14 ngày làm việc.
+  id: Untuk sesi yang memberi jam service learning, ajukan minimal 14 hari kerja sebelumnya.
+活動至少要有一個場次才能送審；時數標籤在審核通過後不能再改。:
+  en: An activity needs at least one session before submission; hour tags cannot be changed after approval.
+  vi: Hoạt động phải có ít nhất một suất mới gửi duyệt được; nhãn số giờ không sửa được sau khi duyệt.
+  id: Kegiatan harus punya minimal satu sesi sebelum diajukan; label jam tidak bisa diubah setelah disetujui.
+活動單在此系統線上簽核，不需跑紙本。:
+  en: The activity form is approved online in this system; no paper needed.
+  vi: Phiếu hoạt động được ký duyệt trực tuyến trong hệ thống, không cần giấy.
+  id: Formulir kegiatan disetujui secara daring di sistem ini; tidak perlu kertas.
+整理自課外活動組網站的操作指引（2026-12-05 擷取），尚未經人工複核。:
+  en: Compiled from the Extracurricular Activities Section guide (retrieved 2026-12-05); not yet reviewed by a person.
+  vi: Tổng hợp từ hướng dẫn của Tổ Hoạt động Ngoại khóa (truy xuất 2026-12-05); chưa được người kiểm tra lại.
+  id: Dirangkum dari panduan Seksi Kegiatan Ekstrakurikuler (diakses 2026-12-05); belum diperiksa ulang oleh manusia.
+學生事務處課外活動組:
+  en: Extracurricular Activities Section, Office of Student Affairs
+  vi: Tổ Hoạt động Ngoại khóa, Phòng Công tác Sinh viên
+  id: Seksi Kegiatan Ekstrakurikuler, Kantor Kemahasiswaan
+活動報名:
+  en: Activity registration
+  vi: Đăng ký tham gia hoạt động
+  id: Pendaftaran kegiatan
+開啟官方入口連結:
+  en: Open the official entry link
+  vi: Mở liên kết cổng chính thức
+  id: Buka tautan resmi
+詳細步驟、所需文件與時限尚未驗證，請以官方頁面為準。:
+  en: Detailed steps, required documents and deadlines are not verified; follow the official page.
+  vi: Chưa xác minh các bước chi tiết, giấy tờ và thời hạn; hãy theo trang chính thức.
+  id: Langkah rinci, dokumen, dan tenggat belum diverifikasi; ikuti halaman resmi.
+服務學習發展中心另有一個活動報名系統。:
+  en: The Service-Learning Development Center has a separate registration system.
+  vi: Trung tâm Phát triển Học phục vụ có hệ thống đăng ký hoạt động riêng.
+  id: Pusat Pengembangan Service Learning memiliki sistem pendaftaran tersendiri.
+畢業生帳號與校友信箱:
+  en: Alumni account and alumni email
+  vi: Tài khoản và email cựu sinh viên
+  id: Akun dan email alumni
+開啟官方頁面查看畢業生 Email 服務說明:
+  en: Open the official page to read about the graduate email service
+  vi: Mở trang chính thức để xem hướng dẫn dịch vụ email cho người tốt nghiệp
+  id: Buka halaman resmi untuk membaca layanan email lulusan
+需要校友信箱（@alumni.ncu.edu.tw）時，依「校友電子信箱申辦流程說明」申請（https://in.ncu.edu.tw/alumni/web/service.php）:
+  en: If you need an alumni address (@alumni.ncu.edu.tw), apply following "校友電子信箱申辦流程說明" (Alumni email application guide, https://in.ncu.edu.tw/alumni/web/service.php)
+  vi: Nếu cần email cựu sinh viên (@alumni.ncu.edu.tw), đăng ký theo "校友電子信箱申辦流程說明" (Hướng dẫn đăng ký email cựu sinh viên, https://in.ncu.edu.tw/alumni/web/service.php)
+  id: Jika butuh email alumni (@alumni.ncu.edu.tw), ajukan sesuai "校友電子信箱申辦流程說明" (Panduan pengajuan email alumni, https://in.ncu.edu.tw/alumni/web/service.php)
+原信箱使用期限至畢業後五年內。:
+  en: The original mailbox can be used for up to five years after graduation.
+  vi: Hộp thư cũ dùng được đến năm năm sau khi tốt nghiệp.
+  id: Kotak surat lama dapat dipakai sampai lima tahun setelah lulus.
+六個月內沒有收信會暫時關閉並清除信件；恢復需寄信給電算中心。:
+  en: If you do not check mail for six months, the account is suspended and mail deleted; email the Computer Center to restore it.
+  vi: Nếu sáu tháng không nhận thư, tài khoản bị tạm khóa và thư bị xóa; gửi thư cho Trung tâm Máy tính để khôi phục.
+  id: Jika tidak mengambil email selama enam bulan, akun ditutup sementara dan email dihapus; kirim email ke Pusat Komputer untuk memulihkan.
+自行車證申請:
+  en: Bicycle permit application
+  vi: Đăng ký thẻ xe đạp
+  id: Pengajuan stiker izin sepeda
+需登入 iNCU:
+  en: You need to log in to iNCU
+  vi: Cần đăng nhập iNCU
+  id: Perlu login ke iNCU
+登入服務櫃台（iNCU），點「總務專區 > 事務 > 自行車證申請」，由本人線上申請:
+  en: Log in to the Service Counter (iNCU), click "總務專區 > 事務 > 自行車證申請" (General affairs > Services > Bicycle permit) and apply online yourself
+  vi: Đăng nhập quầy dịch vụ (iNCU), bấm "總務專區 > 事務 > 自行車證申請" (Tổng vụ > Sự vụ > Đăng ký thẻ xe đạp) và tự đăng ký trực tuyến
+  id: Login ke loket layanan (iNCU), klik "總務專區 > 事務 > 自行車證申請" (Urusan umum > Layanan > Izin sepeda) dan ajukan sendiri secara daring
+持學生證到行政大樓一樓事務組領取識別證貼紙:
+  en: Take your student ID to the General Affairs Section, 1F Administration Building, to collect the sticker
+  vi: Mang thẻ sinh viên đến Tổ Sự vụ, tầng 1 tòa hành chính để nhận nhãn dán
+  id: Bawa kartu mahasiswa ke Seksi Urusan Umum, lantai 1 Gedung Administrasi, untuk mengambil stiker
+把貼紙平行、平整地貼在自行車上管處:
+  en: Stick it flat and level on the head tube of the bicycle
+  vi: Dán nhãn phẳng và ngay ngắn lên ống cổ xe đạp
+  id: Tempel stiker dengan rata pada tabung depan sepeda
+請停在車架或規定區域並上鎖；學校每年定期清運廢棄車輛。:
+  en: Park in racks or marked areas and lock the bike; abandoned vehicles are removed every year.
+  vi: Đỗ xe ở giá xe hoặc khu quy định và khóa lại; nhà trường dọn xe bỏ hoang hằng năm.
+  id: Parkir di rak atau area yang ditentukan dan kunci sepeda; kendaraan terbengkalai dibersihkan setiap tahun.
+學生機車只能停在校園周邊的機車停放區，不可入校。:
+  en: Student scooters may only park in the scooter areas around campus, not inside.
+  vi: Xe máy của sinh viên chỉ đỗ ở bãi quanh trường, không được vào trường.
+  id: Sepeda motor mahasiswa hanya boleh parkir di area sekitar kampus, tidak boleh masuk.
+畢業離校時請把車帶走或轉交在校生。:
+  en: When you graduate, take the bike with you or pass it to a current student.
+  vi: Khi tốt nghiệp, hãy mang xe đi hoặc chuyển cho sinh viên đang học.
+  id: Saat lulus, bawa sepeda atau serahkan kepada mahasiswa aktif.
+整理自新生知訊網公告（2026-12-05 擷取），規定與費用可能調整，尚未經人工複核。:
+  en: Compiled from the freshman information site (retrieved 2026-12-05); rules and fees may change; not yet reviewed by a person.
+  vi: Tổng hợp từ trang thông tin tân sinh viên (truy xuất 2026-12-05); quy định và phí có thể thay đổi; chưa được người kiểm tra lại.
+  id: Dirangkum dari situs info mahasiswa baru (diakses 2026-12-05); aturan dan biaya dapat berubah; belum diperiksa ulang oleh manusia.
+總務處事務組:
+  en: General Affairs Section, Office of General Affairs
+  vi: Tổ Sự vụ, Phòng Tổng vụ
+  id: Seksi Urusan Umum, Kantor Urusan Umum
+電子佈告欄:
+  en: Electronic bulletin board
+  vi: Bảng thông báo điện tử
+  id: Papan pengumuman elektronik
+從選單「公開服務 > 電子佈告欄」進入:
+  en: From the menu, open "公開服務 > 電子佈告欄" (Public services > Bulletin board)
+  vi: Trong menu, vào "公開服務 > 電子佈告欄" (Dịch vụ công khai > Bảng thông báo)
+  id: Dari menu, buka "公開服務 > 電子佈告欄" (Layanan publik > Papan pengumuman)
+不利處境學生助學申請:
+  en: Financial aid for disadvantaged students
+  vi: Trợ cấp cho sinh viên có hoàn cảnh khó khăn
+  id: Bantuan biaya bagi mahasiswa kurang mampu
+登入 iNCU 服務櫃台:
+  en: Log in to the iNCU Service Counter
+  vi: Đăng nhập quầy dịch vụ iNCU
+  id: Login ke loket layanan iNCU
+從選單「學務專區 > 就學補助 > 不利處境學生助學申請」進入:
+  en: From the menu, go to "學務專區 > 就學補助 > 不利處境學生助學申請" (Student affairs > Financial aid > Disadvantaged student aid)
+  vi: Trong menu, vào "學務專區 > 就學補助 > 不利處境學生助學申請" (Công tác sinh viên > Trợ cấp học tập > Trợ cấp sinh viên khó khăn)
+  id: Dari menu, buka "學務專區 > 就學補助 > 不利處境學生助學申請" (Kemahasiswaan > Bantuan studi > Bantuan mahasiswa kurang mampu)
+申請內容由本人填寫並送出，本助理不代為送出。:
+  en: You fill in and submit the application yourself; this assistant does not submit for you.
+  vi: Bạn tự điền và gửi đơn; trợ lý này không gửi thay bạn.
+  id: Anda mengisi dan mengirim sendiri pengajuannya; asisten ini tidak mengirimkan untuk Anda.
+微積分聯合教學網:
+  en: Calculus joint teaching website
+  vi: Trang dạy học Giải tích liên khoa
+  id: Situs pengajaran Kalkulus bersama
+查看歷屆試題與百傑榜:
+  en: View past exam papers and the top-100 ranking
+  vi: Xem đề thi các năm trước và bảng top 100
+  id: Lihat soal ujian tahun-tahun lalu dan peringkat 100 besar
+內容整理自新生指引貼文，尚未對照官方頁面，請以官方公告為準。:
+  en: Compiled from a freshman guide post and not checked against the official page; follow official announcements.
+  vi: Tổng hợp từ bài hướng dẫn tân sinh viên, chưa đối chiếu trang chính thức; hãy theo thông báo chính thức.
+  id: Dirangkum dari unggahan panduan mahasiswa baru dan belum dicocokkan dengan halaman resmi; ikuti pengumuman resmi.
+校園餐廳與商店:
+  en: Campus dining and shops
+  vi: Căng-tin và cửa hàng trong trường
+  id: Kantin dan toko kampus
+新生知訊網:
+  en: Freshman information site
+  vi: Trang thông tin tân sinh viên
+  id: Situs info mahasiswa baru
+松果餐廳（近男 7 舍）：超商、早午餐、麵食、韓式料理等:
+  en: '松果餐廳 (Pinecone Cafeteria, near Male Dorm 7): convenience store, brunch, noodles, Korean food and more'
+  vi: 'Nhà ăn 松果餐廳 (gần ký túc xá nam số 7): cửa hàng tiện lợi, bữa sáng-trưa, mì, món Hàn...'
+  id: 'Kantin 松果餐廳 (dekat Asrama Putra 7): minimarket, brunch, mi, makanan Korea, dll.'
+14 舍 B1 商場：無人超商、影印、生活百貨:
+  en: 'Dorm 14 B1 mall: unmanned convenience store, printing, daily goods'
+  vi: 'Khu mua sắm tầng B1 ký túc xá 14: cửa hàng tự phục vụ, photocopy, đồ dùng hằng ngày'
+  id: 'Pusat belanja B1 Asrama 14: minimarket tanpa kasir, fotokopi, kebutuhan harian'
+11 舍 B1：敦煌書局、眼鏡行、美髮；14 舍旁有郵局:
+  en: 'Dorm 11 B1: 敦煌書局 bookstore, optician, hair salon; post office next to Dorm 14'
+  vi: 'Tầng B1 ký túc xá 11: hiệu sách 敦煌書局, tiệm kính, làm tóc; bưu điện cạnh ký túc xá 14'
+  id: 'B1 Asrama 11: toko buku 敦煌書局, optik, salon; kantor pos di samping Asrama 14'
+小木屋鬆餅（志希館與綜教館間）、路易莎（人社大樓 1 樓）:
+  en: 小木屋鬆餅 waffle shop (between 志希館 and 綜教館), Louisa Coffee (1F Humanities and Social Sciences Building)
+  vi: Tiệm bánh waffle 小木屋鬆餅 (giữa tòa 志希館 và 綜教館), Louisa Coffee (tầng 1 tòa Nhân văn và Xã hội)
+  id: Kedai wafel 小木屋鬆餅 (antara gedung 志希館 dan 綜教館), Louisa Coffee (lantai 1 Gedung Humaniora dan Sosial)
+松苑餐廳與第九餐廳公告時為整修中，現況未確認。:
+  en: 松苑餐廳 and the Ninth Restaurant were under renovation at the time of the notice; current status not confirmed.
+  vi: 松苑餐廳 và Nhà ăn số 9 đang sửa chữa vào lúc thông báo; chưa xác nhận tình trạng hiện nay.
+  id: 松苑餐廳 dan Kantin Kesembilan sedang direnovasi saat pengumuman; kondisi sekarang belum dipastikan.
+本助理不提供訂餐或訂位。:
+  en: This assistant does not take food orders or reservations.
+  vi: Trợ lý này không đặt món hay đặt bàn.
+  id: Asisten ini tidak melayani pemesanan makanan atau tempat.
+校園授權軟體:
+  en: Campus licensed software
+  vi: Phần mềm bản quyền của trường
+  id: Perangkat lunak berlisensi kampus
+開啟校園授權軟體網站:
+  en: Open the campus licensed software website
+  vi: Mở trang phần mềm bản quyền của trường
+  id: Buka situs perangkat lunak berlisensi kampus
+查看並下載學校授權的軟體:
+  en: Browse and download software licensed by the university
+  vi: Xem và tải phần mềm được trường cấp phép
+  id: Lihat dan unduh perangkat lunak berlisensi universitas
+校園無線網路:
+  en: Campus Wi-Fi
+  vi: Wi-Fi trong trường
+  id: Wi-Fi kampus
+網路設定為自動取得 IP:
+  en: Set your network to obtain an IP address automatically
+  vi: Đặt mạng ở chế độ tự động nhận địa chỉ IP
+  id: Atur jaringan agar mendapat alamat IP otomatis
+搜尋並連上 NCUWL 或學術漫遊網路:
+  en: Find and connect to NCUWL or an academic roaming network
+  vi: Tìm và kết nối NCUWL hoặc mạng roaming học thuật
+  id: Cari dan sambungkan ke NCUWL atau jaringan roaming akademik
+開啟瀏覽器，在登入畫面輸入電算中心 Email 帳號與密碼:
+  en: Open a browser and enter your Computer Center email account and password on the login screen
+  vi: Mở trình duyệt, nhập tài khoản email và mật khẩu của Trung tâm Máy tính ở màn hình đăng nhập
+  id: Buka peramban, masukkan akun email dan kata sandi Pusat Komputer di layar login
+帳號需輸入完整信箱（例如含 @cc.ncu.edu.tw）。:
+  en: Enter the full email address (for example with @cc.ncu.edu.tw).
+  vi: Nhập đầy đủ địa chỉ email (ví dụ có @cc.ncu.edu.tw).
+  id: Masukkan alamat email lengkap (misalnya dengan @cc.ncu.edu.tw).
+外校師生用原學校的無線網路帳號登入。:
+  en: Visitors from other schools log in with their home school Wi-Fi account.
+  vi: Người từ trường khác dùng tài khoản Wi-Fi của trường mình.
+  id: Civitas dari kampus lain login dengan akun Wi-Fi kampus asalnya.
+臨時帳號請帶證件到志希館大廳服務櫃台辦理。:
+  en: For a temporary account, bring ID to the service desk in the 志希館 lobby.
+  vi: Cần tài khoản tạm thời, mang giấy tờ đến quầy dịch vụ ở sảnh tòa 志希館.
+  id: Untuk akun sementara, bawa identitas ke meja layanan di lobi gedung 志希館.
+官方頁面將漫遊網路名稱寫作「TANetRomaing」，請以裝置實際搜尋到的名稱為準。:
+  en: The official page spells the roaming network "TANetRomaing"; use the name your device actually shows.
+  vi: Trang chính thức ghi tên mạng roaming là "TANetRomaing"; hãy dùng tên thiết bị thực sự tìm thấy.
+  id: Halaman resmi menulis jaringan roaming "TANetRomaing"; gunakan nama yang benar-benar muncul di perangkat.
+職涯諮詢與實習:
+  en: Career counseling and internships
+  vi: Tư vấn nghề nghiệp và thực tập
+  id: Konseling karier dan magang
+學務處職涯發展中心:
+  en: Career Development Center, Office of Student Affairs
+  vi: Trung tâm Phát triển Nghề nghiệp, Phòng Công tác Sinh viên
+  id: Pusat Pengembangan Karier, Kantor Kemahasiswaan
+開啟職涯發展中心網站:
+  en: Open the Career Development Center website
+  vi: Mở trang web Trung tâm Phát triển Nghề nghiệp
+  id: Buka situs Pusat Pengembangan Karier
+依需求查看諮詢、講座、實習媒合或校園徵才公告:
+  en: Look for counseling, talks, internship matching or campus recruitment notices
+  vi: Xem thông báo tư vấn, hội thảo, giới thiệu thực tập hoặc tuyển dụng tại trường
+  id: Lihat pengumuman konseling, seminar, penyaluran magang, atau rekrutmen kampus
+依各活動說明由本人報名或預約:
+  en: Sign up or book yourself following each event's instructions
+  vi: Tự đăng ký hoặc đặt lịch theo hướng dẫn của từng hoạt động
+  id: Daftar atau buat janji sendiri sesuai petunjuk tiap kegiatan
+提供一對一業師諮詢、CPAS／UCAN 測驗與實習媒合。:
+  en: Offers one-on-one mentor advice, CPAS/UCAN assessments and internship matching.
+  vi: Có tư vấn 1-1 với cố vấn, trắc nghiệm CPAS/UCAN và giới thiệu thực tập.
+  id: Menyediakan konsultasi mentor empat mata, tes CPAS/UCAN, dan penyaluran magang.
+地點：學務處（中正圖書館）2 樓。:
+  en: 'Location: Office of Student Affairs (中正圖書館), 2F.'
+  vi: 'Địa điểm: Phòng Công tác Sinh viên (中正圖書館), tầng 2.'
+  id: 'Lokasi: Kantor Kemahasiswaan (中正圖書館), lantai 2.'
+電算中心服務櫃台與線上客服:
+  en: Computer Center service desk and online support
+  vi: Quầy dịch vụ và hỗ trợ trực tuyến của Trung tâm Máy tính
+  id: Meja layanan dan bantuan daring Pusat Komputer
+臨櫃：志希館 1 樓 Service Desk（週一至週五 08:00–17:00）:
+  en: 'In person: Service Desk, 1F 志希館 (Mon–Fri 08:00–17:00)'
+  vi: 'Trực tiếp: Service Desk, tầng 1 tòa 志希館 (thứ Hai–thứ Sáu 08:00–17:00)'
+  id: 'Datang langsung: Service Desk, lantai 1 gedung 志希館 (Senin–Jumat 08.00–17.00)'
+電話：03-422-7151 分機 57555 或 57566:
+  en: 'Phone: 03-422-7151 ext. 57555 or 57566'
+  vi: 'Điện thoại: 03-422-7151 máy lẻ 57555 hoặc 57566'
+  id: 'Telepon: 03-422-7151 ekstensi 57555 atau 57566'
+線上：LINE 搜尋 ID @ncucc（週一至週五 08:00–17:00，中午 12:00–13:00 休息）:
+  en: 'Online: search LINE ID @ncucc (Mon–Fri 08:00–17:00, lunch break 12:00–13:00)'
+  vi: 'Trực tuyến: tìm LINE ID @ncucc (thứ Hai–thứ Sáu 08:00–17:00, nghỉ trưa 12:00–13:00)'
+  id: 'Daring: cari LINE ID @ncucc (Senin–Jumat 08.00–17.00, istirahat 12.00–13.00)'
+國定假日與校定職員共同休假日不開放。:
+  en: Closed on national holidays and university-wide staff holidays.
+  vi: Không làm việc vào ngày lễ quốc gia và ngày nghỉ chung của trường.
+  id: Tutup pada hari libur nasional dan cuti bersama universitas.
+社團延續與社長交接:
+  en: Club continuation and president handover
+  vi: Duy trì câu lạc bộ và bàn giao chủ nhiệm
+  id: Perpanjangan klub dan serah terima ketua
+iNCU 學生事務:
+  en: iNCU Student Affairs
+  vi: Công tác sinh viên iNCU
+  id: Kemahasiswaan iNCU
+由原任社團長登入服務櫃台，點「學務專區 > 學生組織 > 學生組織申請單 > 學生組織申請」:
+  en: The outgoing club president logs in to the Service Counter and clicks "學務專區 > 學生組織 > 學生組織申請單 > 學生組織申請" (Student affairs > Student organizations > Application)
+  vi: Chủ nhiệm cũ đăng nhập quầy dịch vụ, bấm "學務專區 > 學生組織 > 學生組織申請單 > 學生組織申請" (Công tác sinh viên > Tổ chức sinh viên > Đơn đăng ký)
+  id: Ketua lama login ke loket layanan, klik "學務專區 > 學生組織 > 學生組織申請單 > 學生組織申請" (Kemahasiswaan > Organisasi mahasiswa > Pengajuan)
+申請單類型選「組織延續」，選擇社團並確認資料:
+  en: Choose the form type "組織延續" (Organization continuation), select your club and confirm the data
+  vi: Chọn loại đơn "組織延續" (Duy trì tổ chức), chọn câu lạc bộ và xác nhận thông tin
+  id: Pilih jenis formulir "組織延續" (Perpanjangan organisasi), pilih klub, dan konfirmasi data
+不換社長：召集人欄勾「同申請人」；換社長：不要勾，填新任社長（新任若原是成員，要先從成員欄移除）:
+  en: 'Same president: tick "同申請人" (same as applicant) in the convener field. New president: leave it unticked and enter the new president (remove them from the member list first if already a member)'
+  vi: 'Giữ chủ nhiệm: đánh dấu "同申請人" (giống người nộp đơn) ở ô người triệu tập. Đổi chủ nhiệm: không đánh dấu, điền chủ nhiệm mới (nếu đã là thành viên, xóa khỏi danh sách thành viên trước)'
+  id: 'Ketua tetap: centang "同申請人" (sama dengan pemohon) pada kolom koordinator. Ketua baru: jangan dicentang, isi nama ketua baru (jika sudah anggota, hapus dulu dari daftar anggota)'
+清查成員後儲存；換社長時，新任社長須到「個人組織參與歷程管理」點同意加入:
+  en: Check the member list and save; if the president changes, the new one must accept in "個人組織參與歷程管理" (My organization history)
+  vi: Rà soát thành viên rồi lưu; nếu đổi chủ nhiệm, người mới phải bấm đồng ý trong "個人組織參與歷程管理" (Lịch sử tham gia tổ chức)
+  id: Periksa anggota lalu simpan; jika ketua diganti, ketua baru harus menyetujui di "個人組織參與歷程管理" (Riwayat organisasi saya)
+由本人送審:
+  en: Submit for review yourself
+  vi: Tự gửi duyệt
+  id: Ajukan sendiri untuk ditinjau
+只有召集人可以辦理，期限為學期結束日前 75 天內（上學期結束日 1/31、下學期 7/31）。:
+  en: Only the convener can do this, within 75 days before the term ends (first semester ends 1/31, second 7/31).
+  vi: Chỉ người triệu tập làm được, trong 75 ngày trước khi hết nhiệm kỳ (học kỳ 1 kết thúc 31/1, học kỳ 2 ngày 31/7).
+  id: Hanya koordinator yang bisa, dalam 75 hari sebelum masa jabatan berakhir (semester 1 berakhir 31/1, semester 2 berakhir 31/7).
+更換指導老師要先交指導老師資料表與學生事務申請表給課外組。:
+  en: To change the advisor, first give the advisor data sheet and student affairs application form to the Extracurricular Activities Section.
+  vi: Đổi giáo viên hướng dẫn phải nộp trước phiếu thông tin giáo viên và đơn công tác sinh viên cho Tổ Hoạt động Ngoại khóa.
+  id: Untuk ganti pembina, serahkan dulu lembar data pembina dan formulir kemahasiswaan ke Seksi Ekstrakurikuler.
+已停止運作的社團要走「重啟組織」。:
+  en: Clubs that have stopped operating must use "重啟組織" (Restart organization).
+  vi: Câu lạc bộ đã ngừng hoạt động phải dùng "重啟組織" (Tái lập tổ chức).
+  id: Klub yang sudah berhenti harus memakai "重啟組織" (Aktifkan kembali organisasi).
+交接清單與成果報告表在課外組下載專區。:
+  en: The handover checklist and achievement report are in the Extracurricular Activities download area.
+  vi: Danh mục bàn giao và báo cáo thành quả có ở mục tải về của Tổ Hoạt động Ngoại khóa.
+  id: Daftar serah terima dan laporan hasil ada di area unduhan Seksi Ekstrakurikuler.
+創辦社團:
+  en: Start a new club
+  vi: Thành lập câu lạc bộ
+  id: Mendirikan klub
+組織章程 PDF（課外組下載專區有 2-3 範本，上限 4MB）:
+  en: Constitution of the organization in PDF (2–3 templates in the download area, max 4MB)
+  vi: Điều lệ tổ chức dạng PDF (mục tải về có 2–3 mẫu, tối đa 4MB)
+  id: Anggaran dasar organisasi dalam PDF (ada 2–3 contoh di area unduhan, maks. 4MB)
+至少一張社團照片或 LOGO（jpg／png，上限 4MB）:
+  en: At least one club photo or logo (jpg/png, max 4MB)
+  vi: Ít nhất một ảnh hoặc LOGO câu lạc bộ (jpg/png, tối đa 4MB)
+  id: Minimal satu foto atau logo klub (jpg/png, maks. 4MB)
+指導老師資料與簡歷:
+  en: Advisor information and résumé
+  vi: Thông tin và lý lịch giáo viên hướng dẫn
+  id: Data dan riwayat hidup pembina
+達到系統顯示人數下限的成員:
+  en: Enough members to meet the minimum shown by the system
+  vi: Đủ số thành viên tối thiểu hệ thống hiển thị
+  id: Jumlah anggota memenuhi batas minimum yang ditampilkan sistem
+登入服務櫃台（iNCU），點「學務專區 > 學生組織 > 學生組織申請單」:
+  en: Log in to the Service Counter (iNCU), click "學務專區 > 學生組織 > 學生組織申請單" (Student affairs > Student organizations > Application forms)
+  vi: Đăng nhập quầy dịch vụ (iNCU), bấm "學務專區 > 學生組織 > 學生組織申請單" (Công tác sinh viên > Tổ chức sinh viên > Đơn đăng ký)
+  id: Login ke loket layanan (iNCU), klik "學務專區 > 學生組織 > 學生組織申請單" (Kemahasiswaan > Organisasi mahasiswa > Formulir)
+點「學生組織申請」，閱讀並勾選個資聲明:
+  en: Click "學生組織申請" (Organization application), read and accept the personal data statement
+  vi: Bấm "學生組織申請" (Đăng ký tổ chức sinh viên), đọc và đánh dấu đồng ý tuyên bố dữ liệu cá nhân
+  id: Klik "學生組織申請" (Pengajuan organisasi), baca dan centang pernyataan data pribadi
+申請單類型選「創立組織」，填寫組織資訊、成立宗旨、經費來源、指導老師、召集人與成員後儲存:
+  en: Choose the form type "創立組織" (Establish organization); fill in info, purpose, funding, advisor, convener and members, then save
+  vi: Chọn loại đơn "創立組織" (Thành lập tổ chức), điền thông tin, tôn chỉ, nguồn kinh phí, giáo viên, người triệu tập và thành viên rồi lưu
+  id: Pilih jenis "創立組織" (Mendirikan organisasi), isi info, tujuan, sumber dana, pembina, koordinator, dan anggota, lalu simpan
+請受邀成員到「學務專區 > 學生組織 > 個人組織參與歷程管理」點同意加入:
+  en: Ask invited members to accept in "學務專區 > 學生組織 > 個人組織參與歷程管理" (My organization history)
+  vi: Nhờ thành viên được mời vào "學務專區 > 學生組織 > 個人組織參與歷程管理" (Lịch sử tham gia tổ chức) bấm đồng ý
+  id: Minta anggota yang diundang menyetujui di "學務專區 > 學生組織 > 個人組織參與歷程管理" (Riwayat organisasi saya)
+同意人數達下限後，由本人送審；可用「簽核歷程」追蹤進度:
+  en: When enough members have accepted, submit it yourself; track progress under "簽核歷程" (Approval history)
+  vi: Khi đủ số người đồng ý, tự gửi duyệt; theo dõi tiến độ tại "簽核歷程" (Lịch sử phê duyệt)
+  id: Setelah jumlah setuju terpenuhi, ajukan sendiri; pantau di "簽核歷程" (Riwayat persetujuan)
+簽核完成後組織才正式成立；送審中要修改可點「抽單」。:
+  en: The club exists only after approval is complete; to edit while under review, click "抽單" (Withdraw).
+  vi: Tổ chức chỉ chính thức thành lập khi ký duyệt xong; muốn sửa khi đang duyệt, bấm "抽單" (Rút đơn).
+  id: Organisasi resmi berdiri setelah persetujuan selesai; untuk mengubah saat ditinjau, klik "抽單" (Tarik formulir).
+建議由社長本人當申請人，流程較簡單。:
+  en: It is simpler if the president is the applicant.
+  vi: Nên để chính chủ nhiệm nộp đơn, quy trình đơn giản hơn.
+  id: Lebih sederhana jika ketua sendiri yang menjadi pemohon.
+社團總覽:
+  en: Club directory
+  vi: Danh sách câu lạc bộ
+  id: Daftar klub
+課外活動組網站:
+  en: Extracurricular Activities Section website
+  vi: Trang web Tổ Hoạt động Ngoại khóa
+  id: Situs Seksi Ekstrakurikuler
+開啟社團總覽頁面:
+  en: Open the club directory page
+  vi: Mở trang danh sách câu lạc bộ
+  id: Buka halaman daftar klub
+依類別查看：聯誼性、學術性、康樂性、系學會、體育性、服務性、學生自治組織:
+  en: 'Browse by category: social, academic, recreational, department associations, sports, service, student self-government'
+  vi: 'Xem theo loại: giao lưu, học thuật, giải trí, hội khoa, thể thao, phục vụ, tự quản sinh viên'
+  id: 'Lihat per kategori: sosial, akademik, rekreasi, himpunan jurusan, olahraga, pengabdian, pemerintahan mahasiswa'
+點社團名稱看介紹:
+  en: Click a club name to read its introduction
+  vi: Bấm tên câu lạc bộ để xem giới thiệu
+  id: Klik nama klub untuk membaca profilnya
+要正式加入社團，請在服務櫃台的「學生組織總覽」提出申請。:
+  en: To formally join, apply under "學生組織總覽" (Organization overview) at the Service Counter.
+  vi: Muốn gia nhập chính thức, hãy nộp đơn tại "學生組織總覽" (Tổng quan tổ chức) ở quầy dịch vụ.
+  id: Untuk bergabung resmi, ajukan di "學生組織總覽" (Ikhtisar organisasi) pada loket layanan.
+社團表單與法規下載:
+  en: Club forms and regulations download
+  vi: Tải biểu mẫu và quy định câu lạc bộ
+  id: Unduh formulir dan peraturan klub
+開啟下載專區:
+  en: Open the download area
+  vi: Mở mục tải về
+  id: Buka area unduhan
+依類別下載：交接、成立新社團、郵局帳戶、開會紀錄、報帳及財產、幹部證明等表單:
+  en: 'Download by category: handover, new club, post office account, meeting minutes, accounting and property, officer certificates, etc.'
+  vi: 'Tải theo loại: bàn giao, lập câu lạc bộ, tài khoản bưu điện, biên bản họp, quyết toán và tài sản, giấy chứng nhận cán bộ...'
+  id: 'Unduh per kategori: serah terima, klub baru, rekening pos, notulen rapat, keuangan dan aset, sertifikat pengurus, dll.'
+社團輔導、評鑑、場地管理等辦法在 https://club.adm.ncu.edu.tw/regulations:
+  en: 'Rules on club guidance, evaluation and venues: https://club.adm.ncu.edu.tw/regulations'
+  vi: 'Quy định về hướng dẫn, đánh giá, quản lý địa điểm: https://club.adm.ncu.edu.tw/regulations'
+  id: 'Peraturan pembinaan, evaluasi, dan tempat: https://club.adm.ncu.edu.tw/regulations'
+加入社團:
+  en: Join a club
+  vi: Gia nhập câu lạc bộ
+  id: Bergabung dengan klub
+登入服務櫃台（iNCU），點「學務專區 > 學生組織 > 學生組織總覽」:
+  en: Log in to the Service Counter (iNCU), click "學務專區 > 學生組織 > 學生組織總覽" (Student affairs > Student organizations > Overview)
+  vi: Đăng nhập quầy dịch vụ (iNCU), bấm "學務專區 > 學生組織 > 學生組織總覽" (Công tác sinh viên > Tổ chức sinh viên > Tổng quan)
+  id: Login ke loket layanan (iNCU), klik "學務專區 > 學生組織 > 學生組織總覽" (Kemahasiswaan > Organisasi mahasiswa > Ikhtisar)
+找到想加入的組織（可用關鍵字查詢），點「我要加入」:
+  en: Find the club you want (search by keyword) and click "我要加入" (I want to join)
+  vi: Tìm tổ chức muốn tham gia (tìm theo từ khóa), bấm "我要加入" (Tôi muốn tham gia)
+  id: Cari organisasi yang diinginkan (bisa dengan kata kunci), klik "我要加入" (Saya ingin bergabung)
+填寫加入理由（該組織有要求時可上傳附件），由本人送出:
+  en: Fill in your reason (attach a file if required) and submit it yourself
+  vi: Điền lý do (đính kèm tệp nếu được yêu cầu) và tự gửi
+  id: Isi alasan bergabung (lampirkan berkas jika diminta) lalu kirim sendiri
+等社團負責人在學務系統審核通過後即正式加入:
+  en: You become a member after the club leader approves it in the academic affairs system
+  vi: Bạn chính thức là thành viên sau khi người phụ trách duyệt trong hệ thống học vụ
+  id: Anda resmi bergabung setelah penanggung jawab klub menyetujuinya di sistem akademik
+不通過時，服務櫃台會顯示不同意加入的訊息。:
+  en: If rejected, the Service Counter shows a message saying your request was declined.
+  vi: Nếu không được chấp nhận, quầy dịch vụ sẽ hiển thị thông báo từ chối.
+  id: Jika ditolak, loket layanan menampilkan pesan bahwa permohonan tidak disetujui.
+社團管理:
+  en: Club management
+  vi: Quản lý câu lạc bộ
+  id: Manajemen klub
+社團管理系統:
+  en: Club management system
+  vi: Hệ thống quản lý câu lạc bộ
+  id: Sistem manajemen klub
+社團簡介、財產、場地與企劃書：登入課外活動組網站處理:
+  en: 'Club profile, property, venues and proposals: log in to the Extracurricular Activities website'
+  vi: 'Giới thiệu, tài sản, địa điểm và kế hoạch: đăng nhập trang Tổ Hoạt động Ngoại khóa'
+  id: 'Profil, aset, tempat, dan proposal: login ke situs Seksi Ekstrakurikuler'
+成員資料與審核入社：由 Portal 進入「校務行政 > 學務服務 > 學務系統」:
+  en: 'Member data and join requests: from Portal go to "校務行政 > 學務服務 > 學務系統" (Administration > Student services > Academic affairs system)'
+  vi: 'Dữ liệu thành viên và duyệt gia nhập: từ Portal vào "校務行政 > 學務服務 > 學務系統" (Hành chính > Dịch vụ sinh viên > Hệ thống học vụ)'
+  id: 'Data anggota dan persetujuan: dari Portal buka "校務行政 > 學務服務 > 學務系統" (Administrasi > Layanan mahasiswa > Sistem kemahasiswaan)'
+在學務系統點「課外活動專區 > 學生組織管理專區 > 學生組織管理」:
+  en: In that system, click "課外活動專區 > 學生組織管理專區 > 學生組織管理" (Activities > Organization management)
+  vi: Trong hệ thống, bấm "課外活動專區 > 學生組織管理專區 > 學生組織管理" (Hoạt động ngoại khóa > Quản lý tổ chức)
+  id: Di sistem itu, klik "課外活動專區 > 學生組織管理專區 > 學生組織管理" (Ekstrakurikuler > Manajemen organisasi)
+學務系統的組織管理只有召集人（社團負責人）看得到。:
+  en: Only the convener (club leader) can see organization management.
+  vi: Chỉ người triệu tập (phụ trách câu lạc bộ) thấy mục quản lý tổ chức.
+  id: Menu manajemen organisasi hanya terlihat oleh koordinator (penanggung jawab klub).
+要讓幹部能開設活動，到「成員管理」啟用「辦理活動權限」。:
+  en: To let officers create activities, enable "辦理活動權限" (Activity permission) under "成員管理" (Member management).
+  vi: Để cán bộ tạo được hoạt động, bật "辦理活動權限" (Quyền tổ chức hoạt động) trong "成員管理" (Quản lý thành viên).
+  id: Agar pengurus bisa membuat kegiatan, aktifkan "辦理活動權限" (Izin kegiatan) di "成員管理" (Manajemen anggota).
+學務系統網址：https://cis.ncu.edu.tw/StdAffairSys/:
+  en: 'Academic affairs system: https://cis.ncu.edu.tw/StdAffairSys/'
+  vi: 'Địa chỉ hệ thống học vụ: https://cis.ncu.edu.tw/StdAffairSys/'
+  id: 'Alamat sistem kemahasiswaan: https://cis.ncu.edu.tw/StdAffairSys/'
+電腦教室借用:
+  en: Computer classroom booking
+  vi: Mượn phòng máy tính
+  id: Peminjaman ruang komputer
+到教室線上借用系統（classroom.cc.ncu.edu.tw）填寫申請表並印出:
+  en: Fill in the form in the online classroom booking system (classroom.cc.ncu.edu.tw) and print it
+  vi: Điền đơn trên hệ thống mượn phòng trực tuyến (classroom.cc.ncu.edu.tw) rồi in ra
+  id: Isi formulir di sistem peminjaman ruang daring (classroom.cc.ncu.edu.tw) lalu cetak
+由單位負責人簽名（社團由指導老師簽名）:
+  en: Get it signed by the head of your unit (the advisor for clubs)
+  vi: Xin chữ ký người phụ trách đơn vị (câu lạc bộ thì giáo viên hướng dẫn ký)
+  id: 'Minta tanda tangan pimpinan unit (untuk klub: pembina)'
+送到志希館 1 樓電算中心 Service Desk:
+  en: Take it to the Computer Center Service Desk, 1F 志希館
+  vi: Nộp tại Service Desk của Trung tâm Máy tính, tầng 1 tòa 志希館
+  id: Serahkan ke Service Desk Pusat Komputer, lantai 1 gedung 志希館
+上課前到 Service Desk 請求開門，使用後關閉電源並鎖門:
+  en: Before class, ask the Service Desk to open the room; switch off power and lock up afterwards
+  vi: Trước giờ học đến Service Desk nhờ mở cửa; dùng xong tắt nguồn và khóa cửa
+  id: Sebelum kelas, minta Service Desk membuka ruang; setelah dipakai matikan listrik dan kunci pintu
+可借用 I002（70 台）、I202（60 台）電腦教室與 I210 遠距視訊會議室。:
+  en: 'Available rooms: I002 (70 PCs), I202 (60 PCs) and I210 video conference room.'
+  vi: Có thể mượn phòng I002 (70 máy), I202 (60 máy) và phòng họp trực tuyến I210.
+  id: 'Ruang yang bisa dipinjam: I002 (70 PC), I202 (60 PC), dan ruang konferensi video I210.'
+收費與校外借用程序請見官方頁面。:
+  en: See the official page for fees and external booking.
+  vi: Xem phí và thủ tục cho người ngoài trường ở trang chính thức.
+  id: Lihat halaman resmi untuk biaya dan peminjaman pihak luar.
+申請由本人填寫送出，本助理不代為送出。:
+  en: You fill in and submit the application yourself; this assistant does not.
+  vi: Đơn do bạn tự điền và nộp; trợ lý này không nộp thay.
+  id: Anda mengisi dan menyerahkan sendiri; asisten ini tidak mengirimkannya.
+心理諮商預約:
+  en: Psychological counseling appointment
+  vi: Đặt lịch tư vấn tâm lý
+  id: Janji konseling psikologi
+學務處諮商中心:
+  en: Counseling Center, Office of Student Affairs
+  vi: Trung tâm Tư vấn, Phòng Công tác Sinh viên
+  id: Pusat Konseling, Kantor Kemahasiswaan
+由 Portal 進入「學生服務 > 學生輔導服務 > 個別諮商」，由本人提出申請:
+  en: From Portal, go to "學生服務 > 學生輔導服務 > 個別諮商" (Student services > Counseling > Individual counseling) and apply yourself
+  vi: Từ Portal, vào "學生服務 > 學生輔導服務 > 個別諮商" (Dịch vụ sinh viên > Tư vấn > Tư vấn cá nhân) và tự đăng ký
+  id: Dari Portal, buka "學生服務 > 學生輔導服務 > 個別諮商" (Layanan mahasiswa > Bimbingan > Konseling individu) dan ajukan sendiri
+等諮商中心聯絡進行初談:
+  en: Wait for the Counseling Center to contact you for an intake interview
+  vi: Chờ trung tâm liên hệ để phỏng vấn sơ bộ
+  id: Tunggu Pusat Konseling menghubungi untuk wawancara awal
+初談後再排定正式諮商時間:
+  en: Regular sessions are scheduled after the intake interview
+  vi: Sau phỏng vấn sơ bộ sẽ xếp lịch tư vấn chính thức
+  id: Sesi konseling dijadwalkan setelah wawancara awal
+諮商中心位於中正圖書館（舊圖）一樓。:
+  en: The Counseling Center is on 1F of 中正圖書館 (the old library).
+  vi: Trung tâm Tư vấn ở tầng 1 tòa 中正圖書館 (thư viện cũ).
+  id: Pusat Konseling berada di lantai 1 gedung 中正圖書館 (perpustakaan lama).
+有立即危險時請直接撥打 110／119，或聯絡校安中心 03-280-5666（24 小時）。:
+  en: In immediate danger, call 110 / 119, or the Campus Security Center 03-280-5666 (24 hours).
+  vi: Nếu nguy hiểm khẩn cấp, gọi ngay 110 / 119 hoặc Trung tâm An ninh Trường 03-280-5666 (24 giờ).
+  id: Jika dalam bahaya, segera hubungi 110 / 119 atau Pusat Keamanan Kampus 03-280-5666 (24 jam).
+課程內容與師助教信箱:
+  en: Course content and instructor/TA email
+  vi: Nội dung môn học và email giảng viên/trợ giảng
+  id: Materi kuliah dan email dosen/asisten
+NCU eeclass 數位學習平台:
+  en: NCU eeclass e-learning platform
+  vi: Nền tảng học tập số NCU eeclass
+  id: Platform e-learning NCU eeclass
+帳號輸入學號即可（不需 @ 之後的部分）:
+  en: Log in with your student ID (no need for the part after @)
+  vi: Tài khoản là mã sinh viên (không cần phần sau @)
+  id: Login dengan NIM (tanpa bagian setelah @)
+進入課程查看公告、教材、作業與測驗:
+  en: Open a course to see announcements, materials, homework and quizzes
+  vi: Vào môn học để xem thông báo, tài liệu, bài tập và bài kiểm tra
+  id: Buka mata kuliah untuk melihat pengumuman, materi, tugas, dan kuis
+選上課程後，學期開始時會自動加入該課程群組。:
+  en: Once enrolled, you are added to the course group automatically when the semester starts.
+  vi: Khi đã đăng ký được môn, đầu học kỳ bạn sẽ tự động được thêm vào nhóm lớp.
+  id: Setelah diterima di mata kuliah, Anda otomatis masuk grup kelas saat semester dimulai.
+部分教授不使用 eeclass，第一堂課請留意是否有其他群組。:
+  en: Some professors do not use eeclass; check for other groups in the first class.
+  vi: Một số giảng viên không dùng eeclass; hãy để ý ở buổi đầu xem có nhóm khác không.
+  id: Sebagian dosen tidak memakai eeclass; perhatikan di pertemuan pertama apakah ada grup lain.
+選課:
+  en: Course selection
+  vi: Đăng ký môn học
+  id: Pemilihan mata kuliah
+中央大學選課系統:
+  en: NCU course selection system
+  vi: Hệ thống đăng ký môn học NCU
+  id: Sistem pemilihan mata kuliah NCU
+到「課程加退選 > 選課」查詢課程，由本人排志願序並選課:
+  en: Go to "課程加退選 > 選課" (Add/drop > Select courses), search, rank your preferences and select yourself
+  vi: Vào "課程加退選 > 選課" (Thêm/bớt môn > Đăng ký) để tra môn, tự xếp thứ tự nguyện vọng và đăng ký
+  id: Buka "課程加退選 > 選課" (Tambah/batal > Pilih mata kuliah), cari, urutkan pilihan, dan daftar sendiri
+選課期間每日上線查看是否中選:
+  en: During selection, check online every day to see whether you were accepted
+  vi: Trong thời gian đăng ký, mỗi ngày vào xem đã được chọn chưa
+  id: Selama masa pemilihan, cek setiap hari apakah Anda diterima
+人工加退選需任課教師簽章，另繳 100 元。:
+  en: Manual add/drop needs the instructor's signature and a fee of NT$100.
+  vi: Thêm/bớt môn thủ công cần chữ ký giảng viên và nộp thêm 100 Đài tệ.
+  id: Tambah/batal manual perlu tanda tangan dosen dan biaya NT$100.
+加退選期間每日 7:00～9:00 系統備份或分發，請避開。:
+  en: The system backs up or allocates courses 7:00–9:00 daily during add/drop; avoid those hours.
+  vi: Trong kỳ thêm/bớt môn, 7:00–9:00 hằng ngày hệ thống sao lưu hoặc phân bổ; hãy tránh giờ này.
+  id: Selama masa tambah/batal, pukul 7.00–9.00 sistem melakukan pencadangan atau alokasi; hindari jam itu.
+加選、退選由本人在系統操作，本助理不代為執行。:
+  en: You add and drop courses yourself in the system; this assistant does not do it.
+  vi: Bạn tự thao tác thêm/bớt môn trên hệ thống; trợ lý này không làm thay.
+  id: Anda sendiri yang menambah atau membatalkan di sistem; asisten ini tidak melakukannya.
+教務處課務組:
+  en: Curriculum Section, Office of Academic Affairs
+  vi: Tổ Giáo vụ, Phòng Đào tạo
+  id: Seksi Kurikulum, Kantor Akademik
+課程抵免修申請:
+  en: Course exemption / credit transfer
+  vi: Xin miễn hoặc chuyển đổi tín chỉ
+  id: Permohonan pembebasan / transfer kredit
+從選單「教務專區 > 畢業審核 > 課程抵免修申請」進入:
+  en: From the menu, go to "教務專區 > 畢業審核 > 課程抵免修申請" (Academic affairs > Graduation audit > Credit exemption)
+  vi: Trong menu, vào "教務專區 > 畢業審核 > 課程抵免修申請" (Đào tạo > Xét tốt nghiệp > Miễn/chuyển tín chỉ)
+  id: Dari menu, buka "教務專區 > 畢業審核 > 課程抵免修申請" (Akademik > Audit kelulusan > Pembebasan kredit)
+課程停修:
+  en: Course withdrawal
+  vi: Rút môn học giữa kỳ
+  id: Pengunduran diri dari mata kuliah
+登入選課系統，點「課程加退選 > 停修課程申請表印製」:
+  en: Log in to the course selection system, click "課程加退選 > 停修課程申請表印製" (Add/drop > Print withdrawal form)
+  vi: Đăng nhập hệ thống đăng ký môn, bấm "課程加退選 > 停修課程申請表印製" (Thêm/bớt môn > In đơn rút môn)
+  id: Login ke sistem pemilihan, klik "課程加退選 > 停修課程申請表印製" (Tambah/batal > Cetak formulir pengunduran)
+列印申請表，取得任課老師及系所主管簽章:
+  en: Print the form and get signatures from the instructor and your department chair
+  vi: In đơn, xin chữ ký giảng viên và trưởng khoa
+  id: Cetak formulir, minta tanda tangan dosen dan ketua jurusan
+由本人交到課務組:
+  en: Hand it to the Curriculum Section yourself
+  vi: Tự nộp cho Tổ Giáo vụ
+  id: Serahkan sendiri ke Seksi Kurikulum
+一學期限停修一科，且不得低於應修最低學分；不退學分費，成績單記為「停修／W」。:
+  en: Only one course per semester, and you must keep the minimum credit load; credit fees are not refunded and the transcript shows "停修/W".
+  vi: Mỗi học kỳ chỉ rút một môn và không được dưới số tín chỉ tối thiểu; không hoàn phí tín chỉ, bảng điểm ghi "停修/W".
+  id: Hanya satu mata kuliah per semester dan tidak boleh di bawah SKS minimum; biaya SKS tidak dikembalikan dan transkrip mencatat "停修/W".
+修讀跨域申請:
+  en: Cross-disciplinary study application
+  vi: Đăng ký học liên ngành
+  id: Pengajuan studi lintas disiplin
+從選單「教務專區 > 畢業審核 > 修讀跨域申請」進入:
+  en: From the menu, go to "教務專區 > 畢業審核 > 修讀跨域申請" (Academic affairs > Graduation audit > Cross-disciplinary study)
+  vi: Trong menu, vào "教務專區 > 畢業審核 > 修讀跨域申請" (Đào tạo > Xét tốt nghiệp > Học liên ngành)
+  id: Dari menu, buka "教務專區 > 畢業審核 > 修讀跨域申請" (Akademik > Audit kelulusan > Studi lintas disiplin)
+宿舍申請:
+  en: Dormitory application
+  vi: Đăng ký ký túc xá
+  id: Pendaftaran asrama
+登入服務櫃台（iNCU），先完成個人信箱確認:
+  en: Log in to the Service Counter (iNCU) and confirm your personal email first
+  vi: Đăng nhập quầy dịch vụ (iNCU), trước tiên xác nhận email cá nhân
+  id: Login ke loket layanan (iNCU), lebih dulu konfirmasi email pribadi
+到「學務專區 > 宿舍申請／查詢」由本人登記住宿意願:
+  en: Go to "學務專區 > 宿舍申請／查詢" (Student affairs > Dorm application/query) and register your housing choice yourself
+  vi: Vào "學務專區 > 宿舍申請／查詢" (Công tác sinh viên > Đăng ký/tra cứu ký túc xá), tự đăng ký nguyện vọng ở
+  id: Buka "學務專區 > 宿舍申請／查詢" (Kemahasiswaan > Daftar/cek asrama) dan daftarkan sendiri keinginan tinggal Anda
+在同一處查詢分發結果與寢室:
+  en: Check the allocation result and room number on the same page
+  vi: Xem kết quả phân bổ và số phòng tại cùng trang
+  id: Cek hasil pembagian dan nomor kamar di halaman yang sama
+不住宿也要登記，並上傳取消住宿申請單。:
+  en: Even if you will not live in the dorm, you must register and upload the cancellation form.
+  vi: Không ở ký túc xá vẫn phải đăng ký và tải lên đơn hủy ở.
+  id: Meski tidak tinggal di asrama, Anda tetap harus mendaftar dan mengunggah formulir pembatalan.
+轉學生另填住宿服務組公告的登記表單。:
+  en: Transfer students fill in a separate form announced by the Housing Service Section.
+  vi: Sinh viên chuyển trường điền mẫu riêng do Tổ Dịch vụ Ký túc xá thông báo.
+  id: Mahasiswa pindahan mengisi formulir tersendiri yang diumumkan Seksi Asrama.
+休學、退學、畢業者離校前須先完成退宿檢查。:
+  en: Before leave, withdrawal or graduation, you must complete the dorm check-out inspection.
+  vi: Người nghỉ học tạm thời, thôi học, tốt nghiệp phải kiểm tra trả phòng trước khi rời trường.
+  id: Sebelum cuti, berhenti, atau lulus, Anda harus menyelesaikan pemeriksaan keluar asrama.
+住宿服務組:
+  en: Housing Service Section
+  vi: Tổ Dịch vụ Ký túc xá
+  id: Seksi Layanan Asrama
+學生宿舍網路:
+  en: Dormitory network
+  vi: Mạng internet ký túc xá
+  id: Jaringan internet asrama
+登入宿網系統（https://latias.cc.ncu.edu.tw/dormnet/index.php），填寫宿舍寢室等資料:
+  en: Log in to the dorm network system (https://latias.cc.ncu.edu.tw/dormnet/index.php) and fill in your dorm and room
+  vi: Đăng nhập hệ thống mạng ký túc xá (https://latias.cc.ncu.edu.tw/dormnet/index.php), điền ký túc xá và phòng
+  id: Login ke sistem jaringan asrama (https://latias.cc.ncu.edu.tw/dormnet/index.php) dan isi data asrama serta kamar
+要購買啟動碼時，點左側選單「繳費」，由本人線上繳費:
+  en: To buy an activation code, click "繳費" (Payment) in the left menu and pay online yourself
+  vi: Muốn mua mã kích hoạt, bấm "繳費" (Nộp phí) ở menu trái và tự thanh toán trực tuyến
+  id: Untuk membeli kode aktivasi, klik "繳費" (Pembayaran) di menu kiri dan bayar sendiri secara daring
+款項確認後系統自動發放啟動碼；收退費、限流規則與報修也在宿網首頁:
+  en: The code is issued automatically after payment; refunds, traffic limits and repairs are also on the dorm network page
+  vi: Sau khi xác nhận tiền, hệ thống tự cấp mã; thu/hoàn phí, giới hạn lưu lượng và báo hỏng cũng ở trang mạng ký túc xá
+  id: Kode diberikan otomatis setelah pembayaran terkonfirmasi; pengembalian dana, batas kuota, dan lapor kerusakan juga ada di halaman jaringan asrama
+最近 24 小時的校外上傳量超過 3GB 會停權，低於 3GB 後解除；下載不限。:
+  en: Uploading more than 3GB off campus within 24 hours suspends your access until it drops below 3GB; downloads are unlimited.
+  vi: Tải lên ra ngoài trường quá 3GB trong 24 giờ sẽ bị khóa mạng đến khi xuống dưới 3GB; tải xuống không giới hạn.
+  id: Unggahan ke luar kampus lebih dari 3GB dalam 24 jam akan diblokir sampai turun di bawah 3GB; unduhan tidak dibatasi.
+急用時可在宿網系統使用者專區做「急用申請」，每人每月 12 小時。:
+  en: In urgent cases, use "急用申請" (Urgent request) in the user area, 12 hours per person per month.
+  vi: Khi cần gấp, dùng "急用申請" (Yêu cầu khẩn) trong khu người dùng, mỗi người 12 giờ mỗi tháng.
+  id: Jika mendesak, pakai "急用申請" (Permintaan darurat) di area pengguna, 12 jam per orang per bulan.
+每日 6:00 至 7:30 的上傳量不列入計算。:
+  en: Uploads between 6:00 and 7:30 each day are not counted.
+  vi: Lưu lượng tải lên từ 6:00 đến 7:30 hằng ngày không tính.
+  id: Unggahan pukul 6.00–7.30 tidak dihitung.
+啟動碼每學期 800 元；期中評量隔週起半價 400 元。:
+  en: The code costs NT$800 per semester; half price (NT$400) from the week after midterms.
+  vi: Mã kích hoạt 800 Đài tệ mỗi học kỳ; từ tuần sau thi giữa kỳ còn một nửa, 400 Đài tệ.
+  id: Kode aktivasi NT$800 per semester; setengah harga (NT$400) mulai minggu setelah UTS.
+宿舍與校園修繕:
+  en: Dormitory and campus repairs
+  vi: Báo sửa chữa ký túc xá và trường học
+  id: Lapor perbaikan asrama dan kampus
+修繕系統:
+  en: Repair system
+  vi: Hệ thống báo sửa chữa
+  id: Sistem perbaikan
+開啟修繕系統並登入:
+  en: Open the repair system and log in
+  vi: Mở hệ thống báo sửa chữa và đăng nhập
+  id: Buka sistem perbaikan dan login
+填寫地點與故障情形，由本人送出:
+  en: Enter the location and the problem, then submit yourself
+  vi: Điền địa điểm và tình trạng hỏng rồi tự gửi
+  id: Isi lokasi dan kerusakannya, lalu kirim sendiri
+宿舍內的問題也可洽所屬宿舍傳達室:
+  en: For problems inside a dorm you can also ask the dorm front desk
+  vi: Vấn đề trong ký túc xá cũng có thể hỏi phòng trực ký túc xá
+  id: Masalah di dalam asrama juga bisa ditanyakan ke pos penjaga asrama
+宿舍網路問題請改用宿網系統的報修。:
+  en: For dorm network problems, use the repair function of the dorm network system.
+  vi: Sự cố mạng ký túc xá hãy báo trong hệ thống mạng ký túc xá.
+  id: Untuk gangguan internet asrama, lapor lewat sistem jaringan asrama.
+僅依新生知訊網常用連結收錄，操作步驟未查證。:
+  en: Listed only from the freshman site's common links; the steps have not been verified.
+  vi: Chỉ ghi nhận theo liên kết thường dùng của trang tân sinh viên, chưa xác minh các bước.
+  id: Hanya dicatat dari tautan umum situs mahasiswa baru; langkahnya belum diverifikasi.
+學籍登錄:
+  en: Student status registration
+  vi: Đăng ký học bạ sinh viên
+  id: Registrasi data mahasiswa
+從選單「教務專區 > 學籍/註冊 > 學籍登錄」進入:
+  en: From the menu, go to "教務專區 > 學籍/註冊 > 學籍登錄" (Academic affairs > Enrollment > Student record registration)
+  vi: Trong menu, vào "教務專區 > 學籍/註冊 > 學籍登錄" (Đào tạo > Học bạ/Đăng ký > Khai báo học bạ)
+  id: Dari menu, buka "教務專區 > 學籍/註冊 > 學籍登錄" (Akademik > Status/Registrasi > Isi data mahasiswa)
+完成學籍登錄後，開學才能領學生證。:
+  en: You can collect your student ID after term starts only if this registration is complete.
+  vi: Hoàn tất khai báo thì khai giảng mới được nhận thẻ sinh viên.
+  id: Kartu mahasiswa baru bisa diambil saat awal semester setelah registrasi ini selesai.
+學生意見反映:
+  en: Student feedback
+  vi: Phản ánh ý kiến sinh viên
+  id: Penyampaian masukan mahasiswa
+學生意見反映中心:
+  en: Student Feedback Center
+  vi: Trung tâm Tiếp nhận Ý kiến Sinh viên
+  id: Pusat Aspirasi Mahasiswa
+開啟官方頁面，用 Portal 帳號登入:
+  en: Open the official page and log in with your Portal account
+  vi: Mở trang chính thức, đăng nhập bằng tài khoản Portal
+  id: Buka halaman resmi, login dengan akun Portal
+由本人填寫並送出意見:
+  en: Write and send your feedback yourself
+  vi: Tự điền và gửi ý kiến
+  id: Tulis dan kirim sendiri masukan Anda
+等承辦單位回覆:
+  en: Wait for the responsible office to reply
+  vi: Chờ đơn vị phụ trách trả lời
+  id: Tunggu balasan dari unit terkait
+僅供校內教職員工生使用，請理性發言。:
+  en: For NCU staff and students only; please write respectfully.
+  vi: Chỉ dành cho cán bộ và sinh viên trong trường; hãy phát biểu có chừng mực.
+  id: Hanya untuk civitas NCU; sampaikan dengan santun.
+學務處:
+  en: Office of Student Affairs
+  vi: Phòng Công tác Sinh viên
+  id: Kantor Kemahasiswaan
+大一週會:
+  en: Freshman weekly assembly
+  vi: Sinh hoạt tập trung tân sinh viên (週會)
+  id: Apel mingguan mahasiswa baru (週會)
+登入服務櫃台的活動報名:
+  en: Log in to the activity registration at the Service Counter
+  vi: Đăng nhập mục đăng ký hoạt động ở quầy dịch vụ
+  id: Login ke pendaftaran kegiatan di loket layanan
+找到大一週會場次，由本人報名:
+  en: Find the freshman assembly session and register yourself
+  vi: Tìm suất 大一週會 và tự đăng ký
+  id: Cari sesi 大一週會 dan daftar sendiri
+出席並完成簽到退:
+  en: Attend and sign in and out
+  vi: Tham dự và điểm danh vào, ra
+  id: Hadir serta lakukan presensi masuk dan keluar
+畢業前要參加 4 場大一週會與 2 場院週會，是服務學習護照必選時數。:
+  en: Before graduating you must attend 4 freshman assemblies and 2 college assemblies; they are required Service-Learning Passport hours.
+  vi: Trước khi tốt nghiệp phải dự 4 buổi 大一週會 và 2 buổi 院週會, là giờ bắt buộc của hộ chiếu học phục vụ.
+  id: Sebelum lulus wajib mengikuti 4 apel mahasiswa baru dan 2 apel fakultas; termasuk jam wajib paspor service learning.
+週會說明：https://service-learning.ncu.edu.tw/QA/life:
+  en: 'About the assembly: https://service-learning.ncu.edu.tw/QA/life'
+  vi: 'Giải thích về 週會: https://service-learning.ncu.edu.tw/QA/life'
+  id: 'Penjelasan apel: https://service-learning.ncu.edu.tw/QA/life'
+大一國文:
+  en: Freshman Chinese
+  vi: Quốc văn năm nhất (大一國文)
+  id: Bahasa Mandarin tahun pertama (大一國文)
+先查自己系所屬於哪個國文時段:
+  en: First check which Chinese time slot your department belongs to
+  vi: Trước tiên tra khoa mình thuộc khung giờ Quốc văn nào
+  id: Cek dulu jurusan Anda masuk jadwal Mandarin yang mana
+登入選課系統，到「課程加退選 > 選課」依授課對象選自己系的一年級:
+  en: Log in to course selection, go to "課程加退選 > 選課" and choose your department's first-year courses by target class
+  vi: Đăng nhập hệ thống, vào "課程加退選 > 選課", chọn lớp năm nhất của khoa mình theo đối tượng
+  id: Login ke sistem, buka "課程加退選 > 選課", pilih kelas tahun pertama jurusan Anda sesuai sasaran peserta
+把所屬時段的課全部排入志願，由本人送出並每日查看是否中選:
+  en: Put all courses in your time slot into your preferences, submit yourself and check daily
+  vi: Xếp tất cả lớp trong khung giờ của mình vào nguyện vọng, tự gửi và xem kết quả mỗi ngày
+  id: Masukkan semua kelas pada jadwal Anda ke pilihan, kirim sendiri, dan cek setiap hari
+國文（A）3 學分加國文（B）寫作 2 學分，畢業前修畢。:
+  en: Chinese (A) 3 credits plus Chinese (B) writing 2 credits, to be passed before graduation.
+  vi: Quốc văn (A) 3 tín chỉ và Viết Quốc văn (B) 2 tín chỉ, phải hoàn thành trước khi tốt nghiệp.
+  id: Mandarin (A) 3 SKS ditambah menulis Mandarin (B) 2 SKS, harus lulus sebelum wisuda.
+大一只能選指定時段；國文（B）一律不可跨時段。:
+  en: First-year students may only choose the assigned time slot; Chinese (B) can never be taken in another slot.
+  vi: Năm nhất chỉ được chọn khung giờ quy định; Quốc văn (B) tuyệt đối không học khác khung.
+  id: Tahun pertama hanya boleh memilih jadwal yang ditentukan; Mandarin (B) tidak boleh lintas jadwal.
+僑生依分級結果修課，部分需到中文系辦領密碼卡。:
+  en: Overseas Chinese students take courses by placement level; some need to get an authorization code from the Chinese department.
+  vi: Kiều sinh học theo kết quả phân cấp; một số phải đến Khoa Trung văn nhận thẻ mật mã.
+  id: Mahasiswa Tionghoa perantauan mengikuti kelas sesuai hasil penempatan; sebagian perlu mengambil kartu kode di Jurusan Sastra Tionghoa.
+大一英文:
+  en: Freshman English
+  vi: Tiếng Anh năm nhất
+  id: Bahasa Inggris tahun pertama
+語言中心:
+  en: Language Center
+  vi: Trung tâm Ngôn ngữ
+  id: Pusat Bahasa
+有學測英文成績者由語言中心依成績分班並預選，不需自行初選:
+  en: If you have a GSAT English score, the Language Center assigns and pre-enrolls you; no need to select
+  vi: 'Có điểm tiếng Anh kỳ thi 學測: Trung tâm Ngôn ngữ xếp lớp và chọn sẵn, không cần tự đăng ký'
+  id: Jika punya nilai Inggris GSAT (學測), Pusat Bahasa menempatkan dan mendaftarkan Anda otomatis
+沒有學測英文成績的非英文系學生，參加分級測驗:
+  en: Non-English majors without a GSAT English score take a placement test
+  vi: Sinh viên không chuyên Anh không có điểm 學測 thì thi phân loại trình độ
+  id: Mahasiswa non-jurusan Inggris tanpa nilai GSAT mengikuti tes penempatan
+登入選課系統查詢課表:
+  en: Log in to the course selection system to see your timetable
+  vi: Đăng nhập hệ thống đăng ký môn để xem thời khóa biểu
+  id: Login ke sistem pemilihan mata kuliah untuk melihat jadwal
+免修、抵免與畢業門檻請看語言中心公告:
+  en: For exemption, credit transfer and graduation requirements, see Language Center announcements
+  vi: 'Miễn học, chuyển tín chỉ và chuẩn tốt nghiệp: xem thông báo của Trung tâm Ngôn ngữ'
+  id: Untuk pembebasan, transfer kredit, dan syarat lulus, lihat pengumuman Pusat Bahasa
+上、下學期各 3 學分；下學期不需修課者於加退選期間到語言中心辦理退選。:
+  en: 3 credits each semester; if you do not need the second semester, drop it at the Language Center during add/drop.
+  vi: Mỗi học kỳ 3 tín chỉ; không cần học kỳ 2 thì đến Trung tâm Ngôn ngữ xin rút trong kỳ thêm/bớt môn.
+  id: 3 SKS tiap semester; jika tidak perlu semester kedua, batalkan di Pusat Bahasa saat masa tambah/batal.
+非英文系學生另需通過英外文畢業門檻。:
+  en: Non-English majors must also pass the English / foreign language graduation requirement.
+  vi: Sinh viên không chuyên Anh còn phải đạt chuẩn ngoại ngữ tốt nghiệp.
+  id: Mahasiswa non-Inggris juga harus memenuhi syarat bahasa asing untuk lulus.
+性別事件申訴與諮詢:
+  en: Gender incident complaints and consultation
+  vi: Khiếu nại và tư vấn sự việc về giới
+  id: Pengaduan dan konsultasi kasus gender
+性別平等教育委員會:
+  en: Gender Equality Education Committee
+  vi: Ủy ban Giáo dục Bình đẳng Giới
+  id: Komite Pendidikan Kesetaraan Gender
+有立即危險時先撥打 110，或聯絡校安中心 03-280-5666（24 小時）:
+  en: In immediate danger, call 110 first, or the Campus Security Center 03-280-5666 (24 hours)
+  vi: Nếu nguy hiểm khẩn cấp, gọi 110 trước, hoặc Trung tâm An ninh Trường 03-280-5666 (24 giờ)
+  id: Jika dalam bahaya, hubungi 110 dulu, atau Pusat Keamanan Kampus 03-280-5666 (24 jam)
+申訴電話：上班時間 03-422-9250，非上班時間 03-280-5666:
+  en: 'Complaint line: office hours 03-422-9250, after hours 03-280-5666'
+  vi: 'Điện thoại khiếu nại: giờ hành chính 03-422-9250, ngoài giờ 03-280-5666'
+  id: 'Telepon pengaduan: jam kerja 03-422-9250, di luar jam kerja 03-280-5666'
+想先了解程序可撥諮詢電話或寄信:
+  en: To learn about the process first, call the consultation line or send an email
+  vi: Muốn tìm hiểu thủ tục trước, gọi đường dây tư vấn hoặc gửi thư
+  id: Untuk memahami prosedurnya dulu, hubungi nomor konsultasi atau kirim email
+是否提出申訴由本人決定；本助理不提供法律意見。:
+  en: You decide whether to file a complaint; this assistant does not give legal advice.
+  vi: Có khiếu nại hay không do bạn quyết định; trợ lý này không tư vấn pháp lý.
+  id: Anda yang memutuskan apakah akan mengadu; asisten ini tidak memberi nasihat hukum.
+學校 Gmail（Google Workspace）:
+  en: School Gmail (Google Workspace)
+  vi: Gmail của trường (Google Workspace)
+  id: Gmail kampus (Google Workspace)
+開啟官方頁面，進入「Google Workspace 帳號管理系統」:
+  en: Open the official page and go to "Google Workspace 帳號管理系統" (Google Workspace account system)
+  vi: Mở trang chính thức, vào "Google Workspace 帳號管理系統" (Hệ thống quản lý tài khoản Google Workspace)
+  id: Buka halaman resmi, masuk ke "Google Workspace 帳號管理系統" (Sistem akun Google Workspace)
+依頁面的申請教學申請帳號:
+  en: Apply for the account following the guide on the page
+  vi: Đăng ký tài khoản theo hướng dẫn trên trang
+  id: Ajukan akun mengikuti panduan di halaman
+須遵守學校的 Google Workspace 服務暨收費管理辦法。:
+  en: You must follow the university's Google Workspace service and fee rules.
+  vi: Phải tuân thủ quy định dịch vụ và thu phí Google Workspace của trường.
+  id: Wajib mematuhi aturan layanan dan biaya Google Workspace universitas.
+加購空間或畢業後續用需付費，費用以官方頁面為準。:
+  en: Extra storage or use after graduation costs money; see the official page.
+  vi: Mua thêm dung lượng hoặc dùng tiếp sau tốt nghiệp phải trả phí; xem trang chính thức.
+  id: Tambahan penyimpanan atau pemakaian setelah lulus berbayar; lihat halaman resmi.
+畢業資格審查表:
+  en: Graduation audit form
+  vi: Bảng xét điều kiện tốt nghiệp
+  id: Formulir audit kelulusan
+從選單「教務專區 > 畢業審核 > 畢業資格審查表」進入:
+  en: From the menu, go to "教務專區 > 畢業審核 > 畢業資格審查表" (Academic affairs > Graduation audit > Audit form)
+  vi: Trong menu, vào "教務專區 > 畢業審核 > 畢業資格審查表" (Đào tạo > Xét tốt nghiệp > Bảng xét tốt nghiệp)
+  id: Dari menu, buka "教務專區 > 畢業審核 > 畢業資格審查表" (Akademik > Audit kelulusan > Formulir audit)
+畢業時數個人申請:
+  en: Personal application for graduation service hours
+  vi: Tự đăng ký giờ phục vụ tính tốt nghiệp
+  id: Pengajuan mandiri jam syarat kelulusan
+新生健康檢查:
+  en: New student health examination
+  vi: Khám sức khỏe tân sinh viên
+  id: Pemeriksaan kesehatan mahasiswa baru
+學務處衛生保健組:
+  en: Health Care Section, Office of Student Affairs
+  vi: Tổ Y tế, Phòng Công tác Sinh viên
+  id: Seksi Kesehatan, Kantor Kemahasiswaan
+開啟官方頁面查詢本學年的健檢日期與系所時段:
+  en: Open the official page to check this year's exam date and your department's time slot
+  vi: Mở trang chính thức để xem ngày khám của năm học và khung giờ của khoa
+  id: Buka halaman resmi untuk melihat tanggal pemeriksaan tahun ini dan jam jurusan Anda
+填妥學生健康資料卡並貼上照片:
+  en: Fill in the student health record card and attach a photo
+  vi: Điền thẻ thông tin sức khỏe sinh viên và dán ảnh
+  id: Isi kartu data kesehatan dan tempel foto
+檢查前空腹 6～8 小時，依時段到場受檢並繳回資料卡:
+  en: Fast for 6–8 hours, attend in your time slot and hand in the card
+  vi: Nhịn ăn 6–8 giờ trước khi khám, đến đúng khung giờ và nộp lại thẻ
+  id: Puasa 6–8 jam, datang sesuai jadwal, dan serahkan kartunya
+自費 780 元，現場只收現金；持低收入戶證明免費。:
+  en: Fee NT$780, cash only on site; free with a low-income household certificate.
+  vi: Phí 780 Đài tệ, tại chỗ chỉ nhận tiền mặt; hộ thu nhập thấp được miễn.
+  id: Biaya NT$780, hanya tunai di lokasi; gratis dengan surat keterangan keluarga berpenghasilan rendah.
+無法到校者可自行至醫療院所檢查，表格於開學日前交衛保組。:
+  en: If you cannot attend, get examined at a hospital and hand the form to the Health Care Section before term starts.
+  vi: Không đến được thì tự khám ở cơ sở y tế và nộp biểu mẫu cho Tổ Y tế trước ngày khai giảng.
+  id: Jika tidak bisa hadir, periksa sendiri di fasilitas kesehatan dan serahkan formulirnya sebelum semester dimulai.
+新生健檢是註冊應辦事項。:
+  en: The freshman health exam is a required enrollment task.
+  vi: Khám sức khỏe tân sinh viên là việc bắt buộc khi nhập học.
+  id: Pemeriksaan kesehatan mahasiswa baru adalah kewajiban registrasi.
+服務櫃台:
+  en: Service Counter
+  vi: Quầy dịch vụ
+  id: Loket layanan
+常用的是「教務專區」與「學務專區」兩欄:
+  en: The two sections used most are "教務專區" (Academic affairs) and "學務專區" (Student affairs)
+  vi: Hai mục hay dùng là "教務專區" (Đào tạo) và "學務專區" (Công tác sinh viên)
+  id: 'Dua bagian yang paling sering dipakai: "教務專區" (Akademik) dan "學務專區" (Kemahasiswaan)'
+請假:
+  en: Leave request
+  vi: Xin nghỉ học
+  id: Pengajuan izin tidak hadir
+圖書館電子資源:
+  en: Library electronic resources
+  vi: Tài nguyên điện tử của thư viện
+  id: Sumber daya elektronik perpustakaan
+中央大學圖書館:
+  en: National Central University Library
+  vi: Thư viện Đại học Quốc lập Trung ương
+  id: Perpustakaan National Central University
+依註冊通知簽署協議:
+  en: Sign the agreement as instructed in the enrollment notice
+  vi: Ký thỏa thuận theo thông báo nhập học
+  id: Tanda tangani perjanjian sesuai pemberitahuan registrasi
+借閱電子書與期刊:
+  en: Borrow e-books and journals
+  vi: Mượn sách điện tử và tạp chí
+  id: Pinjam buku elektronik dan jurnal
+代領郵件查詢:
+  en: Mail collection lookup
+  vi: Tra cứu thư, bưu phẩm cần nhận hộ
+  id: Cek kiriman surat yang dititipkan
+登入服務櫃台（iNCU），點「總務專區 > 文書 >「個人／單位」代領郵件查詢」:
+  en: Log in to the Service Counter (iNCU), click "總務專區 > 文書 >「個人／單位」代領郵件查詢" (General affairs > Documents > Mail lookup)
+  vi: Đăng nhập quầy dịch vụ (iNCU), bấm "總務專區 > 文書 >「個人／單位」代領郵件查詢" (Tổng vụ > Văn thư > Tra cứu thư nhận hộ)
+  id: Login ke loket layanan (iNCU), klik "總務專區 > 文書 >「個人／單位」代領郵件查詢" (Urusan umum > Persuratan > Cek kiriman)
+本人帶學生證到行政大樓 1 樓文書組領取；代領需帶收件人與代領人雙方學生證:
+  en: Collect it at the Documentation Section, 1F Administration Building, with your student ID; a proxy needs both students' IDs
+  vi: Mang thẻ sinh viên đến Tổ Văn thư, tầng 1 tòa hành chính để nhận; nhận hộ cần thẻ của cả người nhận và người nhận hộ
+  id: Ambil di Seksi Persuratan, lantai 1 Gedung Administrasi, dengan kartu mahasiswa; jika diwakilkan, bawa kartu penerima dan wakilnya
+領件時間：上班日 08:30～12:20、13:00～16:50；當日上午送達的郵件 13:30 後可領。:
+  en: 'Collection hours: working days 08:30–12:20 and 13:00–16:50; mail arriving in the morning is available after 13:30.'
+  vi: 'Giờ nhận: ngày làm việc 08:30–12:20 và 13:00–16:50; thư đến buổi sáng nhận được sau 13:30.'
+  id: 'Jam pengambilan: hari kerja 08.30–12.20 dan 13.00–16.50; kiriman pagi bisa diambil setelah 13.30.'
+掛號郵件公告後 15 日（含假日）未領會退件；訴訟文書與雙掛號為 2 個工作日。:
+  en: Registered mail not collected within 15 days (holidays included) is returned; court documents and return-receipt mail within 2 working days.
+  vi: Thư bảo đảm quá 15 ngày (kể cả ngày lễ) không nhận sẽ bị trả lại; văn bản tòa án và thư bảo đảm hồi báo là 2 ngày làm việc.
+  id: 'Surat tercatat yang tidak diambil dalam 15 hari (termasuk hari libur) dikembalikan; dokumen pengadilan dan surat dengan tanda terima: 2 hari kerja.'
+掛號郵件建檔後系統會寄通知到學校信箱。:
+  en: After registered mail is logged, a notice is sent to your school email.
+  vi: Khi thư bảo đảm được ghi nhận, hệ thống gửi thông báo vào email trường.
+  id: Setelah surat tercatat didata, pemberitahuan dikirim ke email kampus.
+貨運公司的包裹由貨運直接聯絡收件人。:
+  en: Courier companies contact recipients directly about parcels.
+  vi: Bưu kiện của hãng chuyển phát do hãng liên hệ trực tiếp người nhận.
+  id: Paket dari jasa kurir dihubungi langsung oleh kurirnya.
+總務處文書組:
+  en: Documentation Section, Office of General Affairs
+  vi: Tổ Văn thư, Phòng Tổng vụ
+  id: Seksi Persuratan, Kantor Urusan Umum
+微學程與自主學習微課程:
+  en: Micro-programs and self-directed micro-courses
+  vi: Chương trình vi mô và học phần tự chủ
+  id: Program mikro dan mata kuliah mikro mandiri
+先在微學程網站查看各學程與課程:
+  en: First check the programs and courses on the micro-program website
+  vi: Trước tiên xem các chương trình và môn trên trang chương trình vi mô
+  id: Lihat dulu program dan mata kuliah di situs program mikro
+微學程：登入服務櫃台，點「教務專區 > 畢業審核 > 修讀跨域申請」由本人送出:
+  en: 'Micro-program: log in to the Service Counter, click "教務專區 > 畢業審核 > 修讀跨域申請" and submit yourself'
+  vi: 'Chương trình vi mô: đăng nhập quầy dịch vụ, bấm "教務專區 > 畢業審核 > 修讀跨域申請" và tự gửi'
+  id: 'Program mikro: login ke loket layanan, klik "教務專區 > 畢業審核 > 修讀跨域申請" dan kirim sendiri'
+經課務組審核後完成，再依一般方式選課:
+  en: After the Curriculum Section approves, select courses as usual
+  vi: Sau khi Tổ Giáo vụ duyệt, đăng ký môn như bình thường
+  id: Setelah disetujui Seksi Kurikulum, pilih mata kuliah seperti biasa
+微學程於每學期開學一個月內申請，修畢 8～12 學分可獲證書。:
+  en: Apply within one month after each semester starts; a certificate is awarded after 8–12 credits.
+  vi: Đăng ký trong vòng một tháng sau khai giảng mỗi học kỳ; học đủ 8–12 tín chỉ được cấp chứng nhận.
+  id: Ajukan dalam satu bulan sejak awal semester; sertifikat diberikan setelah 8–12 SKS.
+微課程須在修業年限最後一年第一學期期中考前提出，依課務組當期公告辦理。:
+  en: Micro-courses must be proposed before the midterm of the first semester of your final year, following the current notice.
+  vi: Học phần vi mô phải nộp trước thi giữa kỳ học kỳ 1 năm cuối, theo thông báo hiện hành của Tổ Giáo vụ.
+  id: Mata kuliah mikro harus diajukan sebelum UTS semester pertama tahun terakhir, sesuai pengumuman yang berlaku.
+兵役資料登錄:
+  en: Military service record registration
+  vi: Khai báo tình trạng nghĩa vụ quân sự
+  id: Pendataan status wajib militer
+登入服務櫃台，點「教務專區 > 學籍/註冊 > 學籍登錄」:
+  en: Log in to the Service Counter, click "教務專區 > 學籍/註冊 > 學籍登錄"
+  vi: Đăng nhập quầy dịch vụ, bấm "教務專區 > 學籍/註冊 > 學籍登錄"
+  id: Login ke loket layanan, klik "教務專區 > 學籍/註冊 > 學籍登錄"
+學籍主頁填完後繼續到最後一頁，由本人登錄兵役資料:
+  en: After the main student record page, continue to the last page and enter your military service data yourself
+  vi: Điền xong trang học bạ chính, đi tiếp đến trang cuối và tự khai thông tin quân sự
+  id: Setelah halaman data utama, lanjutkan ke halaman terakhir dan isi sendiri data wajib militer
+依兵役狀態上傳證明文件（已役上傳退伍令；免役、免辦依規定上傳）:
+  en: Upload proof according to your status (discharge certificate if served; documents as required if exempt)
+  vi: 'Tải giấy tờ chứng minh theo tình trạng (đã phục vụ: giấy xuất ngũ; được miễn: theo quy định)'
+  id: 'Unggah bukti sesuai status (sudah bertugas: surat selesai dinas; dibebaskan: sesuai ketentuan)'
+未登錄會影響緩徵或儘召權益。:
+  en: Not registering affects your deferment or recall-exemption rights.
+  vi: Không khai báo sẽ ảnh hưởng quyền hoãn nghĩa vụ hoặc miễn triệu tập.
+  id: Jika tidak didata, hak penundaan atau pembebasan panggilan bisa terpengaruh.
+僑生、境外生或年滿 50 歲以上者無須登錄。:
+  en: Overseas Chinese, international students and those aged 50 or above do not need to register.
+  vi: Kiều sinh, sinh viên nước ngoài hoặc người từ 50 tuổi trở lên không cần khai báo.
+  id: Mahasiswa Tionghoa perantauan, mahasiswa asing, atau berusia 50 tahun ke atas tidak perlu mendaftar.
+學務處生活輔導組:
+  en: Student Life Guidance Section, Office of Student Affairs
+  vi: Tổ Hướng dẫn Đời sống, Phòng Công tác Sinh viên
+  id: Seksi Bimbingan Kehidupan Mahasiswa, Kantor Kemahasiswaan
+NCU Mail 收信:
+  en: NCU Mail
+  vi: Hộp thư NCU Mail
+  id: Surel NCU Mail
+開啟官方頁面，點「NCU Webmail」:
+  en: Open the official page and click "NCU Webmail"
+  vi: Mở trang chính thức, bấm "NCU Webmail"
+  id: Buka halaman resmi, klik "NCU Webmail"
+以電算中心帳號登入收信:
+  en: Log in with your Computer Center account to read mail
+  vi: Đăng nhập bằng tài khoản Trung tâm Máy tính để đọc thư
+  id: Login dengan akun Pusat Komputer untuk membaca email
+服務對象為教職員、學生及畢業五年內的校友。:
+  en: For staff, students and alumni within five years of graduation.
+  vi: Dành cho cán bộ, sinh viên và cựu sinh viên tốt nghiệp trong vòng năm năm.
+  id: Untuk staf, mahasiswa, dan alumni dalam lima tahun setelah lulus.
+NCU Portal 入口網站:
+  en: NCU Portal
+  vi: Cổng thông tin NCU Portal
+  id: Portal NCU
+NCU Portal:
+  en: NCU Portal
+  vi: NCU Portal
+  id: NCU Portal
+登入後從入口網站前往各校內系統:
+  en: After logging in, go to the campus systems from the portal
+  vi: Đăng nhập rồi vào các hệ thống của trường từ cổng thông tin
+  id: Setelah login, buka sistem-sistem kampus dari portal
+幾乎全校網頁的連結都能從這裡進入。:
+  en: Links to almost all university systems can be reached from here.
+  vi: Hầu hết liên kết các hệ thống của trường đều vào được từ đây.
+  id: Hampir semua tautan sistem universitas bisa diakses dari sini.
+Office365 帳號申請:
+  en: Office365 account application
+  vi: Đăng ký tài khoản Office365
+  id: Pengajuan akun Office365
+開啟官方頁面，前往「中央大學 Office365 帳戶服務系統」申請（頁面右側可下載申請教學）:
+  en: Open the official page and apply in the "中央大學 Office365 帳戶服務系統" (NCU Office365 account system); the guide can be downloaded on the right
+  vi: Mở trang chính thức, đăng ký tại "中央大學 Office365 帳戶服務系統" (Hệ thống tài khoản Office365 NCU); hướng dẫn tải ở bên phải trang
+  id: Buka halaman resmi, ajukan di "中央大學 Office365 帳戶服務系統" (Sistem akun Office365 NCU); panduan bisa diunduh di sisi kanan
+等待帳號同步到微軟伺服器，最遲 4 小時生效:
+  en: Wait for the account to sync to Microsoft, up to 4 hours
+  vi: Chờ tài khoản đồng bộ lên máy chủ Microsoft, chậm nhất 4 giờ
+  id: Tunggu akun tersinkron ke server Microsoft, paling lama 4 jam
+到微軟 Office365 登入頁面登入使用:
+  en: Log in on the Microsoft Office365 sign-in page
+  vi: Đăng nhập tại trang đăng nhập Microsoft Office365
+  id: Login di halaman masuk Microsoft Office365
+使用 Microsoft Office365 教育版（Office365 for Education）。:
+  en: Uses Microsoft Office365 Education.
+  vi: Sử dụng Microsoft Office365 bản giáo dục (Office365 for Education).
+  id: Menggunakan Microsoft Office365 edisi pendidikan (Office365 for Education).
+超過 4 小時登入後仍看不到功能圖塊，請聯絡電子計算機中心。:
+  en: If app tiles are still missing after 4 hours, contact the Computer Center.
+  vi: Sau 4 giờ đăng nhập vẫn không thấy ô ứng dụng, hãy liên hệ Trung tâm Máy tính.
+  id: Jika setelah 4 jam ikon aplikasi belum muncul, hubungi Pusat Komputer.
+申請與使用須遵守申請頁面規範及 Microsoft for Education 使用規範。:
+  en: Follow the rules on the application page and Microsoft for Education terms.
+  vi: Phải tuân thủ quy định trên trang đăng ký và điều khoản Microsoft for Education.
+  id: Patuhi aturan di halaman pengajuan dan ketentuan Microsoft for Education.
+密碼修改／重設:
+  en: Change / reset password
+  vi: Đổi / đặt lại mật khẩu
+  id: Ubah / atur ulang kata sandi
+忘記密碼時需有效證件（學生證、身分證、駕照、健保卡等）:
+  en: If you forgot your password, you need valid ID (student ID, national ID, driver's license, health card, etc.)
+  vi: Quên mật khẩu cần giấy tờ hợp lệ (thẻ sinh viên, CMND, bằng lái, thẻ bảo hiểm y tế...)
+  id: Jika lupa kata sandi, perlu identitas yang sah (kartu mahasiswa, KTP, SIM, kartu asuransi, dll.)
+知道目前密碼：開啟官方頁面，點連結登入 Portal 變更密碼（學生的 Portal 與 NCU Mail 為同一帳號）:
+  en: 'If you know your password: open the official page and follow the link to Portal to change it (students use the same account for Portal and NCU Mail)'
+  vi: 'Còn nhớ mật khẩu: mở trang chính thức, bấm liên kết đăng nhập Portal để đổi (Portal và NCU Mail của sinh viên dùng chung tài khoản)'
+  id: 'Jika masih ingat: buka halaman resmi, klik tautan login Portal untuk mengubahnya (Portal dan NCU Mail mahasiswa memakai akun yang sama)'
+忘記密碼（現場）：攜帶有效證件到計中值班服務櫃台重設:
+  en: 'Forgot it (in person): take valid ID to the Computer Center service desk'
+  vi: 'Quên mật khẩu (trực tiếp): mang giấy tờ đến quầy trực Trung tâm Máy tính để đặt lại'
+  id: 'Lupa (datang langsung): bawa identitas ke meja layanan Pusat Komputer'
+忘記密碼（線上）：將證件掃描或拍照寄到 ncucc@cc.ncu.edu.tw，並提供一個校外信箱:
+  en: 'Forgot it (online): email a scan or photo of your ID to ncucc@cc.ncu.edu.tw with an off-campus email address'
+  vi: 'Quên mật khẩu (trực tuyến): gửi bản quét hoặc ảnh giấy tờ đến ncucc@cc.ncu.edu.tw kèm một email ngoài trường'
+  id: 'Lupa (daring): kirim pindaian atau foto identitas ke ncucc@cc.ncu.edu.tw beserta email di luar kampus'
+線上申請通過身分驗證後，用收到的亂數密碼登入，再自行改成個人密碼:
+  en: After verification, log in with the random password you receive, then set your own
+  vi: Sau khi xác minh, đăng nhập bằng mật khẩu ngẫu nhiên được cấp rồi tự đổi
+  id: Setelah terverifikasi, login dengan kata sandi acak yang diterima, lalu ganti sendiri
+適用 @cc.ncu.edu.tw 與 @ncu.edu.tw 的 NCU Mail 帳號。:
+  en: Applies to NCU Mail accounts ending @cc.ncu.edu.tw and @ncu.edu.tw.
+  vi: Áp dụng cho tài khoản NCU Mail @cc.ncu.edu.tw và @ncu.edu.tw.
+  id: Berlaku untuk akun NCU Mail @cc.ncu.edu.tw dan @ncu.edu.tw.
+線上身分驗證最遲三個工作日完成。:
+  en: Online identity verification takes at most three working days.
+  vi: Xác minh danh tính trực tuyến chậm nhất ba ngày làm việc.
+  id: Verifikasi identitas daring paling lama tiga hari kerja.
+密碼只在官方頁面輸入；本助理不會要求或蒐集您的密碼。:
+  en: Enter passwords only on official pages; this assistant never asks for or collects your password.
+  vi: Chỉ nhập mật khẩu trên trang chính thức; trợ lý này không bao giờ hỏi hay thu thập mật khẩu.
+  id: Masukkan kata sandi hanya di halaman resmi; asisten ini tidak pernah meminta atau mengumpulkannya.
+體育課程:
+  en: Physical education courses
+  vi: Môn giáo dục thể chất
+  id: Mata kuliah olahraga
+體育室:
+  en: Office of Physical Education
+  vi: Phòng Giáo dục Thể chất
+  id: Kantor Pendidikan Jasmani
+開啟體育室課程頁面查看規定與開課項目:
+  en: Open the PE course page to see the rules and classes offered
+  vi: Mở trang môn thể dục để xem quy định và các lớp
+  id: Buka halaman mata kuliah olahraga untuk melihat aturan dan kelas
+大一原班上課；大二以上在選課系統自選興趣項目:
+  en: Year 1 attends with the original class; year 2 and above choose a sport in the course selection system
+  vi: Năm nhất học theo lớp gốc; từ năm hai tự chọn môn yêu thích trong hệ thống đăng ký
+  id: Tahun pertama ikut kelas asal; tahun kedua ke atas memilih cabang di sistem pemilihan
+需要適應體育者，持三個月內公立醫院診斷證明到體育室加選:
+  en: For adapted PE, bring a public hospital diagnosis from the last three months to the PE Office
+  vi: 'Cần thể dục thích ứng: mang giấy chẩn đoán của bệnh viện công trong ba tháng gần nhất đến Phòng GDTC'
+  id: Untuk olahraga adaptif, bawa surat diagnosis rumah sakit pemerintah (3 bulan terakhir) ke Kantor Penjas
+必修五學期、不計學分；興趣選項不得修相同名稱課程（代表隊、適應體育除外）。:
+  en: Required for five semesters, no credit; elective sports cannot repeat the same course name (except varsity teams and adapted PE).
+  vi: Bắt buộc năm học kỳ, không tính tín chỉ; môn tự chọn không học lại cùng tên (trừ đội tuyển, thể dục thích ứng).
+  id: Wajib lima semester, tanpa SKS; cabang pilihan tidak boleh mengambil nama mata kuliah yang sama (kecuali tim kampus dan olahraga adaptif).
+每學期限修一門；重修者至多兩門。:
+  en: One course per semester; at most two if retaking.
+  vi: Mỗi học kỳ chỉ đăng ký một môn; học lại tối đa hai môn.
+  id: Satu mata kuliah per semester; maksimal dua jika mengulang.
+基本資料異動申請:
+  en: Change of basic personal data
+  vi: Đơn thay đổi thông tin cơ bản
+  id: Pengajuan perubahan data diri
+從選單「教務專區 > 學籍/註冊 > 基本資料異動申請」進入:
+  en: From the menu, go to "教務專區 > 學籍/註冊 > 基本資料異動申請" (Academic affairs > Enrollment > Change of data)
+  vi: Trong menu, vào "教務專區 > 學籍/註冊 > 基本資料異動申請" (Đào tạo > Học bạ/Đăng ký > Thay đổi thông tin)
+  id: Dari menu, buka "教務專區 > 學籍/註冊 > 基本資料異動申請" (Akademik > Status/Registrasi > Ubah data)
+Python 教學網:
+  en: Python teaching website
+  vi: Trang dạy Python
+  id: Situs pengajaran Python
+查看教材；微積分的 python 作業通常在此完成:
+  en: View materials; calculus Python assignments are usually done here
+  vi: Xem tài liệu; bài tập Python môn Giải tích thường làm ở đây
+  id: Lihat materi; tugas Python Kalkulus biasanya dikerjakan di sini
+獎學金查詢與申請:
+  en: Scholarship search and application
+  vi: Tra cứu và đăng ký học bổng
+  id: Pencarian dan pengajuan beasiswa
+獎學金系統:
+  en: Scholarship system
+  vi: Hệ thống học bổng
+  id: Sistem beasiswa
+開啟獎學金系統查詢可申請的項目:
+  en: Open the scholarship system to see what you can apply for
+  vi: Mở hệ thống học bổng để xem các loại được đăng ký
+  id: Buka sistem beasiswa untuk melihat yang bisa diajukan
+確認資格、期限與應備文件:
+  en: Check eligibility, deadline and required documents
+  vi: Kiểm tra điều kiện, thời hạn và giấy tờ
+  id: Periksa syarat, tenggat, dan dokumen
+由本人依各項目說明提出申請:
+  en: Apply yourself following each scholarship's instructions
+  vi: Tự nộp hồ sơ theo hướng dẫn của từng loại
+  id: Ajukan sendiri sesuai petunjuk tiap beasiswa
+不利處境學生另有助學措施與學雜費減免。:
+  en: Disadvantaged students also have separate aid and tuition reductions.
+  vi: Sinh viên khó khăn còn có trợ cấp và giảm học phí riêng.
+  id: Mahasiswa kurang mampu juga punya bantuan dan keringanan biaya tersendiri.
+新生知訊網的「學習資訊」有獎學金彙整 PDF。:
+  en: The "學習資訊" (Study info) section of the freshman site has a PDF summary of scholarships.
+  vi: Mục "學習資訊" (Thông tin học tập) trên trang tân sinh viên có PDF tổng hợp học bổng.
+  id: Bagian "學習資訊" (Info belajar) di situs mahasiswa baru memiliki PDF rangkuman beasiswa.
+成績查詢:
+  en: Grade lookup
+  vi: Tra cứu điểm
+  id: Cek nilai
+從選單「教務專區 > 成績 > 學生成績查詢」進入:
+  en: From the menu, go to "教務專區 > 成績 > 學生成績查詢" (Academic affairs > Grades > Student grades)
+  vi: Trong menu, vào "教務專區 > 成績 > 學生成績查詢" (Đào tạo > Điểm > Tra cứu điểm)
+  id: Dari menu, buka "教務專區 > 成績 > 學生成績查詢" (Akademik > Nilai > Cek nilai mahasiswa)
+服務學習發展中心:
+  en: Service-Learning Development Center
+  vi: Trung tâm Phát triển Học phục vụ
+  id: Pusat Pengembangan Service Learning
+查詢活動並報名，或下載活動相關申請表單:
+  en: Look up and register for activities, or download activity forms
+  vi: Tra cứu và đăng ký hoạt động, hoặc tải biểu mẫu
+  id: Cari dan daftar kegiatan, atau unduh formulirnya
+參加活動取得的時數計入畢業門檻。:
+  en: Hours earned from activities count toward graduation requirements.
+  vi: Số giờ tham gia hoạt động được tính vào điều kiện tốt nghiệp.
+  id: Jam dari kegiatan dihitung untuk syarat kelulusan.
+學生申訴:
+  en: Student appeals
+  vi: Khiếu nại của sinh viên
+  id: Banding mahasiswa
+學生申訴評議委員會:
+  en: Student Appeals Committee
+  vi: Hội đồng Giải quyết Khiếu nại Sinh viên
+  id: Komite Banding Mahasiswa
+到學務處網頁下載學生申訴書:
+  en: Download the student appeal form from the Office of Student Affairs website
+  vi: Tải đơn khiếu nại trên trang Phòng Công tác Sinh viên
+  id: Unduh formulir banding dari situs Kantor Kemahasiswaan
+填寫事實、理由、證據與訴求，由本人親筆簽名:
+  en: State the facts, reasons, evidence and request, and sign it yourself
+  vi: Điền sự việc, lý do, chứng cứ, yêu cầu và tự ký
+  id: Isi fakta, alasan, bukti, dan tuntutan, lalu tanda tangani sendiri
+送到學務處（中正圖書館）2 樓處本部的申訴收件窗口:
+  en: Submit it to the appeals window of the Office of Student Affairs (中正圖書館), 2F
+  vi: Nộp tại cửa tiếp nhận khiếu nại, Phòng Công tác Sinh viên (中正圖書館), tầng 2
+  id: Serahkan ke loket banding Kantor Kemahasiswaan (中正圖書館), lantai 2
+須在收到處分次日起 20 日內提出，同一案件以一次為限。:
+  en: Must be filed within 20 days from the day after you receive the decision, once per case.
+  vi: Phải nộp trong 20 ngày kể từ ngày sau khi nhận quyết định, mỗi vụ chỉ một lần.
+  id: Harus diajukan dalam 20 hari sejak sehari setelah menerima keputusan, sekali per kasus.
+一般建議或陳情請改用學生意見反映中心。:
+  en: For general suggestions or petitions, use the Student Feedback Center.
+  vi: Góp ý hoặc kiến nghị thông thường hãy dùng Trung tâm Tiếp nhận Ý kiến.
+  id: Untuk saran atau aduan umum, gunakan Pusat Aspirasi Mahasiswa.
+本助理不提供法律意見。:
+  en: This assistant does not give legal advice.
+  vi: Trợ lý này không tư vấn pháp lý.
+  id: Asisten ini tidak memberi nasihat hukum.
+學號查詢:
+  en: Student ID number lookup
+  vi: Tra cứu mã sinh viên
+  id: Cek nomor induk mahasiswa
+從選單「公開服務 > 新生學號查詢」進入:
+  en: From the menu, go to "公開服務 > 新生學號查詢" (Public services > New student ID lookup)
+  vi: Trong menu, vào "公開服務 > 新生學號查詢" (Dịch vụ công khai > Tra mã sinh viên mới)
+  id: Dari menu, buka "公開服務 > 新生學號查詢" (Layanan publik > Cek NIM mahasiswa baru)
+學生團體保險:
+  en: Student group insurance
+  vi: Bảo hiểm tập thể sinh viên
+  id: Asuransi kelompok mahasiswa
+開啟官方頁面查看保險內容與理賠辦理方式:
+  en: Open the official page to see coverage and how to claim
+  vi: Mở trang chính thức xem quyền lợi và cách yêu cầu bồi thường
+  id: Buka halaman resmi untuk melihat pertanggungan dan cara klaim
+要放棄投保者，下載切結書填寫後於期限內交衛生保健組:
+  en: To opt out, download and fill in the waiver and hand it to the Health Care Section by the deadline
+  vi: 'Không tham gia: tải giấy cam kết, điền và nộp cho Tổ Y tế đúng hạn'
+  id: Untuk tidak ikut, unduh dan isi surat pernyataan lalu serahkan ke Seksi Kesehatan sebelum tenggat
+休學生要加保，先到衛保組申請證明單，再到出納組繳費:
+  en: Students on leave who want coverage get a certificate from the Health Care Section, then pay at the Cashier Section
+  vi: 'Sinh viên bảo lưu muốn tham gia: xin giấy xác nhận ở Tổ Y tế rồi nộp tiền ở Tổ Thu ngân'
+  id: 'Mahasiswa cuti yang ingin ikut: minta surat di Seksi Kesehatan, lalu bayar di Seksi Kasir'
+是否投保由本人決定；理賠條件以保單與衛保組說明為準。:
+  en: Whether to be insured is your decision; claim terms follow the policy and the Health Care Section.
+  vi: Có tham gia hay không do bạn quyết định; điều kiện bồi thường theo hợp đồng và Tổ Y tế.
+  id: Ikut asuransi atau tidak adalah keputusan Anda; syarat klaim mengikuti polis dan penjelasan Seksi Kesehatan.
+K書中心預約:
+  en: Study room (K-center) booking
+  vi: Đặt chỗ phòng tự học (K書中心)
+  id: Reservasi ruang belajar (K書中心)
+進入 K 書中心預約系統完成預約:
+  en: Book in the study room reservation system
+  vi: Vào hệ thống đặt chỗ K書中心 để đặt
+  id: Lakukan reservasi di sistem K書中心
+K 書中心是校內自習空間，需預約才能進入。:
+  en: The study room is an on-campus self-study space and requires a booking.
+  vi: K書中心 là không gian tự học trong trường, phải đặt chỗ mới được vào.
+  id: K書中心 adalah ruang belajar mandiri di kampus; harus reservasi untuk masuk.
+計中終端機室:
+  en: Computer Center terminal room
+  vi: Phòng máy terminal của Trung tâm Máy tính
+  id: Ruang terminal Pusat Komputer
+前往志希館 1 樓終端機室:
+  en: Go to the terminal room on 1F of 志希館
+  vi: Đến phòng terminal tầng 1 tòa 志希館
+  id: Datang ke ruang terminal di lantai 1 gedung 志希館
+以電算中心 Email 或 Portal 帳號登入電腦:
+  en: Log in to a computer with your Computer Center email or Portal account
+  vi: Đăng nhập máy bằng email Trung tâm Máy tính hoặc tài khoản Portal
+  id: Login ke komputer dengan email Pusat Komputer atau akun Portal
+學期中週一至週五 08:00–22:00；寒暑假 08:00–17:00。:
+  en: 'Semester: Mon–Fri 08:00–22:00; winter and summer breaks: 08:00–17:00.'
+  vi: 'Trong học kỳ: thứ Hai–thứ Sáu 08:00–22:00; nghỉ đông và hè: 08:00–17:00.'
+  id: 'Masa kuliah: Senin–Jumat 08.00–22.00; libur semester: 08.00–17.00.'
+週末、國定假日不開放。:
+  en: Closed on weekends and national holidays.
+  vi: Đóng cửa cuối tuần và ngày lễ.
+  id: Tutup pada akhir pekan dan hari libur nasional.
+禁止攜帶飲料與食物入內食用。:
+  en: No food or drinks inside.
+  vi: Không được mang đồ uống, thức ăn vào.
+  id: Dilarang membawa makanan dan minuman ke dalam.
+學費繳費單:
+  en: Tuition payment slip
+  vi: Phiếu thu học phí
+  id: Slip pembayaran uang kuliah
+登入 Portal，點「服務櫃台 > 總務專區 > 出納 > 學費繳費單」查詢及下載繳費單:
+  en: Log in to Portal, click "服務櫃台 > 總務專區 > 出納 > 學費繳費單" (Service Counter > General affairs > Cashier > Tuition slip) to view and download it
+  vi: Đăng nhập Portal, bấm "服務櫃台 > 總務專區 > 出納 > 學費繳費單" (Quầy dịch vụ > Tổng vụ > Thu ngân > Phiếu học phí) để tra và tải phiếu
+  id: Login Portal, klik "服務櫃台 > 總務專區 > 出納 > 學費繳費單" (Loket > Urusan umum > Kasir > Slip uang kuliah) untuk melihat dan mengunduh
+也可到第一銀行第e學雜費入口網下載：https://eschool.firstbank.com.tw:
+  en: 'You can also download it from First Bank''s tuition site: https://eschool.firstbank.com.tw'
+  vi: 'Cũng có thể tải tại cổng học phí của First Bank: https://eschool.firstbank.com.tw'
+  id: 'Bisa juga diunduh di situs uang sekolah First Bank: https://eschool.firstbank.com.tw'
+由本人完成繳費；繳費證明在同一頁的「學雜費繳款證明」下載:
+  en: Pay it yourself; the receipt is under "學雜費繳款證明" (Proof of payment) on the same page
+  vi: Bạn tự nộp tiền; chứng từ tải ở "學雜費繳款證明" (Xác nhận đã nộp) cùng trang
+  id: Bayar sendiri; bukti bayar ada di "學雜費繳款證明" (Bukti pembayaran) pada halaman yang sama
+繳費由本人操作，本助理不代為執行。:
+  en: Payment is done by you; this assistant does not pay for you.
+  vi: Việc nộp phí do bạn tự thực hiện; trợ lý này không làm thay.
+  id: Pembayaran dilakukan sendiri; asisten ini tidak membayarkan.
+繳費期限請看出納組公告。:
+  en: See the Cashier Section's announcement for the payment deadline.
+  vi: Thời hạn nộp phí xem thông báo của Tổ Thu ngân.
+  id: Batas pembayaran lihat pengumuman Seksi Kasir.
+總務處出納組:
+  en: Cashier Section, Office of General Affairs
+  vi: Tổ Thu ngân, Phòng Tổng vụ
+  id: Seksi Kasir, Kantor Urusan Umum
+學雜費減免申請:
+  en: Tuition reduction application
+  vi: Đơn xin giảm học phí
+  id: Pengajuan keringanan uang kuliah
+從選單「學務專區 > 就學補助 > 學雜費減免申請」進入:
+  en: From the menu, go to "學務專區 > 就學補助 > 學雜費減免申請" (Student affairs > Financial aid > Tuition reduction)
+  vi: Trong menu, vào "學務專區 > 就學補助 > 學雜費減免申請" (Công tác sinh viên > Trợ cấp > Giảm học phí)
+  id: Dari menu, buka "學務專區 > 就學補助 > 學雜費減免申請" (Kemahasiswaan > Bantuan studi > Keringanan biaya)
+社團場地預約:
+  en: Club venue booking
+  vi: Đặt địa điểm cho câu lạc bộ
+  id: Pemesanan tempat untuk klub
+由社團成員登入課外活動組網站:
+  en: A club member logs in to the Extracurricular Activities website
+  vi: Thành viên câu lạc bộ đăng nhập trang Tổ Hoạt động Ngoại khóa
+  id: Anggota klub login ke situs Seksi Ekstrakurikuler
+點「場地 > 場地預約」，閱讀注意事項後同意:
+  en: Click "場地 > 場地預約" (Venue > Booking), read the notes and agree
+  vi: Bấm "場地 > 場地預約" (Địa điểm > Đặt chỗ), đọc lưu ý rồi đồng ý
+  id: Klik "場地 > 場地預約" (Tempat > Pemesanan), baca ketentuan lalu setujui
+選擇場地與日期，填寫時段、活動名稱與驗證碼後送出預約:
+  en: Choose the venue and date, enter time, activity name and verification code, then send the booking
+  vi: Chọn địa điểm và ngày, điền giờ, tên hoạt động, mã xác nhận rồi gửi
+  id: Pilih tempat dan tanggal, isi jam, nama kegiatan, dan kode verifikasi, lalu kirim
+再到「企劃書 > 申請企劃書」連結已預約的場地:
+  en: Then link the booked venue under "企劃書 > 申請企劃書" (Proposals > Apply)
+  vi: Sau đó vào "企劃書 > 申請企劃書" (Kế hoạch > Nộp kế hoạch) liên kết địa điểm đã đặt
+  id: Lalu hubungkan tempat tersebut di "企劃書 > 申請企劃書" (Proposal > Ajukan)
+一般社團只能預約 7 日後的場地，最早可預約到 30 天後（以系統顯示為準）。:
+  en: Ordinary clubs can only book venues from 7 days ahead up to 30 days ahead (as shown by the system).
+  vi: Câu lạc bộ thường chỉ đặt được địa điểm từ sau 7 ngày đến tối đa 30 ngày (theo hệ thống).
+  id: Klub biasa hanya bisa memesan mulai 7 hari ke depan hingga paling jauh 30 hari (sesuai sistem).
+舞蹈教室週間晚上不可借；校園 KTV 僅週間晚上可借。:
+  en: The dance studio is unavailable on weekday evenings; the campus KTV is only available on weekday evenings.
+  vi: Phòng tập nhảy không cho mượn tối ngày thường; KTV trường chỉ cho mượn tối ngày thường.
+  id: Studio tari tidak bisa dipinjam pada malam hari kerja; KTV kampus hanya pada malam hari kerja.
+使用日 14 天前要完成企劃書與表單簽核。:
+  en: Proposals and forms must be approved 14 days before the date of use.
+  vi: Phải hoàn tất kế hoạch và ký duyệt 14 ngày trước ngày sử dụng.
+  id: Proposal dan formulir harus disetujui 14 hari sebelum tanggal pemakaian.
+尚未完成交接的社團無法借場地。:
+  en: Clubs that have not completed the handover cannot book venues.
+  vi: Câu lạc bộ chưa hoàn tất bàn giao không được mượn địa điểm.
+  id: Klub yang belum menyelesaikan serah terima tidak bisa meminjam tempat.
+學校 VPN:
+  en: School VPN
+  vi: VPN của trường
+  id: VPN kampus
+開啟官方頁面，下載 GlobalProtect 使用手冊:
+  en: Open the official page and download the GlobalProtect manual
+  vi: Mở trang chính thức, tải hướng dẫn GlobalProtect
+  id: Buka halaman resmi, unduh panduan GlobalProtect
+依手冊安裝與連線:
+  en: Install and connect following the manual
+  vi: Cài đặt và kết nối theo hướng dẫn
+  id: Pasang dan sambungkan sesuai panduan
+目前使用 GlobalProtect；舊的 SSLVPN 已於 2026-09-01 停止服務。:
+  en: GlobalProtect is currently used; the old SSLVPN stopped on 2026-09-01.
+  vi: Hiện dùng GlobalProtect; SSLVPN cũ đã ngừng từ 2026-09-01.
+  id: Saat ini memakai GlobalProtect; SSLVPN lama dihentikan pada 2026-09-01.

@@ -2,6 +2,7 @@
 import tkinter as tk
 from tkinter import ttk
 
+from app import i18n
 from app.models import OTHER_DEPARTMENT, Grade, UserProfile
 from app.ui import theme
 
@@ -10,11 +11,13 @@ class SetupDialog(tk.Toplevel):
     """modal 對話框；關閉後以 .result 取得 UserProfile，略過則為 None。"""
 
     def __init__(self, parent: tk.Misc, departments: list[str], current: UserProfile | None = None,
-                 theme_name: str = "light"):
+                 theme_name: str = "light", language: str = i18n.DEFAULT_LANG):
         super().__init__(parent)
-        self.title("使用者背景設定")
         self.resizable(False, False)
         self.result: UserProfile | None = None
+        self.language = language  # 即使按略過，主視窗也會讀這個值
+        self.departments = departments
+        self.grades = list(Grade)
         self.configure(bg=ttk.Style(parent).lookup("TFrame", "background"))
 
         def px(n: int) -> int:
@@ -24,23 +27,32 @@ class SetupDialog(tk.Toplevel):
         frm = ttk.Frame(self, padding=px(20))
         frm.grid()
 
-        ttk.Label(frm, text="請選擇系所與年級，之後的導引會依此調整。").grid(
-            row=0, column=0, columnspan=2, pady=(0, px(12)), sticky="w"
-        )
-        ttk.Label(frm, text="系所").grid(row=1, column=0, sticky="w", pady=px(4))
-        self.dept = ttk.Combobox(frm, values=departments, state="readonly", width=28, height=16)
-        self.dept.set(current.department if current.department in departments else OTHER_DEPARTMENT)
-        self.dept.grid(row=1, column=1, sticky="ew", pady=px(4), padx=(px(12), 0))
+        self.intro = ttk.Label(frm, wraplength=px(440))
+        self.intro.grid(row=0, column=0, columnspan=2, pady=(0, px(12)), sticky="w")
 
-        ttk.Label(frm, text="年級").grid(row=2, column=0, sticky="w", pady=px(4))
-        self.grade = ttk.Combobox(frm, values=[g.value for g in Grade], state="readonly", width=28)
-        self.grade.set(current.grade.value)
-        self.grade.grid(row=2, column=1, sticky="ew", pady=px(4), padx=(px(12), 0))
+        def row(index: int, **options) -> tuple[ttk.Label, ttk.Combobox]:
+            label = ttk.Label(frm)
+            label.grid(row=index, column=0, sticky="w", pady=px(4))
+            box = ttk.Combobox(frm, state="readonly", width=42, **options)
+            box.grid(row=index, column=1, sticky="ew", pady=px(4), padx=(px(12), 0))
+            return label, box
+
+        # 語言放最上面，看不懂中文的人也能先切換
+        self.lang_label, self.lang_box = row(1, values=list(i18n.LANGUAGES.values()))
+        self.dept_label, self.dept = row(2, height=16)
+        self.grade_label, self.grade = row(3)
+        self.lang_box.set(i18n.LANGUAGES[language])
+        self.lang_box.bind("<<ComboboxSelected>>", lambda _e: self._pick_language())
 
         btns = ttk.Frame(frm)
-        btns.grid(row=3, column=0, columnspan=2, pady=(px(16), 0), sticky="e")
-        ttk.Button(btns, text="略過", command=self.destroy).pack(side="right", padx=(px(8), 0))
-        ttk.Button(btns, text="確定", style="Accent.TButton", command=self._ok).pack(side="right")
+        btns.grid(row=4, column=0, columnspan=2, pady=(px(16), 0), sticky="e")
+        self.skip_btn = ttk.Button(btns, command=self.destroy)
+        self.skip_btn.pack(side="right", padx=(px(8), 0))
+        self.ok_btn = ttk.Button(btns, style="Accent.TButton", command=self._ok)
+        self.ok_btn.pack(side="right")
+
+        dept = current.department if current.department in departments else OTHER_DEPARTMENT
+        self._relabel(departments.index(dept), self.grades.index(current.grade))
 
         self.bind("<Return>", lambda _e: self._ok())
         self.bind("<Escape>", lambda _e: self.destroy())
@@ -51,6 +63,30 @@ class SetupDialog(tk.Toplevel):
         self.wait_visibility()
         self.dept.focus_set()
 
+    def _relabel(self, dept_index: int, grade_index: int) -> None:
+        """依目前語言重設文字，並保留已選的系所與年級。"""
+        lang = self.language
+
+        def t(key: str) -> str:
+            return i18n.t(lang, key)
+
+        self.title(t("setup_title"))
+        self.intro.config(text=t("setup_intro"))
+        # 語言欄位固定附上英文，選錯語言時找得回來
+        self.lang_label.config(text=t("language") if lang == "en" else f"{t('language')} / Language")
+        self.dept_label.config(text=t("department"))
+        self.grade_label.config(text=t("grade"))
+        self.skip_btn.config(text=t("skip"))
+        self.ok_btn.config(text=t("ok"))
+        self.dept.config(values=[i18n.tr(d, lang) for d in self.departments])
+        self.dept.current(dept_index)
+        self.grade.config(values=[i18n.tr(g.value, lang) for g in self.grades])
+        self.grade.current(grade_index)
+
+    def _pick_language(self) -> None:
+        self.language = next(k for k, v in i18n.LANGUAGES.items() if v == self.lang_box.get())
+        self._relabel(self.dept.current(), self.grade.current())
+
     def _center_on(self, parent: tk.Misc) -> None:
         self.update_idletasks()
         x = parent.winfo_rootx() + (parent.winfo_width() - self.winfo_reqwidth()) // 2
@@ -58,5 +94,6 @@ class SetupDialog(tk.Toplevel):
         self.geometry(f"+{max(x, 0)}+{max(y, 0)}")
 
     def _ok(self) -> None:
-        self.result = UserProfile(department=self.dept.get(), grade=Grade(self.grade.get()))
+        self.result = UserProfile(department=self.departments[self.dept.current()],
+                                  grade=self.grades[self.grade.current()], language=self.language)
         self.destroy()

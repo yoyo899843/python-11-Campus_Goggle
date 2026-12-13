@@ -21,4 +21,4 @@ OTHER_DEPARTMENT = "其他／不確定"
 class UserProfile(BaseModel):
     department: str = OTHER_DEPARTMENT
     grade: Grade = Grade.OTHER
-    language: str = "zh"  # "zh" | "en"
+    language: str = "zh"  # "zh" | "en" | "vi" | "id"

@@ -5,7 +5,7 @@ import tkinter as tk
 import webbrowser
 from tkinter import ttk
 
-from app import profile_store
+from app import i18n, profile_store
 from app.ai import AIService, Understanding, default_service
 from app.catalog import load_catalog, load_departments
 from app.models import OTHER_DEPARTMENT, ServiceEntry, UserProfile
@@ -15,15 +15,14 @@ from app.ui.widgets import DetailPanel, ReadonlyText
 
 POLL_MS = 100
 BUSY_MS = 400
-EXAMPLES = ["我要請假", "我想加入社團", "宿舍網路被鎖了"]
+EXAMPLES = ["example_leave", "example_club", "example_net"]
 
 
 class MainWindow:
-    SOURCE_LABEL = {"azure": "Azure OpenAI", "ollama": "Ollama", "keyword": "關鍵字比對"}
+    SOURCE_LABEL = {"azure": "Azure OpenAI", "ollama": "Ollama"}
 
     def __init__(self, root: tk.Tk, ai: AIService | None = None, profile: UserProfile | None = None):
         self.root = root
-        root.title("校園服務 AI 總機")
         width = min(theme.px(root, 960), root.winfo_screenwidth() - 40)
         height = min(theme.px(root, 640), root.winfo_screenheight() - 80)
         root.geometry(f"{width}x{height}")
@@ -34,7 +33,10 @@ class MainWindow:
         self.departments = load_departments()
         # 傳入 profile（示範模式）時不讀本機設定，也就不會彈出首次設定視窗
         self.profile: UserProfile | None = profile or profile_store.load_profile()
+        self.lang = self.profile.language if self.profile and self.profile.language in i18n.LANGUAGES else i18n.DEFAULT_LANG
         self.current_entry: ServiceEntry | None = None
+        self._asked = False  # 還沒提問前切換語言，直接換掉開場白
+        self._greeted = False
         self.busy = False  # 一次只處理一個提問，避免結果交錯
         self._busy_ticks = 0
         self._links = 0
@@ -47,6 +49,7 @@ class MainWindow:
         self._build()
         self._apply_theme()
         self._set_entry(None)
+        self._apply_language()
         self.root.after(POLL_MS, self._poll)
         # 等主視窗實際顯示完成再彈出設定視窗，否則焦點與前景順序會錯亂
         self.root.after(200, self._first_run)
@@ -60,12 +63,17 @@ class MainWindow:
         top.pack(fill="x")
         titles = ttk.Frame(top)
         titles.pack(side="left")
-        ttk.Label(titles, text="校園服務 AI 總機", style="Title.TLabel").pack(anchor="w")
+        self.title_label = ttk.Label(titles, style="Title.TLabel")
+        self.title_label.pack(anchor="w")
         self.profile_label = ttk.Label(titles, style="Muted.TLabel")
         self.profile_label.pack(anchor="w")
-        ttk.Button(top, text="設定", command=self._open_setup).pack(side="right")
+        self.settings_btn = ttk.Button(top, command=self._open_setup)
+        self.settings_btn.pack(side="right")
         self.theme_btn = ttk.Button(top, command=self._toggle_theme)
         self.theme_btn.pack(side="right", padx=(0, px(8)))
+        self.lang_box = ttk.Combobox(top, values=list(i18n.LANGUAGES.values()), state="readonly", width=15)
+        self.lang_box.pack(side="right", padx=(0, px(8)))
+        self.lang_box.bind("<<ComboboxSelected>>", lambda _e: self._pick_language())
 
         # 輸入列要先 pack（side=bottom），視窗縮小時才不會被擠出畫面
         bottom = ttk.Frame(self.root, padding=(px(16), 0, px(16), px(14)))
@@ -73,17 +81,21 @@ class MainWindow:
         self.input = ttk.Entry(bottom, font="TkTextFont")
         self.input.pack(side="left", fill="x", expand=True)
         self.input.bind("<Return>", lambda _e: self._send())
-        self.send_btn = ttk.Button(bottom, text="送出", style="Accent.TButton", command=self._send)
+        self.send_btn = ttk.Button(bottom, style="Accent.TButton", command=self._send)
         self.send_btn.pack(side="left", fill="y", padx=(px(8), 0))
 
         assist = ttk.Frame(self.root, padding=(px(16), 0, px(16), px(8)))
         assist.pack(side="bottom", fill="x")
         self.examples = ttk.Frame(assist)
         self.examples.pack(side="left")
-        ttk.Label(self.examples, text="試試看：", style="Muted.TLabel").pack(side="left")
-        for text in EXAMPLES:
-            ttk.Button(self.examples, text=text, style="Chip.TButton",
-                       command=lambda t=text: self._ask(t)).pack(side="left", padx=(0, px(6)))
+        self.try_label = ttk.Label(self.examples, style="Muted.TLabel")
+        self.try_label.pack(side="left")
+        self.example_btns = []
+        for key in EXAMPLES:
+            button = ttk.Button(self.examples, style="Chip.TButton",
+                                command=lambda k=key: self._ask(i18n.t(self.lang, k)))
+            button.pack(side="left", padx=(0, px(6)))
+            self.example_btns.append((key, button))
         self.status = ttk.Label(assist, style="Muted.TLabel")
         self.status.pack(side="right")
 
@@ -122,7 +134,54 @@ class MainWindow:
         chat.tag_configure("meta", foreground=p["muted"], font=(family, size - 1))
         chat.tag_configure("link", foreground=p["accent"], underline=True)
         chat.tag_configure("gap", font=(family, size - 3))
-        self.theme_btn.config(text="淺色模式" if self.theme_name == "dark" else "深色模式")
+        self._refresh_theme_button()
+
+    def _refresh_theme_button(self) -> None:
+        key = "light_mode" if self.theme_name == "dark" else "dark_mode"
+        self.theme_btn.config(text=i18n.t(self.lang, key))
+
+    # ---- 語言 ----
+    def _apply_language(self) -> None:
+        """把畫面上固定的文字換成目前語言；已經說過的對話保留原樣。"""
+        def t(key: str) -> str:
+            return i18n.t(self.lang, key)
+
+        self.root.title(t("app_title"))
+        self.title_label.config(text=t("app_title"))
+        self.settings_btn.config(text=t("settings"))
+        self.send_btn.config(text=t("send"))
+        self.try_label.config(text=t("try"))
+        for key, button in self.example_btns:
+            button.config(text=t(key))
+        self.lang_box.set(i18n.LANGUAGES[self.lang])
+        self.chat.config(wrap="char" if self.lang == "zh" else "word")
+        self.detail.set_language(self.lang)
+        self._refresh_theme_button()
+        self._refresh_profile_label()
+
+    def _pick_language(self) -> None:
+        code = next(k for k, v in i18n.LANGUAGES.items() if v == self.lang_box.get())
+        self._set_language(code)
+        self._focus_input()
+
+    def _set_language(self, code: str) -> None:
+        if code == self.lang:
+            return
+        self.lang = code
+        # 沒設定過背景也要記住語言
+        self.profile = (self.profile or UserProfile()).model_copy(update={"language": code})
+        profile_store.save_profile(self.profile)
+        self._apply_language()
+        self._greet()
+
+    def _greet(self) -> None:
+        """用目前語言打招呼；還沒提問過就換掉舊的開場白。"""
+        if not self._asked:
+            self.chat.config(state="normal")
+            self.chat.delete("1.0", "end")
+            self.chat.config(state="disabled")
+        self._say(i18n.t(self.lang, "greeting"), "bot")
+        self._greeted = True
 
     def _toggle_theme(self) -> None:
         self.theme_name = "light" if self.theme_name == "dark" else "dark"
@@ -143,26 +202,36 @@ class MainWindow:
         self._focus_input()
         if self.profile is None:
             self._open_setup()
-        self._say("您好，請描述您想辦的事，例如「我要請假」。", "bot")
+        # 在設定視窗裡換過語言時，開場白已經寫好
+        if not self._greeted:
+            self._say(i18n.t(self.lang, "greeting"), "bot")
+            self._greeted = True
         self._focus_input()
 
     def _open_setup(self) -> None:
-        dlg = SetupDialog(self.root, self.departments, self.profile, self.theme_name)
+        dlg = SetupDialog(self.root, self.departments, self.profile, self.theme_name, self.lang)
         self.root.wait_window(dlg)
         if dlg.result is not None:
             self.profile = dlg.result
             profile_store.save_profile(self.profile)
-            self._refresh_profile_label()
-        elif self.profile is None:
-            self._say("尚未設定系所與年級，將以通用規定回答；可隨時按「設定」補充。", "hint")
+            changed, self.lang = self.lang != dlg.result.language, dlg.result.language
+            self._apply_language()
+            if changed:
+                self._greet()
+        else:
+            unset = self.profile is None  # 換語言會建立 profile，要先記下來
+            self._set_language(dlg.language)  # 按略過也保留選好的語言
+            if unset:
+                self._say(i18n.t(self.lang, "setup_skipped"), "hint")
         self._focus_input()  # 對話框關閉後把焦點還給輸入框
 
     def _refresh_profile_label(self) -> None:
         p = self.profile
         if p is None or p.department == OTHER_DEPARTMENT and p.grade.value == "其他／不確定":
-            self.profile_label.config(text="背景：未設定")
+            self.profile_label.config(text=i18n.t(self.lang, "profile_none"))
         else:
-            self.profile_label.config(text=f"背景：{p.department}　{p.grade.value}")
+            self.profile_label.config(text=i18n.t(self.lang, "profile", dept=i18n.tr(p.department, self.lang),
+                                                  grade=i18n.tr(p.grade.value, self.lang)))
 
     # ---- 對話 ----
     def _write(self, *chunks: tuple[str, str | tuple[str, ...]]) -> None:
@@ -212,6 +281,7 @@ class MainWindow:
             return
         self.input.delete(0, "end")
         self.examples.pack_forget()
+        self._asked = True
         self._say_user(text)
         self._set_busy(True)
         profile = self.profile or UserProfile()
@@ -230,7 +300,8 @@ class MainWindow:
     def _animate_busy(self) -> None:
         if not self.busy:
             return
-        self.status.config(text="查詢中" + "．" * (self._busy_ticks % 3 + 1))
+        dot = "．" if self.lang == "zh" else "."
+        self.status.config(text=i18n.t(self.lang, "searching") + dot * (self._busy_ticks % 3 + 1))
         tick = self._busy_ticks = self._busy_ticks + 1
         # 只有目前這一輪的計時器會續排；上一輪殘留的回呼在此結束
         self.root.after(BUSY_MS, lambda: tick == self._busy_ticks and self._animate_busy())
@@ -248,7 +319,7 @@ class MainWindow:
                 result = self.results.get_nowait()
                 self._set_busy(False)
                 if isinstance(result, Exception):
-                    self._say(f"查詢時發生錯誤（{result.__class__.__name__}），請再試一次。", "hint")
+                    self._say(i18n.t(self.lang, "error", error=result.__class__.__name__), "hint")
                 else:
                     self._show(result)
         except queue.Empty:
@@ -256,20 +327,23 @@ class MainWindow:
         self.root.after(POLL_MS, self._poll)
 
     def _show(self, u: Understanding) -> None:
-        note = f"判斷來源：{self.SOURCE_LABEL.get(u.source, u.source)}"
+        def t(key: str, **kwargs) -> str:
+            return i18n.t(self.lang, key, **kwargs)
+
+        note = t("source", name=self.SOURCE_LABEL.get(u.source) or t("keyword"))
         if u.degraded:
-            note = "AI 目前無法使用，已改用關鍵字比對"
+            note = t("degraded")
         self._set_entry(u.entry)
         if u.entry is None:
-            msg = u.clarifying_question or "未找到明確對應的服務。可以換個說法描述，或再多說明一點需求。"
+            msg = u.clarifying_question or t("not_found")
             self._write((f"{msg}\n", "bot"))
-            self._write_links("你是不是要找：", u.alternatives)
+            self._write_links(t("did_you_mean"), u.alternatives)
         else:
-            best = u.entry
-            self._write((f"建議使用：{best.name}（{best.system}）\n", "bot"))
+            best = i18n.localize(u.entry, self.lang)
+            self._write((t("suggest", name=best.name, system=best.system) + "\n", "bot"))
             if not best.verified:
-                self._write(("※ 此條目尚未經人工驗證，請以官方頁面為準。\n", "hint"))
-            self._write_links("你也可能想問：", u.alternatives)
+                self._write((t("unverified_chat") + "\n", "hint"))
+            self._write_links(t("also"), u.alternatives)
         self._write((f"{note}\n", "meta"), ("\n", "gap"))
 
     def _write_links(self, label: str, entries: list[ServiceEntry]) -> None:
@@ -279,8 +353,8 @@ class MainWindow:
         self._write((label, "bot"))
         for i, entry in enumerate(entries):
             if i:
-                self._write(("、", "bot"))
-            self._write((entry.name, ("link", self._link_tag(entry))))
+                self._write(("、" if self.lang == "zh" else ", ", "bot"))
+            self._write((i18n.tr(entry.name, self.lang), ("link", self._link_tag(entry))))
         self._write(("\n", "bot"))
 
     def _link_tag(self, entry: ServiceEntry) -> str:
