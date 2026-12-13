@@ -211,6 +211,9 @@ class MainWindow:
     def _open_setup(self) -> None:
         dlg = SetupDialog(self.root, self.departments, self.profile, self.theme_name, self.lang)
         self.root.wait_window(dlg)
+        ai_saved = getattr(dlg, "ai_saved", False)
+        if ai_saved:
+            self.ai = default_service()  # 重建備援鏈，新設定立刻生效
         if dlg.result is not None:
             self.profile = dlg.result
             profile_store.save_profile(self.profile)
@@ -223,6 +226,8 @@ class MainWindow:
             self._set_language(dlg.language)  # 按略過也保留選好的語言
             if unset:
                 self._say(i18n.t(self.lang, "setup_skipped"), "hint")
+        if ai_saved:
+            self._say(i18n.t(self.lang, "ai_saved"), "hint")
         self._focus_input()  # 對話框關閉後把焦點還給輸入框
 
     def _refresh_profile_label(self) -> None:

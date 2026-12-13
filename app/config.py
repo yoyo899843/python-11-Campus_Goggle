@@ -3,10 +3,11 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 
-from dotenv import load_dotenv
+from app.env_file import load_env
 
 ROOT = Path(__file__).resolve().parent.parent
-load_dotenv(ROOT / ".env")
+ENV_PATH = ROOT / ".env"
+load_env(ENV_PATH)
 
 CATALOG_DIR = ROOT / "catalog_data"
 PROMPTS_DIR = ROOT / "app" / "ai" / "prompts"

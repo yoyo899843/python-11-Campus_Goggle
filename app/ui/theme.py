@@ -138,6 +138,10 @@ def apply_theme(root: tk.Misc, name: str) -> dict[str, str]:
     button("Accent.TButton", p["accent"], p["on_accent"], p["accent_active"])
     button("Chip.TButton", p["button"], p["fg"], p["select"], padding=(px(root, 8), px(root, 2)))
 
+    style.configure("TCheckbutton", background=p["bg"], foreground=p["fg"],
+                    indicatorbackground=p["surface"], indicatorforeground=p["fg"])
+    style.map("TCheckbutton", background=[("active", p["bg"])],
+              indicatorbackground=[("pressed", p["select"])])
     style.configure("TEntry", fieldbackground=p["surface"], foreground=p["fg"], insertcolor=p["fg"],
                     bordercolor=p["border"], lightcolor=p["surface"], padding=px(root, 6))
     style.map("TEntry", bordercolor=[("focus", p["accent"])])

@@ -26,7 +26,8 @@ pip install -r requirements.txt
 
 ## 設定 AI 模型
 
-把 `.env.example` 複製成 `.env` 後填寫。`.env` 含金鑰，不進版本控制。
+程式啟動時讀取 `.env`。可以在程式裡按「設定 > AI 模型設定」修改，儲存後寫回 `.env` 並立刻套用；
+也可以把 `.env.example` 複製成 `.env` 後手動填寫。`.env` 含金鑰，不進版本控制。
 
 AI 依 `LLM_PROVIDERS` 的順序嘗試，前一個失敗就換下一個：
 
